@@ -1,0 +1,164 @@
+{
+  "method": "rolling-origin expanding-window hindcast; retrospective, not a forecast",
+  "point_in_time_availability_verified": false,
+  "bootstrap": "2000 year-clustered resamples",
+  "foreign_data_used": false,
+  "experiments": {
+    "enhanced_200_row_panel": {
+      "features": [
+        "subsidiary",
+        "lag1_fatal_accidents",
+        "lag1_serious_accidents",
+        "lag1_serious_injuries",
+        "year_trend"
+      ],
+      "test_rows_by_year": {
+        "2010": 8,
+        "2011": 8,
+        "2012": 8,
+        "2013": 8,
+        "2014": 8,
+        "2015": 8,
+        "2016": 8,
+        "2017": 8,
+        "2018": 8,
+        "2019": 8,
+        "2020": 8,
+        "2021": 8,
+        "2022": 8,
+        "2023": 8
+      },
+      "summary": [
+        {
+          "model": "Gradient Boosting",
+          "n_test": 112,
+          "test_years": "2010-2023",
+          "mae": 1.885,
+          "mae_minus_persistence": -0.357,
+          "ci95_low": -0.619,
+          "ci95_high": -0.1
+        },
+        {
+          "model": "Rolling 3-year mean",
+          "n_test": 112,
+          "test_years": "2010-2023",
+          "mae": 2.009,
+          "mae_minus_persistence": -0.232,
+          "ci95_low": -0.628,
+          "ci95_high": 0.155
+        },
+        {
+          "model": "Rolling 5-year mean",
+          "n_test": 112,
+          "test_years": "2010-2023",
+          "mae": 2.048,
+          "mae_minus_persistence": -0.193,
+          "ci95_low": -0.604,
+          "ci95_high": 0.223
+        },
+        {
+          "model": "Poisson GLM",
+          "n_test": 112,
+          "test_years": "2010-2023",
+          "mae": 2.236,
+          "mae_minus_persistence": -0.005,
+          "ci95_low": -0.389,
+          "ci95_high": 0.303
+        },
+        {
+          "model": "Persistence (prior year)",
+          "n_test": 112,
+          "test_years": "2010-2023",
+          "mae": 2.241,
+          "mae_minus_persistence": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0
+        },
+        {
+          "model": "Expanding subsidiary mean",
+          "n_test": 112,
+          "test_years": "2010-2023",
+          "mae": 3.313,
+          "mae_minus_persistence": 1.072,
+          "ci95_low": 0.387,
+          "ci95_high": 1.701
+        }
+      ]
+    },
+    "policy_eligible_110_row_target": {
+      "features": [
+        "subsidiary",
+        "lag1_fatal_accidents"
+      ],
+      "test_rows_by_year": {
+        "2005": 6,
+        "2006": 6,
+        "2007": 7,
+        "2008": 8,
+        "2009": 8,
+        "2010": 4,
+        "2014": 3,
+        "2015": 1,
+        "2016": 1,
+        "2019": 2,
+        "2020": 1
+      },
+      "summary": [
+        {
+          "model": "Rolling 5-year mean",
+          "n_test": 47,
+          "test_years": "2005-2020",
+          "mae": 1.872,
+          "mae_minus_persistence": -0.447,
+          "ci95_low": -0.783,
+          "ci95_high": -0.102
+        },
+        {
+          "model": "Rolling 3-year mean",
+          "n_test": 47,
+          "test_years": "2005-2020",
+          "mae": 1.918,
+          "mae_minus_persistence": -0.401,
+          "ci95_low": -0.704,
+          "ci95_high": -0.067
+        },
+        {
+          "model": "Expanding subsidiary mean",
+          "n_test": 47,
+          "test_years": "2005-2020",
+          "mae": 2.198,
+          "mae_minus_persistence": -0.122,
+          "ci95_low": -0.572,
+          "ci95_high": 0.305
+        },
+        {
+          "model": "Persistence (prior year)",
+          "n_test": 47,
+          "test_years": "2005-2020",
+          "mae": 2.319,
+          "mae_minus_persistence": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0
+        },
+        {
+          "model": "Gradient Boosting",
+          "n_test": 47,
+          "test_years": "2005-2020",
+          "mae": 2.455,
+          "mae_minus_persistence": 0.136,
+          "ci95_low": -0.352,
+          "ci95_high": 0.655
+        },
+        {
+          "model": "Poisson GLM",
+          "n_test": 47,
+          "test_years": "2005-2020",
+          "mae": 2.543,
+          "mae_minus_persistence": 0.224,
+          "ci95_low": -0.174,
+          "ci95_high": 0.832
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "pipeline": "ml/india_policy_target_pipeline.py",
+  "target_input": "indian_coal_safety_data/fatal_accident_target_table_v1_20261027/fatal_accident_target_table.csv",
+  "target_sha256": "ad3b47f03941aadf85ffcc4f8b18ccdb5d7698f72770e89e493ed88b29f9c236",
+  "target_rows": 110,
+  "exact_lag_samples": 87,
+  "training_target_years": [
+    2000,
+    2006
+  ],
+  "training_samples": 52,
+  "test_target_years": [
+    2007,
+    2009
+  ],
+  "test_samples": 23,
+  "test_samples_by_year": {
+    "2007": 7,
+    "2008": 8,
+    "2009": 8
+  },
+  "features": [
+    "subsidiary",
+    "lag1_fatal_accidents"
+  ],
+  "target": "calendar-year fatal-accident count by CIL subsidiary",
+  "random_split": false,
+  "point_in_time_availability_verified": false,
+  "evaluation": "small retrospective chronological hindcast; exploratory only",
+  "foreign_data_used": false
+}

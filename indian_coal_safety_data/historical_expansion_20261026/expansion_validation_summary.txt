@@ -1,0 +1,12 @@
+B rows=216; years=1999-2025; entities=8; duplicate subsidiary-year keys=0; CIL aggregate excluded.
+B inherited statuses: verified_single_source=8; inherited_not_rechecked=191; partial_reporting_period=16; unresolved_conflict=1. One serious-accident value and one selected_source_id blank.
+C rows=502; years=2020-2024; core fields complete; case-insensitive mine/state/year candidate key duplicates=0; copied without transformation.
+D1 rows=77; fiscal years=2018-19-2024-25; entity/fiscal-year duplicate keys=0; four optional notes cells blank; copied without transformation.
+D2 rows=11 sparse DGMS AR2024 employment/production benchmark years; no interpolated years.
+D3 rows=4, including total; Table 13 grouped totals sum to 542; DGMS report narrative separately states 500 operating mines.
+D4 rows=1099; 5 non-contiguous FY labels; 424 raw (year, raw_data) repeat candidates, not confirmed duplicate mine observations.
+A source observations=50; 36 distinct source years 1990-2025; source-version duplicates intentionally retained; 2025 provisional and serious injuries unavailable in Q99.
+A populated count values directly text-checked=138/144 possible cells; 6 measure cells blank where not reported/not applicable. 28 rates populated from DGMS AR2024 Table 19.
+B source-observation ledger rows=252; includes aggregate rows and competing source vintages; do not use it as a one-row-per-entity-year panel.
+B candidate year gaps=[]; rows have explicit statuses/limitations; no missing row was filled.
+No model was trained. No existing source file was modified.

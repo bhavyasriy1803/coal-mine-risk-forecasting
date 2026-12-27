@@ -1,0 +1,9 @@
+feature,coefficient_log_expected_count,interpretation
+subsidiary__subsidiary_CCL,0.05664659192080212,"model association, not causal"
+subsidiary__subsidiary_ECL,0.15698822932262174,"model association, not causal"
+subsidiary__subsidiary_MCL,-0.12000502638101233,"model association, not causal"
+subsidiary__subsidiary_NCL,-0.1750487702809943,"model association, not causal"
+subsidiary__subsidiary_NEC,-0.3692095863214474,"model association, not causal"
+subsidiary__subsidiary_SECL,0.12653914063840693,"model association, not causal"
+subsidiary__subsidiary_WCL,0.18208872577594923,"model association, not causal"
+prior_count__lag1_fatal_accidents,0.32181213196215236,"model association, not causal"

@@ -1,0 +1,7 @@
+model,versus,mae_difference,ci95_low,ci95_high
+GLM offset: subsidiary effects,Rolling 3-year mean,-0.143,-0.475,0.221
+GLM offset: subsidiary effects,Exposure-scaled 3-year rate,-0.163,-0.526,0.328
+GLM offset: subsidiary effects,GLM offset: pooled rate,-0.238,-0.374,-0.068
+GLM offset: subsidiary + lag FA rate + lag SA rate,Rolling 3-year mean,-0.158,-0.638,0.406
+GLM offset: subsidiary + lag FA rate + lag SA rate,Exposure-scaled 3-year rate,-0.178,-0.676,0.513
+GLM offset: subsidiary + lag FA rate + lag SA rate,GLM offset: pooled rate,-0.253,-0.433,-0.09

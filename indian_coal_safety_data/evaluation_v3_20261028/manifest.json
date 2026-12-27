@@ -1,0 +1,414 @@
+{
+  "design_fixed_before_run": true,
+  "bootstrap": "2000 year-clustered",
+  "seed": 42,
+  "point_in_time_availability_verified": false,
+  "experiments": {
+    "A_v3_lagFA_2010_2022": {
+      "features": [
+        "subsidiary",
+        "lag1_fatal_accidents"
+      ],
+      "first_test_year": 2010,
+      "test_rows_by_year": {
+        "2010": 8,
+        "2011": 8,
+        "2012": 8,
+        "2013": 8,
+        "2014": 8,
+        "2015": 8,
+        "2016": 8,
+        "2017": 7,
+        "2018": 7,
+        "2019": 8,
+        "2020": 8,
+        "2021": 7,
+        "2022": 7
+      },
+      "summary": [
+        {
+          "model": "Rolling 5-year mean",
+          "n_test": 100,
+          "test_years": "2010-2022",
+          "mae": 2.165,
+          "mae_minus_persistence": -0.375,
+          "ci95_low": -0.762,
+          "ci95_high": -0.045
+        },
+        {
+          "model": "Rolling 3-year mean",
+          "n_test": 100,
+          "test_years": "2010-2022",
+          "mae": 2.173,
+          "mae_minus_persistence": -0.367,
+          "ci95_low": -0.696,
+          "ci95_high": -0.071
+        },
+        {
+          "model": "Poisson GLM",
+          "n_test": 100,
+          "test_years": "2010-2022",
+          "mae": 2.456,
+          "mae_minus_persistence": -0.084,
+          "ci95_low": -0.419,
+          "ci95_high": 0.161
+        },
+        {
+          "model": "Gradient Boosting",
+          "n_test": 100,
+          "test_years": "2010-2022",
+          "mae": 2.459,
+          "mae_minus_persistence": -0.081,
+          "ci95_low": -0.412,
+          "ci95_high": 0.251
+        },
+        {
+          "model": "Persistence (prior year)",
+          "n_test": 100,
+          "test_years": "2010-2022",
+          "mae": 2.54,
+          "mae_minus_persistence": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0
+        },
+        {
+          "model": "Expanding subsidiary mean",
+          "n_test": 100,
+          "test_years": "2010-2022",
+          "mae": 3.055,
+          "mae_minus_persistence": 0.515,
+          "ci95_low": -0.08,
+          "ci95_high": 1.08
+        }
+      ]
+    },
+    "A_v3_lagFA_2005_2022": {
+      "features": [
+        "subsidiary",
+        "lag1_fatal_accidents"
+      ],
+      "first_test_year": 2005,
+      "test_rows_by_year": {
+        "2005": 6,
+        "2006": 6,
+        "2007": 7,
+        "2008": 8,
+        "2009": 8,
+        "2010": 8,
+        "2011": 8,
+        "2012": 8,
+        "2013": 8,
+        "2014": 8,
+        "2015": 8,
+        "2016": 8,
+        "2017": 7,
+        "2018": 7,
+        "2019": 8,
+        "2020": 8,
+        "2021": 7,
+        "2022": 7
+      },
+      "summary": [
+        {
+          "model": "Rolling 5-year mean",
+          "n_test": 135,
+          "test_years": "2005-2022",
+          "mae": 2.13,
+          "mae_minus_persistence": -0.426,
+          "ci95_low": -0.715,
+          "ci95_high": -0.165
+        },
+        {
+          "model": "Rolling 3-year mean",
+          "n_test": 135,
+          "test_years": "2005-2022",
+          "mae": 2.149,
+          "mae_minus_persistence": -0.406,
+          "ci95_low": -0.656,
+          "ci95_high": -0.169
+        },
+        {
+          "model": "Poisson GLM",
+          "n_test": 135,
+          "test_years": "2005-2022",
+          "mae": 2.458,
+          "mae_minus_persistence": -0.098,
+          "ci95_low": -0.364,
+          "ci95_high": 0.12
+        },
+        {
+          "model": "Gradient Boosting",
+          "n_test": 135,
+          "test_years": "2005-2022",
+          "mae": 2.485,
+          "mae_minus_persistence": -0.071,
+          "ci95_low": -0.367,
+          "ci95_high": 0.213
+        },
+        {
+          "model": "Persistence (prior year)",
+          "n_test": 135,
+          "test_years": "2005-2022",
+          "mae": 2.556,
+          "mae_minus_persistence": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0
+        },
+        {
+          "model": "Expanding subsidiary mean",
+          "n_test": 135,
+          "test_years": "2005-2022",
+          "mae": 2.854,
+          "mae_minus_persistence": 0.299,
+          "ci95_low": -0.175,
+          "ci95_high": 0.765
+        }
+      ]
+    },
+    "A_v2_lagFA_2010_on": {
+      "features": [
+        "subsidiary",
+        "lag1_fatal_accidents"
+      ],
+      "first_test_year": 2010,
+      "test_rows_by_year": {
+        "2010": 8,
+        "2011": 8,
+        "2012": 8,
+        "2013": 8,
+        "2014": 8,
+        "2015": 8,
+        "2016": 4,
+        "2019": 2,
+        "2020": 1
+      },
+      "summary": [
+        {
+          "model": "Rolling 3-year mean",
+          "n_test": 55,
+          "test_years": "2010-2020",
+          "mae": 1.97,
+          "mae_minus_persistence": -0.558,
+          "ci95_low": -1.005,
+          "ci95_high": -0.167
+        },
+        {
+          "model": "Rolling 5-year mean",
+          "n_test": 55,
+          "test_years": "2010-2020",
+          "mae": 1.991,
+          "mae_minus_persistence": -0.536,
+          "ci95_low": -1.111,
+          "ci95_high": -0.035
+        },
+        {
+          "model": "Gradient Boosting",
+          "n_test": 55,
+          "test_years": "2010-2020",
+          "mae": 2.342,
+          "mae_minus_persistence": -0.185,
+          "ci95_low": -0.658,
+          "ci95_high": 0.315
+        },
+        {
+          "model": "Poisson GLM",
+          "n_test": 55,
+          "test_years": "2010-2020",
+          "mae": 2.491,
+          "mae_minus_persistence": -0.036,
+          "ci95_low": -0.549,
+          "ci95_high": 0.447
+        },
+        {
+          "model": "Persistence (prior year)",
+          "n_test": 55,
+          "test_years": "2010-2020",
+          "mae": 2.527,
+          "mae_minus_persistence": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0
+        },
+        {
+          "model": "Expanding subsidiary mean",
+          "n_test": 55,
+          "test_years": "2010-2020",
+          "mae": 2.581,
+          "mae_minus_persistence": 0.054,
+          "ci95_low": -0.618,
+          "ci95_high": 0.762
+        }
+      ]
+    },
+    "B_v3_lagFA_SA_SI_2010_2022": {
+      "features": [
+        "subsidiary",
+        "lag1_fatal_accidents",
+        "lag1_serious_accidents",
+        "lag1_serious_injuries"
+      ],
+      "first_test_year": 2010,
+      "test_rows_by_year": {
+        "2010": 8,
+        "2011": 8,
+        "2012": 8,
+        "2013": 8,
+        "2014": 7,
+        "2015": 8,
+        "2016": 8,
+        "2017": 7,
+        "2018": 7,
+        "2019": 8,
+        "2020": 8,
+        "2021": 7,
+        "2022": 7
+      },
+      "summary": [
+        {
+          "model": "Rolling 5-year mean",
+          "n_test": 99,
+          "test_years": "2010-2022",
+          "mae": 2.179,
+          "mae_minus_persistence": -0.387,
+          "ci95_low": -0.773,
+          "ci95_high": -0.062
+        },
+        {
+          "model": "Rolling 3-year mean",
+          "n_test": 99,
+          "test_years": "2010-2022",
+          "mae": 2.185,
+          "mae_minus_persistence": -0.38,
+          "ci95_low": -0.71,
+          "ci95_high": -0.084
+        },
+        {
+          "model": "Gradient Boosting",
+          "n_test": 99,
+          "test_years": "2010-2022",
+          "mae": 2.296,
+          "mae_minus_persistence": -0.27,
+          "ci95_low": -0.66,
+          "ci95_high": 0.085
+        },
+        {
+          "model": "Poisson GLM",
+          "n_test": 99,
+          "test_years": "2010-2022",
+          "mae": 2.373,
+          "mae_minus_persistence": -0.193,
+          "ci95_low": -0.781,
+          "ci95_high": 0.192
+        },
+        {
+          "model": "Persistence (prior year)",
+          "n_test": 99,
+          "test_years": "2010-2022",
+          "mae": 2.566,
+          "mae_minus_persistence": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0
+        },
+        {
+          "model": "Expanding subsidiary mean",
+          "n_test": 99,
+          "test_years": "2010-2022",
+          "mae": 3.079,
+          "mae_minus_persistence": 0.513,
+          "ci95_low": -0.083,
+          "ci95_high": 1.084
+        }
+      ]
+    },
+    "C_v3_exposure_2013_2016": {
+      "samples_by_year": {
+        "2011": 8,
+        "2012": 8,
+        "2013": 8,
+        "2014": 8,
+        "2015": 8,
+        "2016": 8
+      },
+      "dispersion": {
+        "n": 48,
+        "parameters": 8,
+        "pearson_chi2": 27.62,
+        "df": 40,
+        "dispersion": 0.691
+      },
+      "summary": [
+        {
+          "model": "GLM offset: subsidiary effects",
+          "n_test": 31,
+          "test_years": "2013-2016",
+          "mae": 1.591,
+          "mae_minus_persistence": -0.409,
+          "ci95_low": -0.618,
+          "ci95_high": -0.126
+        },
+        {
+          "model": "GLM offset: subsidiary + lag FA rate + lag SA rate",
+          "n_test": 31,
+          "test_years": "2013-2016",
+          "mae": 1.608,
+          "mae_minus_persistence": -0.392,
+          "ci95_low": -0.628,
+          "ci95_high": 0.048
+        },
+        {
+          "model": "GLM offset: lag FA rate + lag SA rate + BG share",
+          "n_test": 31,
+          "test_years": "2013-2016",
+          "mae": 1.722,
+          "mae_minus_persistence": -0.278,
+          "ci95_low": -0.628,
+          "ci95_high": 0.142
+        },
+        {
+          "model": "GLM offset: pooled rate",
+          "n_test": 31,
+          "test_years": "2013-2016",
+          "mae": 1.749,
+          "mae_minus_persistence": -0.251,
+          "ci95_low": -0.625,
+          "ci95_high": 0.154
+        },
+        {
+          "model": "Rolling 3-year mean",
+          "n_test": 31,
+          "test_years": "2013-2016",
+          "mae": 1.774,
+          "mae_minus_persistence": -0.226,
+          "ci95_low": -0.4,
+          "ci95_high": -0.022
+        },
+        {
+          "model": "Exposure-scaled 3-year rate",
+          "n_test": 31,
+          "test_years": "2013-2016",
+          "mae": 1.797,
+          "mae_minus_persistence": -0.203,
+          "ci95_low": -0.468,
+          "ci95_high": 0.045
+        },
+        {
+          "model": "Rolling 5-year mean",
+          "n_test": 31,
+          "test_years": "2013-2016",
+          "mae": 1.845,
+          "mae_minus_persistence": -0.155,
+          "ci95_low": -0.45,
+          "ci95_high": 0.213
+        },
+        {
+          "model": "Persistence (prior year)",
+          "n_test": 31,
+          "test_years": "2013-2016",
+          "mae": 2.0,
+          "mae_minus_persistence": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,813 @@
+reference_year,table,column_or_row,check,computed,printed,result
+2016,fatal,BCCL,causes sum to TOTAL,11,11,pass
+2016,fatal,BCCL,places sum to TOTAL,11,11,pass
+2016,fatal,CCL,causes sum to TOTAL,6,6,pass
+2016,fatal,CCL,places sum to TOTAL,6,6,pass
+2016,fatal,ECL,causes sum to TOTAL,12,12,pass
+2016,fatal,ECL,places sum to TOTAL,12,12,pass
+2016,fatal,MCL,causes sum to TOTAL,2,2,pass
+2016,fatal,MCL,places sum to TOTAL,2,2,pass
+2016,fatal,NCL,causes sum to TOTAL,4,4,pass
+2016,fatal,NCL,places sum to TOTAL,4,4,pass
+2016,fatal,NEC,causes sum to TOTAL,0,0,pass
+2016,fatal,NEC,places sum to TOTAL,0,0,pass
+2016,fatal,SECL,causes sum to TOTAL,10,10,pass
+2016,fatal,SECL,places sum to TOTAL,10,10,pass
+2016,fatal,WCL,causes sum to TOTAL,6,6,pass
+2016,fatal,WCL,places sum to TOTAL,6,6,pass
+2016,fatal,CIL,causes sum to TOTAL,51,51,pass
+2016,fatal,CIL,places sum to TOTAL,51,51,pass
+2016,fatal,SCCL,causes sum to TOTAL,10,10,pass
+2016,fatal,SCCL,places sum to TOTAL,10,10,pass
+2016,fatal,IISCO,causes sum to TOTAL,1,1,pass
+2016,fatal,IISCO,places sum to TOTAL,1,1,pass
+2016,fatal,NLC,causes sum to TOTAL,2,2,pass
+2016,fatal,NLC,places sum to TOTAL,2,2,pass
+2016,fatal,TISCO,causes sum to TOTAL,2,2,pass
+2016,fatal,TISCO,places sum to TOTAL,2,2,pass
+2016,fatal,OTHERS,causes sum to TOTAL,1,1,pass
+2016,fatal,OTHERS,places sum to TOTAL,1,1,pass
+2016,fatal,TOTAL,causes sum to TOTAL,67,67,pass
+2016,fatal,TOTAL,places sum to TOTAL,67,67,pass
+2016,fatal,Aboveground,subsidiaries sum to CIL,8,8,pass
+2016,fatal,Aboveground,companies sum to TOTAL column,11,11,pass
+2016,fatal,Trucks,subsidiaries sum to CIL,11,11,pass
+2016,fatal,Trucks,companies sum to TOTAL column,11,11,pass
+2016,fatal,Belowground,subsidiaries sum to CIL,18,18,pass
+2016,fatal,Belowground,companies sum to TOTAL column,26,26,pass
+2016,fatal,TOTAL,subsidiaries sum to CIL,51,51,pass
+2016,fatal,TOTAL,companies sum to TOTAL column,67,67,pass
+2016,fatal,Fall of Sides,subsidiaries sum to CIL,4,4,pass
+2016,fatal,Fall of Sides,companies sum to TOTAL column,5,5,pass
+2016,fatal,Other causes,subsidiaries sum to CIL,6,6,pass
+2016,fatal,Other causes,companies sum to TOTAL column,10,10,pass
+2016,fatal,Other Machinery,subsidiaries sum to CIL,10,10,pass
+2016,fatal,Other Machinery,companies sum to TOTAL column,13,13,pass
+2016,fatal,Fall of Persons,subsidiaries sum to CIL,3,3,pass
+2016,fatal,Fall of Persons,companies sum to TOTAL column,4,4,pass
+2016,fatal,Opencast,subsidiaries sum to CIL,25,25,pass
+2016,fatal,Opencast,companies sum to TOTAL column,30,30,pass
+2016,fatal,Fall of Objects,subsidiaries sum to CIL,2,2,pass
+2016,fatal,Fall of Objects,companies sum to TOTAL column,2,2,pass
+2016,fatal,Dumpers,subsidiaries sum to CIL,8,8,pass
+2016,fatal,Dumpers,companies sum to TOTAL column,9,9,pass
+2016,fatal,Explosives,subsidiaries sum to CIL,0,0,pass
+2016,fatal,Explosives,companies sum to TOTAL column,0,0,pass
+2016,fatal,Fall of Roof,subsidiaries sum to CIL,5,5,pass
+2016,fatal,Fall of Roof,companies sum to TOTAL column,8,8,pass
+2016,fatal,Rope Haulage,subsidiaries sum to CIL,2,2,pass
+2016,fatal,Rope Haulage,companies sum to TOTAL column,5,5,pass
+2016,serious,BCCL,causes sum to TOTAL,6,6,pass
+2016,serious,BCCL,places sum to TOTAL,6,6,pass
+2016,serious,CCL,causes sum to TOTAL,7,7,pass
+2016,serious,CCL,places sum to TOTAL,7,7,pass
+2016,serious,ECL,causes sum to TOTAL,19,19,pass
+2016,serious,ECL,places sum to TOTAL,19,19,pass
+2016,serious,MCL,causes sum to TOTAL,4,4,pass
+2016,serious,MCL,places sum to TOTAL,4,4,pass
+2016,serious,NCL,causes sum to TOTAL,9,9,pass
+2016,serious,NCL,places sum to TOTAL,9,9,pass
+2016,serious,NEC,causes sum to TOTAL,0,0,pass
+2016,serious,NEC,places sum to TOTAL,0,0,pass
+2016,serious,SECL,causes sum to TOTAL,23,23,pass
+2016,serious,SECL,places sum to TOTAL,23,23,pass
+2016,serious,WCL,causes sum to TOTAL,17,17,pass
+2016,serious,WCL,places sum to TOTAL,17,17,pass
+2016,serious,CIL,causes sum to TOTAL,85,85,pass
+2016,serious,CIL,places sum to TOTAL,85,85,pass
+2016,serious,SCCL,causes sum to TOTAL,177,177,pass
+2016,serious,SCCL,places sum to TOTAL,177,177,pass
+2016,serious,IISCO,causes sum to TOTAL,1,1,pass
+2016,serious,IISCO,places sum to TOTAL,1,1,pass
+2016,serious,NLC,causes sum to TOTAL,1,1,pass
+2016,serious,NLC,places sum to TOTAL,1,1,pass
+2016,serious,TISCO,causes sum to TOTAL,1,1,pass
+2016,serious,TISCO,places sum to TOTAL,1,1,pass
+2016,serious,OTHERS,causes sum to TOTAL,4,4,pass
+2016,serious,OTHERS,places sum to TOTAL,4,4,pass
+2016,serious,TOTAL,causes sum to TOTAL,269,269,pass
+2016,serious,TOTAL,places sum to TOTAL,269,269,pass
+2016,serious,Aboveground,subsidiaries sum to CIL,15,15,pass
+2016,serious,Aboveground,companies sum to TOTAL column,44,44,pass
+2016,serious,Trucks,subsidiaries sum to CIL,4,4,pass
+2016,serious,Trucks,companies sum to TOTAL column,6,6,pass
+2016,serious,Belowground,subsidiaries sum to CIL,48,48,pass
+2016,serious,Belowground,companies sum to TOTAL column,178,178,pass
+2016,serious,TOTAL,subsidiaries sum to CIL,85,85,pass
+2016,serious,TOTAL,companies sum to TOTAL column,269,269,pass
+2016,serious,Fall of Sides,subsidiaries sum to CIL,6,6,pass
+2016,serious,Fall of Sides,companies sum to TOTAL column,8,8,pass
+2016,serious,Other causes,subsidiaries sum to CIL,7,7,pass
+2016,serious,Other causes,companies sum to TOTAL column,55,55,pass
+2016,serious,Other Machinery,subsidiaries sum to CIL,13,13,pass
+2016,serious,Other Machinery,companies sum to TOTAL column,24,24,pass
+2016,serious,Fall of Persons,subsidiaries sum to CIL,25,25,pass
+2016,serious,Fall of Persons,companies sum to TOTAL column,87,87,pass
+2016,serious,Opencast,subsidiaries sum to CIL,22,22,pass
+2016,serious,Opencast,companies sum to TOTAL column,47,47,pass
+2016,serious,Fall of Objects,subsidiaries sum to CIL,8,8,pass
+2016,serious,Fall of Objects,companies sum to TOTAL column,43,43,pass
+2016,serious,Dumpers,subsidiaries sum to CIL,6,6,pass
+2016,serious,Dumpers,companies sum to TOTAL column,6,6,pass
+2016,serious,Explosives,subsidiaries sum to CIL,3,3,pass
+2016,serious,Explosives,companies sum to TOTAL column,3,3,pass
+2016,serious,Fall of Roof,subsidiaries sum to CIL,9,9,pass
+2016,serious,Fall of Roof,companies sum to TOTAL column,11,11,pass
+2016,serious,Rope Haulage,subsidiaries sum to CIL,4,4,pass
+2016,serious,Rope Haulage,companies sum to TOTAL column,26,26,pass
+2017,fatal,BCCL,causes sum to TOTAL,2,2,pass
+2017,fatal,BCCL,places sum to TOTAL,2,2,pass
+2017,fatal,CCL,causes sum to TOTAL,7,7,pass
+2017,fatal,CCL,places sum to TOTAL,7,7,pass
+2017,fatal,ECL,causes sum to TOTAL,10,10,pass
+2017,fatal,ECL,places sum to TOTAL,10,10,pass
+2017,fatal,MCL,causes sum to TOTAL,5,5,pass
+2017,fatal,MCL,places sum to TOTAL,5,5,pass
+2017,fatal,NCL,causes sum to TOTAL,4,4,pass
+2017,fatal,NCL,places sum to TOTAL,4,4,pass
+2017,fatal,NEC,causes sum to TOTAL,0,0,pass
+2017,fatal,NEC,places sum to TOTAL,0,0,pass
+2017,fatal,SECL,causes sum to TOTAL,8,8,pass
+2017,fatal,SECL,places sum to TOTAL,8,8,pass
+2017,fatal,WCL,causes sum to TOTAL,5,5,pass
+2017,fatal,WCL,places sum to TOTAL,5,5,pass
+2017,fatal,CIL,causes sum to TOTAL,41,41,pass
+2017,fatal,CIL,places sum to TOTAL,41,41,pass
+2017,fatal,SCCL,causes sum to TOTAL,12,12,pass
+2017,fatal,SCCL,places sum to TOTAL,12,12,pass
+2017,fatal,IISCO,causes sum to TOTAL,0,0,pass
+2017,fatal,IISCO,places sum to TOTAL,0,0,pass
+2017,fatal,NLC,causes sum to TOTAL,1,1,pass
+2017,fatal,NLC,places sum to TOTAL,1,1,pass
+2017,fatal,TISCO,causes sum to TOTAL,0,0,pass
+2017,fatal,TISCO,places sum to TOTAL,0,0,pass
+2017,fatal,OTHERS,causes sum to TOTAL,2,2,pass
+2017,fatal,OTHERS,places sum to TOTAL,2,2,pass
+2017,fatal,TOTAL,causes sum to TOTAL,56,56,pass
+2017,fatal,TOTAL,places sum to TOTAL,56,56,pass
+2017,fatal,Aboveground,subsidiaries sum to CIL,5,5,pass
+2017,fatal,Aboveground,companies sum to TOTAL column,9,9,pass
+2017,fatal,Trucks,subsidiaries sum to CIL,7,7,pass
+2017,fatal,Trucks,companies sum to TOTAL column,9,9,pass
+2017,fatal,Belowground,subsidiaries sum to CIL,14,14,pass
+2017,fatal,Belowground,companies sum to TOTAL column,18,18,pass
+2017,fatal,TOTAL,subsidiaries sum to CIL,41,41,pass
+2017,fatal,TOTAL,companies sum to TOTAL column,56,56,pass
+2017,fatal,Fall of Sides,subsidiaries sum to CIL,4,4,pass
+2017,fatal,Fall of Sides,companies sum to TOTAL column,5,5,pass
+2017,fatal,Other causes,subsidiaries sum to CIL,6,6,pass
+2017,fatal,Other causes,companies sum to TOTAL column,6,6,pass
+2017,fatal,Other Machinery,subsidiaries sum to CIL,7,7,pass
+2017,fatal,Other Machinery,companies sum to TOTAL column,12,12,pass
+2017,fatal,Fall of Persons,subsidiaries sum to CIL,1,1,pass
+2017,fatal,Fall of Persons,companies sum to TOTAL column,2,2,pass
+2017,fatal,Opencast,subsidiaries sum to CIL,22,22,pass
+2017,fatal,Opencast,companies sum to TOTAL column,29,29,pass
+2017,fatal,Fall of Objects,subsidiaries sum to CIL,1,1,pass
+2017,fatal,Fall of Objects,companies sum to TOTAL column,2,2,pass
+2017,fatal,Dumpers,subsidiaries sum to CIL,8,8,pass
+2017,fatal,Dumpers,companies sum to TOTAL column,10,10,pass
+2017,fatal,Explosives,subsidiaries sum to CIL,2,2,pass
+2017,fatal,Explosives,companies sum to TOTAL column,2,2,pass
+2017,fatal,Fall of Roof,subsidiaries sum to CIL,3,3,pass
+2017,fatal,Fall of Roof,companies sum to TOTAL column,3,3,pass
+2017,fatal,Rope Haulage,subsidiaries sum to CIL,2,2,pass
+2017,fatal,Rope Haulage,companies sum to TOTAL column,5,5,pass
+2017,serious,BCCL,causes sum to TOTAL,5,5,pass
+2017,serious,BCCL,places sum to TOTAL,5,5,pass
+2017,serious,CCL,causes sum to TOTAL,3,3,pass
+2017,serious,CCL,places sum to TOTAL,3,3,pass
+2017,serious,ECL,causes sum to TOTAL,6,6,pass
+2017,serious,ECL,places sum to TOTAL,6,6,pass
+2017,serious,MCL,causes sum to TOTAL,2,2,pass
+2017,serious,MCL,places sum to TOTAL,2,2,pass
+2017,serious,NCL,causes sum to TOTAL,6,6,pass
+2017,serious,NCL,places sum to TOTAL,6,6,pass
+2017,serious,NEC,causes sum to TOTAL,0,0,pass
+2017,serious,NEC,places sum to TOTAL,0,0,pass
+2017,serious,SECL,causes sum to TOTAL,11,11,pass
+2017,serious,SECL,places sum to TOTAL,11,11,pass
+2017,serious,WCL,causes sum to TOTAL,8,8,pass
+2017,serious,WCL,places sum to TOTAL,8,8,pass
+2017,serious,CIL,causes sum to TOTAL,41,41,pass
+2017,serious,CIL,places sum to TOTAL,41,41,pass
+2017,serious,SCCL,causes sum to TOTAL,219,219,pass
+2017,serious,SCCL,places sum to TOTAL,219,219,pass
+2017,serious,IISCO,causes sum to TOTAL,0,0,pass
+2017,serious,IISCO,places sum to TOTAL,0,0,pass
+2017,serious,NLC,causes sum to TOTAL,0,0,pass
+2017,serious,NLC,places sum to TOTAL,0,0,pass
+2017,serious,TISCO,causes sum to TOTAL,5,5,pass
+2017,serious,TISCO,places sum to TOTAL,5,5,pass
+2017,serious,OTHERS,causes sum to TOTAL,1,1,pass
+2017,serious,OTHERS,places sum to TOTAL,1,1,pass
+2017,serious,TOTAL,causes sum to TOTAL,266,266,pass
+2017,serious,TOTAL,places sum to TOTAL,266,266,pass
+2017,serious,Aboveground,subsidiaries sum to CIL,7,7,pass
+2017,serious,Aboveground,companies sum to TOTAL column,44,44,pass
+2017,serious,Trucks,subsidiaries sum to CIL,1,1,pass
+2017,serious,Trucks,companies sum to TOTAL column,4,4,pass
+2017,serious,Belowground,subsidiaries sum to CIL,22,22,pass
+2017,serious,Belowground,companies sum to TOTAL column,190,190,pass
+2017,serious,TOTAL,subsidiaries sum to CIL,41,41,pass
+2017,serious,TOTAL,companies sum to TOTAL column,266,266,pass
+2017,serious,Fall of Sides,subsidiaries sum to CIL,5,5,pass
+2017,serious,Fall of Sides,companies sum to TOTAL column,16,16,pass
+2017,serious,Other causes,subsidiaries sum to CIL,10,10,pass
+2017,serious,Other causes,companies sum to TOTAL column,43,43,pass
+2017,serious,Other Machinery,subsidiaries sum to CIL,10,10,pass
+2017,serious,Other Machinery,companies sum to TOTAL column,20,20,pass
+2017,serious,Fall of Persons,subsidiaries sum to CIL,11,11,pass
+2017,serious,Fall of Persons,companies sum to TOTAL column,86,86,pass
+2017,serious,Opencast,subsidiaries sum to CIL,12,12,pass
+2017,serious,Opencast,companies sum to TOTAL column,32,32,pass
+2017,serious,Fall of Objects,subsidiaries sum to CIL,1,1,pass
+2017,serious,Fall of Objects,companies sum to TOTAL column,63,63,pass
+2017,serious,Dumpers,subsidiaries sum to CIL,1,1,pass
+2017,serious,Dumpers,companies sum to TOTAL column,4,4,pass
+2017,serious,Explosives,subsidiaries sum to CIL,1,1,pass
+2017,serious,Explosives,companies sum to TOTAL column,3,3,pass
+2017,serious,Fall of Roof,subsidiaries sum to CIL,1,1,pass
+2017,serious,Fall of Roof,companies sum to TOTAL column,7,7,pass
+2017,serious,Rope Haulage,subsidiaries sum to CIL,0,0,pass
+2017,serious,Rope Haulage,companies sum to TOTAL column,20,20,pass
+2018,fatal,BCCL,causes sum to TOTAL,4,4,pass
+2018,fatal,BCCL,places sum to TOTAL,4,4,pass
+2018,fatal,CCL,causes sum to TOTAL,5,5,pass
+2018,fatal,CCL,places sum to TOTAL,5,5,pass
+2018,fatal,ECL,causes sum to TOTAL,1,1,pass
+2018,fatal,ECL,places sum to TOTAL,1,1,pass
+2018,fatal,MCL,causes sum to TOTAL,8,8,pass
+2018,fatal,MCL,places sum to TOTAL,8,8,pass
+2018,fatal,NCL,causes sum to TOTAL,4,4,pass
+2018,fatal,NCL,places sum to TOTAL,4,4,pass
+2018,fatal,NEC,causes sum to TOTAL,0,0,pass
+2018,fatal,NEC,places sum to TOTAL,0,0,pass
+2018,fatal,SECL,causes sum to TOTAL,13,13,pass
+2018,fatal,SECL,places sum to TOTAL,13,13,pass
+2018,fatal,WCL,causes sum to TOTAL,3,3,pass
+2018,fatal,WCL,places sum to TOTAL,3,3,pass
+2018,fatal,CIL,causes sum to TOTAL,38,38,pass
+2018,fatal,CIL,places sum to TOTAL,38,38,pass
+2018,fatal,SCCL,causes sum to TOTAL,8,8,pass
+2018,fatal,SCCL,places sum to TOTAL,8,8,pass
+2018,fatal,IISCO,causes sum to TOTAL,0,0,pass
+2018,fatal,IISCO,places sum to TOTAL,0,0,pass
+2018,fatal,NLC,causes sum to TOTAL,1,1,pass
+2018,fatal,NLC,places sum to TOTAL,1,1,pass
+2018,fatal,TISCO,causes sum to TOTAL,0,0,pass
+2018,fatal,TISCO,places sum to TOTAL,0,0,pass
+2018,fatal,OTHERS,causes sum to TOTAL,2,2,pass
+2018,fatal,OTHERS,places sum to TOTAL,2,2,pass
+2018,fatal,TOTAL,causes sum to TOTAL,49,49,pass
+2018,fatal,TOTAL,places sum to TOTAL,49,49,pass
+2018,fatal,Aboveground,subsidiaries sum to CIL,7,7,pass
+2018,fatal,Aboveground,companies sum to TOTAL column,8,8,pass
+2018,fatal,Trucks,subsidiaries sum to CIL,3,3,pass
+2018,fatal,Trucks,companies sum to TOTAL column,5,5,pass
+2018,fatal,Belowground,subsidiaries sum to CIL,10,10,pass
+2018,fatal,Belowground,companies sum to TOTAL column,12,12,pass
+2018,fatal,TOTAL,subsidiaries sum to CIL,38,38,pass
+2018,fatal,TOTAL,companies sum to TOTAL column,49,49,pass
+2018,fatal,Fall of Sides,subsidiaries sum to CIL,2,2,pass
+2018,fatal,Fall of Sides,companies sum to TOTAL column,2,2,pass
+2018,fatal,Other causes,subsidiaries sum to CIL,9,9,pass
+2018,fatal,Other causes,companies sum to TOTAL column,11,11,pass
+2018,fatal,Other Machinery,subsidiaries sum to CIL,8,8,pass
+2018,fatal,Other Machinery,companies sum to TOTAL column,11,11,pass
+2018,fatal,Fall of Persons,subsidiaries sum to CIL,2,2,pass
+2018,fatal,Fall of Persons,companies sum to TOTAL column,3,3,pass
+2018,fatal,Opencast,subsidiaries sum to CIL,21,21,pass
+2018,fatal,Opencast,companies sum to TOTAL column,29,29,pass
+2018,fatal,Fall of Objects,subsidiaries sum to CIL,0,0,pass
+2018,fatal,Fall of Objects,companies sum to TOTAL column,0,0,pass
+2018,fatal,Dumpers,subsidiaries sum to CIL,8,8,pass
+2018,fatal,Dumpers,companies sum to TOTAL column,10,10,pass
+2018,fatal,Explosives,subsidiaries sum to CIL,2,2,pass
+2018,fatal,Explosives,companies sum to TOTAL column,2,2,pass
+2018,fatal,Fall of Roof,subsidiaries sum to CIL,3,3,pass
+2018,fatal,Fall of Roof,companies sum to TOTAL column,3,3,pass
+2018,fatal,Rope Haulage,subsidiaries sum to CIL,1,1,pass
+2018,fatal,Rope Haulage,companies sum to TOTAL column,2,2,pass
+2018,serious,BCCL,causes sum to TOTAL,6,6,pass
+2018,serious,BCCL,places sum to TOTAL,6,6,pass
+2018,serious,CCL,causes sum to TOTAL,5,5,pass
+2018,serious,CCL,places sum to TOTAL,5,5,pass
+2018,serious,ECL,causes sum to TOTAL,9,9,pass
+2018,serious,ECL,places sum to TOTAL,9,9,pass
+2018,serious,MCL,causes sum to TOTAL,2,2,pass
+2018,serious,MCL,places sum to TOTAL,2,2,pass
+2018,serious,NCL,causes sum to TOTAL,7,7,pass
+2018,serious,NCL,places sum to TOTAL,7,7,pass
+2018,serious,NEC,causes sum to TOTAL,0,0,pass
+2018,serious,NEC,places sum to TOTAL,0,0,pass
+2018,serious,SECL,causes sum to TOTAL,12,12,pass
+2018,serious,SECL,places sum to TOTAL,12,12,pass
+2018,serious,WCL,causes sum to TOTAL,14,14,pass
+2018,serious,WCL,places sum to TOTAL,14,14,pass
+2018,serious,CIL,causes sum to TOTAL,55,55,pass
+2018,serious,CIL,places sum to TOTAL,55,55,pass
+2018,serious,SCCL,causes sum to TOTAL,207,207,pass
+2018,serious,SCCL,places sum to TOTAL,207,207,pass
+2018,serious,IISCO,causes sum to TOTAL,1,1,pass
+2018,serious,IISCO,places sum to TOTAL,1,1,pass
+2018,serious,NLC,causes sum to TOTAL,0,0,pass
+2018,serious,NLC,places sum to TOTAL,0,0,pass
+2018,serious,TISCO,causes sum to TOTAL,0,0,pass
+2018,serious,TISCO,places sum to TOTAL,0,0,pass
+2018,serious,OTHERS,causes sum to TOTAL,2,2,pass
+2018,serious,OTHERS,places sum to TOTAL,2,2,pass
+2018,serious,TOTAL,causes sum to TOTAL,265,265,pass
+2018,serious,TOTAL,places sum to TOTAL,265,265,pass
+2018,serious,Aboveground,subsidiaries sum to CIL,9,9,pass
+2018,serious,Aboveground,companies sum to TOTAL column,48,48,pass
+2018,serious,Trucks,subsidiaries sum to CIL,1,1,pass
+2018,serious,Trucks,companies sum to TOTAL column,5,5,pass
+2018,serious,Belowground,subsidiaries sum to CIL,30,30,pass
+2018,serious,Belowground,companies sum to TOTAL column,174,174,pass
+2018,serious,TOTAL,subsidiaries sum to CIL,55,55,pass
+2018,serious,TOTAL,companies sum to TOTAL column,265,265,pass
+2018,serious,Fall of Sides,subsidiaries sum to CIL,5,5,pass
+2018,serious,Fall of Sides,companies sum to TOTAL column,14,14,pass
+2018,serious,Other causes,subsidiaries sum to CIL,10,10,pass
+2018,serious,Other causes,companies sum to TOTAL column,50,50,pass
+2018,serious,Other Machinery,subsidiaries sum to CIL,13,13,pass
+2018,serious,Other Machinery,companies sum to TOTAL column,44,44,pass
+2018,serious,Fall of Persons,subsidiaries sum to CIL,11,11,pass
+2018,serious,Fall of Persons,companies sum to TOTAL column,74,74,pass
+2018,serious,Opencast,subsidiaries sum to CIL,16,16,pass
+2018,serious,Opencast,companies sum to TOTAL column,43,43,pass
+2018,serious,Fall of Objects,subsidiaries sum to CIL,5,5,pass
+2018,serious,Fall of Objects,companies sum to TOTAL column,40,40,pass
+2018,serious,Dumpers,subsidiaries sum to CIL,5,5,pass
+2018,serious,Dumpers,companies sum to TOTAL column,8,8,pass
+2018,serious,Explosives,subsidiaries sum to CIL,0,0,pass
+2018,serious,Explosives,companies sum to TOTAL column,1,1,pass
+2018,serious,Fall of Roof,subsidiaries sum to CIL,4,4,pass
+2018,serious,Fall of Roof,companies sum to TOTAL column,9,9,pass
+2018,serious,Rope Haulage,subsidiaries sum to CIL,1,1,pass
+2018,serious,Rope Haulage,companies sum to TOTAL column,20,20,pass
+2019,fatal,BCCL,causes sum to TOTAL,7,7,pass
+2019,fatal,BCCL,places sum to TOTAL,7,7,pass
+2019,fatal,CCL,causes sum to TOTAL,2,2,pass
+2019,fatal,CCL,places sum to TOTAL,2,2,pass
+2019,fatal,ECL,causes sum to TOTAL,8,8,pass
+2019,fatal,ECL,places sum to TOTAL,8,8,pass
+2019,fatal,MCL,causes sum to TOTAL,7,7,pass
+2019,fatal,MCL,places sum to TOTAL,7,7,pass
+2019,fatal,NCL,causes sum to TOTAL,3,3,pass
+2019,fatal,NCL,places sum to TOTAL,3,3,pass
+2019,fatal,NEC,causes sum to TOTAL,0,0,pass
+2019,fatal,NEC,places sum to TOTAL,0,0,pass
+2019,fatal,SECL,causes sum to TOTAL,7,7,pass
+2019,fatal,SECL,places sum to TOTAL,7,7,pass
+2019,fatal,WCL,causes sum to TOTAL,3,3,pass
+2019,fatal,WCL,places sum to TOTAL,3,3,pass
+2019,fatal,CIL,causes sum to TOTAL,37,37,pass
+2019,fatal,CIL,places sum to TOTAL,37,37,pass
+2019,fatal,SCCL,causes sum to TOTAL,8,8,pass
+2019,fatal,SCCL,places sum to TOTAL,8,8,pass
+2019,fatal,IISCO,causes sum to TOTAL,1,1,pass
+2019,fatal,IISCO,places sum to TOTAL,1,1,pass
+2019,fatal,NLC,causes sum to TOTAL,2,2,pass
+2019,fatal,NLC,places sum to TOTAL,2,2,pass
+2019,fatal,TISCO,causes sum to TOTAL,1,1,pass
+2019,fatal,TISCO,places sum to TOTAL,1,1,pass
+2019,fatal,OTHERS,causes sum to TOTAL,2,2,pass
+2019,fatal,OTHERS,places sum to TOTAL,2,2,pass
+2019,fatal,TOTAL,causes sum to TOTAL,51,51,pass
+2019,fatal,TOTAL,places sum to TOTAL,51,51,pass
+2019,fatal,Aboveground,subsidiaries sum to CIL,8,8,pass
+2019,fatal,Aboveground,companies sum to TOTAL column,10,10,pass
+2019,fatal,Trucks,subsidiaries sum to CIL,5,5,pass
+2019,fatal,Trucks,companies sum to TOTAL column,6,6,pass
+2019,fatal,Belowground,subsidiaries sum to CIL,13,13,pass
+2019,fatal,Belowground,companies sum to TOTAL column,19,19,pass
+2019,fatal,TOTAL,subsidiaries sum to CIL,37,37,pass
+2019,fatal,TOTAL,companies sum to TOTAL column,51,51,pass
+2019,fatal,Fall of Sides,subsidiaries sum to CIL,2,2,pass
+2019,fatal,Fall of Sides,companies sum to TOTAL column,4,4,pass
+2019,fatal,Other causes,subsidiaries sum to CIL,7,7,pass
+2019,fatal,Other causes,companies sum to TOTAL column,9,9,pass
+2019,fatal,Other Machinery,subsidiaries sum to CIL,11,11,pass
+2019,fatal,Other Machinery,companies sum to TOTAL column,14,14,pass
+2019,fatal,Fall of Persons,subsidiaries sum to CIL,5,5,pass
+2019,fatal,Fall of Persons,companies sum to TOTAL column,5,5,pass
+2019,fatal,Opencast,subsidiaries sum to CIL,16,16,pass
+2019,fatal,Opencast,companies sum to TOTAL column,22,22,pass
+2019,fatal,Fall of Objects,subsidiaries sum to CIL,2,2,pass
+2019,fatal,Fall of Objects,companies sum to TOTAL column,3,3,pass
+2019,fatal,Dumpers,subsidiaries sum to CIL,3,3,pass
+2019,fatal,Dumpers,companies sum to TOTAL column,6,6,pass
+2019,fatal,Explosives,subsidiaries sum to CIL,1,1,pass
+2019,fatal,Explosives,companies sum to TOTAL column,1,1,pass
+2019,fatal,Fall of Roof,subsidiaries sum to CIL,1,1,pass
+2019,fatal,Fall of Roof,companies sum to TOTAL column,2,2,pass
+2019,fatal,Rope Haulage,subsidiaries sum to CIL,0,0,pass
+2019,fatal,Rope Haulage,companies sum to TOTAL column,1,1,pass
+2019,serious,BCCL,causes sum to TOTAL,4,4,pass
+2019,serious,BCCL,places sum to TOTAL,4,4,pass
+2019,serious,CCL,causes sum to TOTAL,1,1,pass
+2019,serious,CCL,places sum to TOTAL,1,1,pass
+2019,serious,ECL,causes sum to TOTAL,11,11,pass
+2019,serious,ECL,places sum to TOTAL,11,11,pass
+2019,serious,MCL,causes sum to TOTAL,2,2,pass
+2019,serious,MCL,places sum to TOTAL,2,2,pass
+2019,serious,NCL,causes sum to TOTAL,2,2,pass
+2019,serious,NCL,places sum to TOTAL,2,2,pass
+2019,serious,NEC,causes sum to TOTAL,0,0,pass
+2019,serious,NEC,places sum to TOTAL,0,0,pass
+2019,serious,SECL,causes sum to TOTAL,14,14,pass
+2019,serious,SECL,places sum to TOTAL,14,14,pass
+2019,serious,WCL,causes sum to TOTAL,14,14,pass
+2019,serious,WCL,places sum to TOTAL,14,14,pass
+2019,serious,CIL,causes sum to TOTAL,48,48,pass
+2019,serious,CIL,places sum to TOTAL,48,48,pass
+2019,serious,SCCL,causes sum to TOTAL,143,143,pass
+2019,serious,SCCL,places sum to TOTAL,143,143,pass
+2019,serious,IISCO,causes sum to TOTAL,0,0,pass
+2019,serious,IISCO,places sum to TOTAL,0,0,pass
+2019,serious,NLC,causes sum to TOTAL,0,0,pass
+2019,serious,NLC,places sum to TOTAL,0,0,pass
+2019,serious,TISCO,causes sum to TOTAL,2,2,pass
+2019,serious,TISCO,places sum to TOTAL,2,2,pass
+2019,serious,OTHERS,causes sum to TOTAL,0,0,pass
+2019,serious,OTHERS,places sum to TOTAL,0,0,pass
+2019,serious,TOTAL,causes sum to TOTAL,193,193,pass
+2019,serious,TOTAL,places sum to TOTAL,193,193,pass
+2019,serious,Aboveground,subsidiaries sum to CIL,10,10,pass
+2019,serious,Aboveground,companies sum to TOTAL column,36,36,pass
+2019,serious,Trucks,subsidiaries sum to CIL,0,0,pass
+2019,serious,Trucks,companies sum to TOTAL column,3,3,pass
+2019,serious,Belowground,subsidiaries sum to CIL,25,25,pass
+2019,serious,Belowground,companies sum to TOTAL column,127,127,pass
+2019,serious,TOTAL,subsidiaries sum to CIL,48,48,pass
+2019,serious,TOTAL,companies sum to TOTAL column,193,193,pass
+2019,serious,Fall of Sides,subsidiaries sum to CIL,1,1,pass
+2019,serious,Fall of Sides,companies sum to TOTAL column,9,9,pass
+2019,serious,Other causes,subsidiaries sum to CIL,11,11,pass
+2019,serious,Other causes,companies sum to TOTAL column,39,39,pass
+2019,serious,Other Machinery,subsidiaries sum to CIL,13,13,pass
+2019,serious,Other Machinery,companies sum to TOTAL column,35,35,pass
+2019,serious,Fall of Persons,subsidiaries sum to CIL,13,13,pass
+2019,serious,Fall of Persons,companies sum to TOTAL column,52,52,pass
+2019,serious,Opencast,subsidiaries sum to CIL,13,13,pass
+2019,serious,Opencast,companies sum to TOTAL column,30,30,pass
+2019,serious,Fall of Objects,subsidiaries sum to CIL,5,5,pass
+2019,serious,Fall of Objects,companies sum to TOTAL column,27,27,pass
+2019,serious,Dumpers,subsidiaries sum to CIL,2,2,pass
+2019,serious,Dumpers,companies sum to TOTAL column,3,3,pass
+2019,serious,Explosives,subsidiaries sum to CIL,2,2,pass
+2019,serious,Explosives,companies sum to TOTAL column,2,2,pass
+2019,serious,Fall of Roof,subsidiaries sum to CIL,1,1,pass
+2019,serious,Fall of Roof,companies sum to TOTAL column,5,5,pass
+2019,serious,Rope Haulage,subsidiaries sum to CIL,0,0,pass
+2019,serious,Rope Haulage,companies sum to TOTAL column,18,18,pass
+2020,fatal,BCCL,causes sum to TOTAL,4,4,pass
+2020,fatal,BCCL,places sum to TOTAL,4,4,pass
+2020,fatal,CCL,causes sum to TOTAL,2,2,pass
+2020,fatal,CCL,places sum to TOTAL,2,2,pass
+2020,fatal,ECL,causes sum to TOTAL,7,7,pass
+2020,fatal,ECL,places sum to TOTAL,7,7,pass
+2020,fatal,MCL,causes sum to TOTAL,5,5,pass
+2020,fatal,MCL,places sum to TOTAL,5,5,pass
+2020,fatal,NCL,causes sum to TOTAL,2,2,pass
+2020,fatal,NCL,places sum to TOTAL,2,2,pass
+2020,fatal,NEC,causes sum to TOTAL,0,0,pass
+2020,fatal,NEC,places sum to TOTAL,0,0,pass
+2020,fatal,SECL,causes sum to TOTAL,12,12,pass
+2020,fatal,SECL,places sum to TOTAL,12,12,pass
+2020,fatal,WCL,causes sum to TOTAL,5,5,pass
+2020,fatal,WCL,places sum to TOTAL,5,5,pass
+2020,fatal,CIL,causes sum to TOTAL,37,37,pass
+2020,fatal,CIL,places sum to TOTAL,37,37,pass
+2020,fatal,SCCL,causes sum to TOTAL,9,9,pass
+2020,fatal,SCCL,places sum to TOTAL,9,9,pass
+2020,fatal,IISCO,causes sum to TOTAL,1,1,pass
+2020,fatal,IISCO,places sum to TOTAL,1,1,pass
+2020,fatal,NLC,causes sum to TOTAL,0,0,pass
+2020,fatal,NLC,places sum to TOTAL,0,0,pass
+2020,fatal,TISCO,causes sum to TOTAL,0,0,pass
+2020,fatal,TISCO,places sum to TOTAL,0,0,pass
+2020,fatal,OTHERS,causes sum to TOTAL,1,1,pass
+2020,fatal,OTHERS,places sum to TOTAL,1,1,pass
+2020,fatal,TOTAL,causes sum to TOTAL,48,48,pass
+2020,fatal,TOTAL,places sum to TOTAL,48,48,pass
+2020,fatal,Aboveground,subsidiaries sum to CIL,7,7,pass
+2020,fatal,Aboveground,companies sum to TOTAL column,9,9,pass
+2020,fatal,Trucks,subsidiaries sum to CIL,7,7,pass
+2020,fatal,Trucks,companies sum to TOTAL column,8,8,pass
+2020,fatal,Belowground,subsidiaries sum to CIL,11,11,pass
+2020,fatal,Belowground,companies sum to TOTAL column,15,15,pass
+2020,fatal,TOTAL,subsidiaries sum to CIL,37,37,pass
+2020,fatal,TOTAL,companies sum to TOTAL column,48,48,pass
+2020,fatal,Fall of Sides,subsidiaries sum to CIL,4,4,pass
+2020,fatal,Fall of Sides,companies sum to TOTAL column,4,4,pass
+2020,fatal,Other causes,subsidiaries sum to CIL,5,5,pass
+2020,fatal,Other causes,companies sum to TOTAL column,7,7,pass
+2020,fatal,Other Machinery,subsidiaries sum to CIL,8,8,pass
+2020,fatal,Other Machinery,companies sum to TOTAL column,8,8,pass
+2020,fatal,Fall of Persons,subsidiaries sum to CIL,2,2,pass
+2020,fatal,Fall of Persons,companies sum to TOTAL column,5,5,pass
+2020,fatal,Opencast,subsidiaries sum to CIL,19,19,pass
+2020,fatal,Opencast,companies sum to TOTAL column,24,24,pass
+2020,fatal,Fall of Objects,subsidiaries sum to CIL,1,1,pass
+2020,fatal,Fall of Objects,companies sum to TOTAL column,1,1,pass
+2020,fatal,Dumpers,subsidiaries sum to CIL,5,5,pass
+2020,fatal,Dumpers,companies sum to TOTAL column,7,7,pass
+2020,fatal,Explosives,subsidiaries sum to CIL,1,1,pass
+2020,fatal,Explosives,companies sum to TOTAL column,3,3,pass
+2020,fatal,Fall of Roof,subsidiaries sum to CIL,3,3,pass
+2020,fatal,Fall of Roof,companies sum to TOTAL column,4,4,pass
+2020,fatal,Rope Haulage,subsidiaries sum to CIL,1,1,pass
+2020,fatal,Rope Haulage,companies sum to TOTAL column,1,1,pass
+2020,serious,BCCL,causes sum to TOTAL,5,5,pass
+2020,serious,BCCL,places sum to TOTAL,5,5,pass
+2020,serious,CCL,causes sum to TOTAL,1,1,pass
+2020,serious,CCL,places sum to TOTAL,1,1,pass
+2020,serious,ECL,causes sum to TOTAL,8,8,pass
+2020,serious,ECL,places sum to TOTAL,8,8,pass
+2020,serious,MCL,causes sum to TOTAL,2,2,pass
+2020,serious,MCL,places sum to TOTAL,2,2,pass
+2020,serious,NCL,causes sum to TOTAL,5,5,pass
+2020,serious,NCL,places sum to TOTAL,5,5,pass
+2020,serious,NEC,causes sum to TOTAL,0,0,pass
+2020,serious,NEC,places sum to TOTAL,0,0,pass
+2020,serious,SECL,causes sum to TOTAL,7,7,pass
+2020,serious,SECL,places sum to TOTAL,7,7,pass
+2020,serious,WCL,causes sum to TOTAL,4,4,pass
+2020,serious,WCL,places sum to TOTAL,4,4,pass
+2020,serious,CIL,causes sum to TOTAL,32,32,pass
+2020,serious,CIL,places sum to TOTAL,32,32,pass
+2020,serious,SCCL,causes sum to TOTAL,79,79,pass
+2020,serious,SCCL,places sum to TOTAL,79,79,pass
+2020,serious,IISCO,causes sum to TOTAL,1,1,pass
+2020,serious,IISCO,places sum to TOTAL,1,1,pass
+2020,serious,NLC,causes sum to TOTAL,0,0,pass
+2020,serious,NLC,places sum to TOTAL,0,0,pass
+2020,serious,TISCO,causes sum to TOTAL,4,4,pass
+2020,serious,TISCO,places sum to TOTAL,4,4,pass
+2020,serious,OTHERS,causes sum to TOTAL,1,1,pass
+2020,serious,OTHERS,places sum to TOTAL,1,1,pass
+2020,serious,TOTAL,causes sum to TOTAL,117,117,pass
+2020,serious,TOTAL,places sum to TOTAL,117,117,pass
+2020,serious,Aboveground,subsidiaries sum to CIL,10,10,pass
+2020,serious,Aboveground,companies sum to TOTAL column,28,28,pass
+2020,serious,Trucks,subsidiaries sum to CIL,1,1,pass
+2020,serious,Trucks,companies sum to TOTAL column,2,2,pass
+2020,serious,Belowground,subsidiaries sum to CIL,10,10,pass
+2020,serious,Belowground,companies sum to TOTAL column,68,68,pass
+2020,serious,TOTAL,subsidiaries sum to CIL,32,32,pass
+2020,serious,TOTAL,companies sum to TOTAL column,117,117,pass
+2020,serious,Fall of Sides,subsidiaries sum to CIL,1,1,pass
+2020,serious,Fall of Sides,companies sum to TOTAL column,2,2,pass
+2020,serious,Other causes,subsidiaries sum to CIL,7,7,pass
+2020,serious,Other causes,companies sum to TOTAL column,22,22,pass
+2020,serious,Other Machinery,subsidiaries sum to CIL,3,3,pass
+2020,serious,Other Machinery,companies sum to TOTAL column,12,12,pass
+2020,serious,Fall of Persons,subsidiaries sum to CIL,10,10,pass
+2020,serious,Fall of Persons,companies sum to TOTAL column,42,42,pass
+2020,serious,Opencast,subsidiaries sum to CIL,12,12,pass
+2020,serious,Opencast,companies sum to TOTAL column,21,21,pass
+2020,serious,Fall of Objects,subsidiaries sum to CIL,1,1,pass
+2020,serious,Fall of Objects,companies sum to TOTAL column,13,13,pass
+2020,serious,Dumpers,subsidiaries sum to CIL,3,3,pass
+2020,serious,Dumpers,companies sum to TOTAL column,4,4,pass
+2020,serious,Explosives,subsidiaries sum to CIL,1,1,pass
+2020,serious,Explosives,companies sum to TOTAL column,1,1,pass
+2020,serious,Fall of Roof,subsidiaries sum to CIL,3,3,pass
+2020,serious,Fall of Roof,companies sum to TOTAL column,5,5,pass
+2020,serious,Rope Haulage,subsidiaries sum to CIL,2,2,pass
+2020,serious,Rope Haulage,companies sum to TOTAL column,14,14,pass
+2021,fatal,BCCL,causes sum to TOTAL,3,3,pass
+2021,fatal,BCCL,places sum to TOTAL,3,3,pass
+2021,fatal,CCL,causes sum to TOTAL,2,2,pass
+2021,fatal,CCL,places sum to TOTAL,2,2,pass
+2021,fatal,ECL,causes sum to TOTAL,9,9,pass
+2021,fatal,ECL,places sum to TOTAL,9,9,pass
+2021,fatal,MCL,causes sum to TOTAL,2,2,pass
+2021,fatal,MCL,places sum to TOTAL,2,2,pass
+2021,fatal,NCL,causes sum to TOTAL,3,3,pass
+2021,fatal,NCL,places sum to TOTAL,3,3,pass
+2021,fatal,NEC,causes sum to TOTAL,0,0,pass
+2021,fatal,NEC,places sum to TOTAL,0,0,pass
+2021,fatal,SECL,causes sum to TOTAL,7,7,pass
+2021,fatal,SECL,places sum to TOTAL,7,7,pass
+2021,fatal,WCL,causes sum to TOTAL,6,6,pass
+2021,fatal,WCL,places sum to TOTAL,6,6,pass
+2021,fatal,CIL,causes sum to TOTAL,32,32,pass
+2021,fatal,CIL,places sum to TOTAL,32,32,pass
+2021,fatal,SCCL,causes sum to TOTAL,7,7,pass
+2021,fatal,SCCL,places sum to TOTAL,7,7,pass
+2021,fatal,IISCO,causes sum to TOTAL,0,0,pass
+2021,fatal,IISCO,places sum to TOTAL,0,0,pass
+2021,fatal,NLC,causes sum to TOTAL,0,0,pass
+2021,fatal,NLC,places sum to TOTAL,0,0,pass
+2021,fatal,TISCO,causes sum to TOTAL,1,1,pass
+2021,fatal,TISCO,places sum to TOTAL,1,1,pass
+2021,fatal,OTHERS,causes sum to TOTAL,3,3,pass
+2021,fatal,OTHERS,places sum to TOTAL,3,3,pass
+2021,fatal,TOTAL,causes sum to TOTAL,43,43,pass
+2021,fatal,TOTAL,places sum to TOTAL,43,43,pass
+2021,fatal,Aboveground,subsidiaries sum to CIL,4,4,pass
+2021,fatal,Aboveground,companies sum to TOTAL column,6,6,pass
+2021,fatal,Trucks,subsidiaries sum to CIL,5,5,pass
+2021,fatal,Trucks,companies sum to TOTAL column,7,7,pass
+2021,fatal,Belowground,subsidiaries sum to CIL,13,13,pass
+2021,fatal,Belowground,companies sum to TOTAL column,16,16,pass
+2021,fatal,TOTAL,subsidiaries sum to CIL,32,32,pass
+2021,fatal,TOTAL,companies sum to TOTAL column,43,43,pass
+2021,fatal,Fall of Sides,subsidiaries sum to CIL,3,3,pass
+2021,fatal,Fall of Sides,companies sum to TOTAL column,3,3,pass
+2021,fatal,Other causes,subsidiaries sum to CIL,7,7,pass
+2021,fatal,Other causes,companies sum to TOTAL column,8,8,pass
+2021,fatal,Other Machinery,subsidiaries sum to CIL,4,4,pass
+2021,fatal,Other Machinery,companies sum to TOTAL column,6,6,pass
+2021,fatal,Fall of Persons,subsidiaries sum to CIL,3,3,pass
+2021,fatal,Fall of Persons,companies sum to TOTAL column,4,4,pass
+2021,fatal,Opencast,subsidiaries sum to CIL,15,15,pass
+2021,fatal,Opencast,companies sum to TOTAL column,21,21,pass
+2021,fatal,Fall of Objects,subsidiaries sum to CIL,1,1,pass
+2021,fatal,Fall of Objects,companies sum to TOTAL column,2,2,pass
+2021,fatal,Dumpers,subsidiaries sum to CIL,3,3,pass
+2021,fatal,Dumpers,companies sum to TOTAL column,4,4,pass
+2021,fatal,Explosives,subsidiaries sum to CIL,2,2,pass
+2021,fatal,Explosives,companies sum to TOTAL column,2,2,pass
+2021,fatal,Fall of Roof,subsidiaries sum to CIL,3,3,pass
+2021,fatal,Fall of Roof,companies sum to TOTAL column,6,6,pass
+2021,fatal,Rope Haulage,subsidiaries sum to CIL,1,1,pass
+2021,fatal,Rope Haulage,companies sum to TOTAL column,1,1,pass
+2021,serious,BCCL,causes sum to TOTAL,7,7,pass
+2021,serious,BCCL,places sum to TOTAL,7,7,pass
+2021,serious,CCL,causes sum to TOTAL,2,2,pass
+2021,serious,CCL,places sum to TOTAL,2,2,pass
+2021,serious,ECL,causes sum to TOTAL,10,10,pass
+2021,serious,ECL,places sum to TOTAL,10,10,pass
+2021,serious,MCL,causes sum to TOTAL,3,3,pass
+2021,serious,MCL,places sum to TOTAL,3,3,pass
+2021,serious,NCL,causes sum to TOTAL,7,7,pass
+2021,serious,NCL,places sum to TOTAL,7,7,pass
+2021,serious,NEC,causes sum to TOTAL,0,0,pass
+2021,serious,NEC,places sum to TOTAL,0,0,pass
+2021,serious,SECL,causes sum to TOTAL,19,19,pass
+2021,serious,SECL,places sum to TOTAL,19,19,pass
+2021,serious,WCL,causes sum to TOTAL,5,5,pass
+2021,serious,WCL,places sum to TOTAL,5,5,pass
+2021,serious,CIL,causes sum to TOTAL,53,53,pass
+2021,serious,CIL,places sum to TOTAL,53,53,pass
+2021,serious,SCCL,causes sum to TOTAL,126,126,pass
+2021,serious,SCCL,places sum to TOTAL,126,126,pass
+2021,serious,IISCO,causes sum to TOTAL,1,1,pass
+2021,serious,IISCO,places sum to TOTAL,1,1,pass
+2021,serious,NLC,causes sum to TOTAL,1,1,pass
+2021,serious,NLC,places sum to TOTAL,1,1,pass
+2021,serious,TISCO,causes sum to TOTAL,5,5,pass
+2021,serious,TISCO,places sum to TOTAL,5,5,pass
+2021,serious,OTHERS,causes sum to TOTAL,0,0,pass
+2021,serious,OTHERS,places sum to TOTAL,0,0,pass
+2021,serious,TOTAL,causes sum to TOTAL,186,186,pass
+2021,serious,TOTAL,places sum to TOTAL,186,186,pass
+2021,serious,Aboveground,subsidiaries sum to CIL,17,17,pass
+2021,serious,Aboveground,companies sum to TOTAL column,46,46,pass
+2021,serious,Trucks,subsidiaries sum to CIL,1,1,pass
+2021,serious,Trucks,companies sum to TOTAL column,3,3,pass
+2021,serious,Belowground,subsidiaries sum to CIL,21,21,pass
+2021,serious,Belowground,companies sum to TOTAL column,108,108,pass
+2021,serious,TOTAL,subsidiaries sum to CIL,53,53,pass
+2021,serious,TOTAL,companies sum to TOTAL column,186,186,pass
+2021,serious,Fall of Sides,subsidiaries sum to CIL,2,2,pass
+2021,serious,Fall of Sides,companies sum to TOTAL column,7,7,pass
+2021,serious,Other causes,subsidiaries sum to CIL,4,4,pass
+2021,serious,Other causes,companies sum to TOTAL column,42,42,pass
+2021,serious,Other Machinery,subsidiaries sum to CIL,13,13,pass
+2021,serious,Other Machinery,companies sum to TOTAL column,25,25,pass
+2021,serious,Fall of Persons,subsidiaries sum to CIL,25,25,pass
+2021,serious,Fall of Persons,companies sum to TOTAL column,61,61,pass
+2021,serious,Opencast,subsidiaries sum to CIL,15,15,pass
+2021,serious,Opencast,companies sum to TOTAL column,32,32,pass
+2021,serious,Fall of Objects,subsidiaries sum to CIL,4,4,pass
+2021,serious,Fall of Objects,companies sum to TOTAL column,22,22,pass
+2021,serious,Dumpers,subsidiaries sum to CIL,2,2,pass
+2021,serious,Dumpers,companies sum to TOTAL column,6,6,pass
+2021,serious,Explosives,subsidiaries sum to CIL,0,0,pass
+2021,serious,Explosives,companies sum to TOTAL column,1,1,pass
+2021,serious,Fall of Roof,subsidiaries sum to CIL,1,1,pass
+2021,serious,Fall of Roof,companies sum to TOTAL column,2,2,pass
+2021,serious,Rope Haulage,subsidiaries sum to CIL,1,1,pass
+2021,serious,Rope Haulage,companies sum to TOTAL column,17,17,pass
+2022,fatal,BCCL,causes sum to TOTAL,4,4,pass
+2022,fatal,BCCL,places sum to TOTAL,4,4,pass
+2022,fatal,CCL,causes sum to TOTAL,3,3,pass
+2022,fatal,CCL,places sum to TOTAL,3,3,pass
+2022,fatal,ECL,causes sum to TOTAL,2,2,pass
+2022,fatal,ECL,places sum to TOTAL,2,2,pass
+2022,fatal,MCL,causes sum to TOTAL,0,0,pass
+2022,fatal,MCL,places sum to TOTAL,0,0,pass
+2022,fatal,NCL,causes sum to TOTAL,1,1,pass
+2022,fatal,NCL,places sum to TOTAL,1,1,pass
+2022,fatal,NEC,causes sum to TOTAL,0,0,pass
+2022,fatal,NEC,places sum to TOTAL,0,0,pass
+2022,fatal,SECL,causes sum to TOTAL,8,8,pass
+2022,fatal,SECL,places sum to TOTAL,8,8,pass
+2022,fatal,WCL,causes sum to TOTAL,1,1,pass
+2022,fatal,WCL,places sum to TOTAL,1,1,pass
+2022,fatal,CIL,causes sum to TOTAL,19,19,pass
+2022,fatal,CIL,places sum to TOTAL,19,19,pass
+2022,fatal,SCCL,causes sum to TOTAL,4,4,pass
+2022,fatal,SCCL,places sum to TOTAL,4,4,pass
+2022,fatal,IISCO,causes sum to TOTAL,0,0,pass
+2022,fatal,IISCO,places sum to TOTAL,0,0,pass
+2022,fatal,NLC,causes sum to TOTAL,0,0,pass
+2022,fatal,NLC,places sum to TOTAL,0,0,pass
+2022,fatal,TISCO,causes sum to TOTAL,0,0,pass
+2022,fatal,TISCO,places sum to TOTAL,0,0,pass
+2022,fatal,OTHERS,causes sum to TOTAL,1,1,pass
+2022,fatal,OTHERS,places sum to TOTAL,1,1,pass
+2022,fatal,TOTAL,causes sum to TOTAL,24,24,pass
+2022,fatal,TOTAL,places sum to TOTAL,24,24,pass
+2022,fatal,Aboveground,subsidiaries sum to CIL,3,3,pass
+2022,fatal,Aboveground,companies sum to TOTAL column,4,4,pass
+2022,fatal,Trucks,subsidiaries sum to CIL,3,3,pass
+2022,fatal,Trucks,companies sum to TOTAL column,3,3,pass
+2022,fatal,Belowground,subsidiaries sum to CIL,7,7,pass
+2022,fatal,Belowground,companies sum to TOTAL column,9,9,pass
+2022,fatal,TOTAL,subsidiaries sum to CIL,19,19,pass
+2022,fatal,TOTAL,companies sum to TOTAL column,24,24,pass
+2022,fatal,Fall of Sides,subsidiaries sum to CIL,2,2,pass
+2022,fatal,Fall of Sides,companies sum to TOTAL column,3,3,pass
+2022,fatal,Other causes,subsidiaries sum to CIL,3,3,pass
+2022,fatal,Other causes,companies sum to TOTAL column,4,4,pass
+2022,fatal,Other Machinery,subsidiaries sum to CIL,2,2,pass
+2022,fatal,Other Machinery,companies sum to TOTAL column,3,3,pass
+2022,fatal,Fall of Persons,subsidiaries sum to CIL,2,2,pass
+2022,fatal,Fall of Persons,companies sum to TOTAL column,3,3,pass
+2022,fatal,Opencast,subsidiaries sum to CIL,9,9,pass
+2022,fatal,Opencast,companies sum to TOTAL column,11,11,pass
+2022,fatal,Fall of Objects,subsidiaries sum to CIL,2,2,pass
+2022,fatal,Fall of Objects,companies sum to TOTAL column,2,2,pass
+2022,fatal,Dumpers,subsidiaries sum to CIL,1,1,pass
+2022,fatal,Dumpers,companies sum to TOTAL column,1,1,pass
+2022,fatal,Explosives,subsidiaries sum to CIL,0,0,pass
+2022,fatal,Explosives,companies sum to TOTAL column,0,0,pass
+2022,fatal,Fall of Roof,subsidiaries sum to CIL,4,4,pass
+2022,fatal,Fall of Roof,companies sum to TOTAL column,4,4,pass
+2022,fatal,Rope Haulage,subsidiaries sum to CIL,0,0,pass
+2022,fatal,Rope Haulage,companies sum to TOTAL column,1,1,pass
+2022,serious,BCCL,causes sum to TOTAL,5,5,pass
+2022,serious,BCCL,places sum to TOTAL,5,5,pass
+2022,serious,CCL,causes sum to TOTAL,3,3,pass
+2022,serious,CCL,places sum to TOTAL,3,3,pass
+2022,serious,ECL,causes sum to TOTAL,9,9,pass
+2022,serious,ECL,places sum to TOTAL,9,9,pass
+2022,serious,MCL,causes sum to TOTAL,4,4,pass
+2022,serious,MCL,places sum to TOTAL,4,4,pass
+2022,serious,NCL,causes sum to TOTAL,8,8,pass
+2022,serious,NCL,places sum to TOTAL,8,8,pass
+2022,serious,NEC,causes sum to TOTAL,0,0,pass
+2022,serious,NEC,places sum to TOTAL,0,0,pass
+2022,serious,SECL,causes sum to TOTAL,27,27,pass
+2022,serious,SECL,places sum to TOTAL,27,27,pass
+2022,serious,WCL,causes sum to TOTAL,10,10,pass
+2022,serious,WCL,places sum to TOTAL,10,10,pass
+2022,serious,CIL,causes sum to TOTAL,66,66,pass
+2022,serious,CIL,places sum to TOTAL,66,66,pass
+2022,serious,SCCL,causes sum to TOTAL,102,102,pass
+2022,serious,SCCL,places sum to TOTAL,102,102,pass
+2022,serious,IISCO,causes sum to TOTAL,0,0,pass
+2022,serious,IISCO,places sum to TOTAL,0,0,pass
+2022,serious,NLC,causes sum to TOTAL,1,1,pass
+2022,serious,NLC,places sum to TOTAL,1,1,pass
+2022,serious,TISCO,causes sum to TOTAL,8,8,pass
+2022,serious,TISCO,places sum to TOTAL,8,8,pass
+2022,serious,OTHERS,causes sum to TOTAL,4,4,pass
+2022,serious,OTHERS,places sum to TOTAL,4,4,pass
+2022,serious,TOTAL,causes sum to TOTAL,181,181,pass
+2022,serious,TOTAL,places sum to TOTAL,181,181,pass
+2022,serious,Aboveground,subsidiaries sum to CIL,17,17,pass
+2022,serious,Aboveground,companies sum to TOTAL column,43,43,pass
+2022,serious,Trucks,subsidiaries sum to CIL,3,3,pass
+2022,serious,Trucks,companies sum to TOTAL column,6,6,pass
+2022,serious,Belowground,subsidiaries sum to CIL,25,25,pass
+2022,serious,Belowground,companies sum to TOTAL column,94,94,pass
+2022,serious,TOTAL,subsidiaries sum to CIL,66,66,pass
+2022,serious,TOTAL,companies sum to TOTAL column,181,181,pass
+2022,serious,Fall of Sides,subsidiaries sum to CIL,2,2,pass
+2022,serious,Fall of Sides,companies sum to TOTAL column,6,6,pass
+2022,serious,Other causes,subsidiaries sum to CIL,15,15,pass
+2022,serious,Other causes,companies sum to TOTAL column,48,48,pass
+2022,serious,Other Machinery,subsidiaries sum to CIL,16,16,pass
+2022,serious,Other Machinery,companies sum to TOTAL column,26,26,pass
+2022,serious,Fall of Persons,subsidiaries sum to CIL,20,20,pass
+2022,serious,Fall of Persons,companies sum to TOTAL column,53,53,pass
+2022,serious,Opencast,subsidiaries sum to CIL,24,24,pass
+2022,serious,Opencast,companies sum to TOTAL column,44,44,pass
+2022,serious,Fall of Objects,subsidiaries sum to CIL,2,2,pass
+2022,serious,Fall of Objects,companies sum to TOTAL column,18,18,pass
+2022,serious,Dumpers,subsidiaries sum to CIL,4,4,pass
+2022,serious,Dumpers,companies sum to TOTAL column,7,7,pass
+2022,serious,Explosives,subsidiaries sum to CIL,1,1,pass
+2022,serious,Explosives,companies sum to TOTAL column,2,2,pass
+2022,serious,Fall of Roof,subsidiaries sum to CIL,1,1,pass
+2022,serious,Fall of Roof,companies sum to TOTAL column,3,3,pass
+2022,serious,Rope Haulage,subsidiaries sum to CIL,2,2,pass
+2022,serious,Rope Haulage,companies sum to TOTAL column,12,12,pass

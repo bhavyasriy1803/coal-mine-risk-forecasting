@@ -1,0 +1,1425 @@
+file_path,rows,columns_count,missing_cells,duplicate_full_rows,column_names,selected_as_model_input,use_status
+indian_coal_safety_data/expanded_collection/coal_production_by_entity_year.csv,77,9,4,0,entity_name | fiscal_year | coal_production_mt | unit | data_type | source_pdf | source_page | source_table | notes,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/expanded_indian_safety_data.csv,155,19,633,0,year | aggregation_level | entity_name | fatal_accidents | fatalities | serious_accidents | serious_injuries | coal_production_mt | fatality_rate_per_mt | fatality_rate_per_3lac_ms | serious_injury_rate_per_mt | serious_injury_rate_per_3lac_ms | mine_category | workforce | source_document | source_page | reporting_period | data_status | notes,False,mixed-level dataset excluded from model fitting
+indian_coal_safety_data/expanded_collection/expanded_indian_safety_data_backup_20261026_134609_IST.csv,137,19,597,0,year | aggregation_level | entity_name | fatal_accidents | fatalities | serious_accidents | serious_injuries | coal_production_mt | fatality_rate_per_mt | fatality_rate_per_3lac_ms | serious_injury_rate_per_mt | serious_injury_rate_per_3lac_ms | mine_category | workforce | source_document | source_page | reporting_period | data_status | notes,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/expanded_source_inventory.csv,42,5,0,0,source_type | url | filename | status | notes,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2010-11_p1_t1.csv,7,4,6,0,"Sl No. | Particulars of the components of
+Master Plan | RCF(ECL) (April’08) | JCF (BCCL) (March’08)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2010-11_p2_t0.csv,13,4,6,0,"i) | BCCL (Taking into account
+superannuation) | Unnamed: 2 | 44155/ 25000",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2010-11_p5_t0.csv,12,9,5,0,"Company | Fatal
+Acci-
+dents | Fatali-
+ties | Serious
+Acci-
+dents | Seri-
+ous
+Inju-
+ries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2010-11_p5_t1.csv,12,17,1,0,ynapmoC | Fatal Accidents | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatalities | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Accidents | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injuries | Unnamed: 14 | Unnamed: 15 | Unnamed: 16,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2010-11_p6_t0.csv,4,17,1,0,"ynapmoC | Fatality Rate Per
+MT | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatality Rate Per
+3 lac manshifts | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Injuries Rate
+Per MT | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injuries Rate
+3 lac manshifts | Unnamed: 14 | Unnamed: 15 | Unnamed: 16",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2011-12_p1_t0.csv,15,5,34,0,"Sl
+No. | Particulars of the different components of
+Master Plan | RCF(ECL)
+(April’08) | JCF (BCCL)
+(March’08) | Unnamed: 4",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2011-12_p2_t0.csv,7,4,1,0,4 | Land required for rehabilitation (Ha) | 896.29 | 1504.99,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2011-12_p4_t0.csv,12,9,5,0,"Com-
+pany | Fatal
+Accidents | Fatali-
+ties | Serious
+Accidents | Serious
+Inju-
+ries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2011-12_p5_t0.csv,12,17,1,0,ynapmoC | Fatal Accidents | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatalities | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Accidents | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injuries | Unnamed: 14 | Unnamed: 15 | Unnamed: 16,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2011-12_p5_t1.csv,4,17,1,0,"ynapmoC | Fatality Rate Per MT | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatality Rate Per 3 lac
+manshifts | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Injuries Rate
+Per MT | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injuries Rate
+3 lac manshifts | Unnamed: 14 | Unnamed: 15 | Unnamed: 16",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p11_t0.csv,5,2,0,0,Level | Monitored By,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p12_t0.csv,5,2,0,0,Level | Monitored By,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p13_t0.csv,9,5,3,0,"Parameters | Comparative Time
+frame | Unnamed: 2 | Reduction in
+absolute
+numbers | % of
+reduction",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p13_t1.csv,11,2,0,0,S. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p14_t0.csv,9,5,3,0,"Parameters | Comparative Time
+frame | Unnamed: 2 | Reduction in
+absolute
+numbers | % of
+reduction",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p14_t1.csv,11,2,0,0,S. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p15_t0.csv,6,7,3,0,"Year | Fatalities | Serious
+Injuries | Injury Rate per
+MT production | Unnamed: 4 | Injury Rate per Three
+Lakh Man Shifts | Unnamed: 6",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p15_t1.csv,9,9,1,0,"Time
+Period | Av. Fatal Accidents | Unnamed: 2 | Av. Serious Accidents | Unnamed: 4 | Av. Fatality Rate | Unnamed: 6 | Av. Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p15_t2.csv,12,9,5,0,"Company | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | F atality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p15_t3.csv,10,9,5,0,"Company | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p16_t0.csv,6,7,3,0,"Year | Fatalities | Serious
+Injuries | Injury Rate per
+MT production | Unnamed: 4 | Injury Rate per Three
+Lakh Man Shifts | Unnamed: 6",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p16_t1.csv,9,9,1,0,"Time
+Period | Av. Fatal Accidents | Unnamed: 2 | Av. Serious Accidents | Unnamed: 4 | Av. Fatality Rate | Unnamed: 6 | Av. Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p16_t2.csv,12,9,5,0,"Company | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | F atality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p16_t3.csv,10,9,5,0,"Compan y | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p17_t0.csv,4,17,1,0,"ynapmoC | Fatality Rate Per MT of Coal
+production | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatality Rate Per 3 lac man
+shifts | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Injuries Rate Per MT
+of Coalproduction | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injuries Rate 3 lac
+manshifts | Unnamed: 14 | Unnamed: 15 | Unnamed: 16",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p17_t1.csv,12,17,204,11,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Unnamed: 13 | Unnamed: 14 | Unnamed: 15 | Unnamed: 16,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p1_t0.csv,21,4,13,0,"Sl.
+No | Particulars of the different components of
+Master Plan | RCF (ECL)
+(April ’2008) | JCF (BCCL)
+(March ’2008)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p2_t0.csv,21,4,13,0,"Sl.
+No | Particulars of the different components of
+Master Plan | RCF (ECL)
+(April ’2008) | JCF (BCCL)
+(March ’2008)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p5_t0.csv,7,5,0,0,"Company | Number of
+district | No. of Roof bolting
+M/C reqd. | No. of roof bolting
+M/c available | Programme for
+Procurement",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p5_t1.csv,7,7,7,0,"Company | Methano-
+meter | CO - Detector | FSL | Multi-Gas
+Detector | LMD | ETMS",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p5_t2.csv,7,8,0,0,"Company | Universal
+Drilling
+Machine
+(UDM) | Hydraulic
+drilling
+machine | Mechanic
+al type
+roof
+bolter | SDL
+converted to
+roof drilling
+m/c/ Jumbo
+Drill | Pneumatic | Quad
+bolter | Total",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p5_t3.csv,10,5,1,0,Company | Number of Mines | Unnamed: 2 | Number of mines where training is imparted | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p6_t0.csv,7,5,0,0,"Company | Number of
+district | No. of Roof bolting
+M/C reqd. | No. of roof bolting
+M/c available | Programme for
+Procurement",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p6_t1.csv,7,7,7,0,"Company | Methano-
+meter | CO - Detector | FSL | Multi-Gas
+Detector | LMD | ETMS",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p6_t2.csv,7,8,0,0,"Company | Universal
+Drilling
+Machine
+(UDM) | Hydraulic
+drilling
+machine | Mechanic
+al type
+roof
+bolter | SDL
+converted to
+roof drilling
+m/c/ Jumbo
+Drill | Pneumatic | Quad
+bolter | Total",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p6_t3.csv,10,5,1,0,Company | Number of Mines | Unnamed: 2 | Number of mines where training is imparted | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p7_t0.csv,6,2,0,0,"Company | Number of persons
+trained by TRAINING
+SIMULATOR",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p7_t1.csv,9,8,0,0,"Company | PME
+Center | Doctors
+for PME | Para medical
+staffs for PME | X-Ray
+M/C | Spirometer | Audiometer | Pathology
+Lab.",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p8_t0.csv,6,2,0,0,"Company | Number of persons
+trained by TRAINING
+SIMULATOR",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2013-14_p8_t1.csv,9,8,0,0,"Company | PME
+Center | Doctors
+for PME | Para medical
+staffs for PME | X-Ray
+M/C | Spirometer | Audiometer | Pathology
+Lab.",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2014-15_p3_t0.csv,3,3,0,0,i) | Projects as on 1.4.2014 | 12,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2014-15_p3_t1.csv,2,4,0,0,2013-14 | Unnamed: 1 | 2014-15 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2015-16_p1_t0.csv,2,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2015-16_p3_t0.csv,5,6,1,0,"Command Area | 2012-13
+Actual | 2013-14
+Actual | 2014-15
+Actual | 2015-16
+Anticipated | 2016-17
+Proposed BE*",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2015-16_p3_t1.csv,3,6,0,0,"Agency | 2012-13
+Actual | 2013-14
+Actual | 2014-15
+Actual | 2015-16
+Anticipated | 2016-17
+Proposed BE",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2015-16_p4_t0.csv,10,7,16,0,"Agency | Target 2015-16
+(metre) | Performance of Exploratory
+Drilling in 2015-16 (Projected) | Unnamed: 3 | Unnamed: 4 | Achieved
+Prev. Year:
+2014-15
+(m) | Growth
+%",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2015-16_p5_t0.csv,11,7,6,0,"B. Promotional drilling by MECL, GSI, DGM (Nagaland) & DGM (Assam)
+I. COAL SECTOR | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2015-16_p6_t0.csv,16,5,0,0,State | Proved | Indicated | Inferred | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2015-16_p7_t0.csv,3,5,0,0,Formation | Proved | Indicated | Inferred | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2015-16_p7_t1.csv,8,5,4,0,Type of Coal | Proved | Indicated | Inferred | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2015-16_p8_t0.csv,15,4,21,0,State | Area | Unnamed: 2 | Geological Reserves (M.T),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2016-17_p3_t0.csv,5,1,5,4,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2016-17_p3_t1.csv,3,1,3,2,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2016-17_p5_t0.csv,12,1,12,11,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2016-17_p6_t0.csv,17,1,17,16,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2016-17_p7_t0.csv,3,1,3,2,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2016-17_p7_t1.csv,8,1,8,7,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p2_t0.csv,5,7,0,0,"Command Area | 2013-14
+Actual | 2014-15
+Actual | 2015-16
+Actual | 2016-17
+Actual | 2017-18
+Anticipated | 2018-19
+Proposed BE",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p2_t1.csv,3,7,0,0,"Command Area | 2013-14
+Actual | 2014-15
+Actual | 2015-16
+Actual | 2016-17
+Actual | 2017-18
+Anticipated | 2018-19
+Proposed BE",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p2_t2.csv,3,3,9,2,Unnamed: 0 | 75 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p3_t0.csv,10,7,17,0,"Agency | Target 2017-18
+(lakh m) | Performance of Exploratory Drilling in
+2017-18 (Projected) | Unnamed: 3 | Unnamed: 4 | Achieved
+Prev. Year:
+2016-17
+(lakh m) | Growth
+(%)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p3_t1.csv,2,3,6,1,Unnamed: 0 | 76 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p4_t0.csv,12,7,8,0,"B. Promotional Drilling by MECL, GSI, DGM (Nagaland) & DGM (Assam)
+I. COAL SECTOR | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p4_t1.csv,3,3,9,2,Unnamed: 0 | 77 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p5_t0.csv,18,6,4,0,STATE | Category-wise Coal Resources (in Million Tonnes) | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p5_t1.csv,2,3,6,1,Unnamed: 0 | 78 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p6_t0.csv,3,5,0,0,Formation | Proved | Indicated | Inferred | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p6_t1.csv,8,5,4,0,Type of Coal | Proved | Indicated | Inferred | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2017-18_p6_t2.csv,3,3,9,2,Unnamed: 0 | 79 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2018-19_p3_t0.csv,5,7,1,0,"Command Area | 2014-15 | 2015-16 | 2016-17 | 2017-18 | 2018-19 | 2019-20
+Proposed BE",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2018-19_p3_t1.csv,4,7,1,0,"Command Area | 2014-15 | 2015-16 | 2016-17 | 2017-18 | 2018-19 | 2019-20
+Proposed BE",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2018-19_p3_t2.csv,3,3,9,2,Unnamed: 0 | 79 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2018-19_p4_t0.csv,9,7,16,0,"Agency | Target 2018-19
+(Lakh M) | Performance of Exploratory Drilling in
+2018-19 | Unnamed: 3 | Unnamed: 4 | Achieved
+Prev. Year:
+2017-18
+(m) | Growth
+%",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2018-19_p4_t1.csv,2,3,6,1,Unnamed: 0 | 80 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2018-19_p5_t0.csv,13,7,12,0,"B. Promotional Drilling by MECL, GSI, DGM (Nagaland) & DGM (Assam) | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2018-19_p5_t1.csv,3,3,9,2,Unnamed: 0 | 81 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2018-19_p6_t0.csv,18,6,4,0,STATE | Category-wise Coal Resources (in MT) | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2018-19_p6_t1.csv,2,3,6,1,Unnamed: 0 | 82 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p3_t0.csv,5,7,3,0,"Command Area | 2016-17
+Actual | 2017-18
+Actual | 2018-19
+Actual | 2019-20
+(Apr’19-Dec’19)
+Actual | Jan’19-
+Dec’19
+Actual | 2019-20
+(Jan’20-Mar’20)
+Projected",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p3_t1.csv,4,7,3,0,"Command Area | 2016-17
+Actual | 2017-18
+Actual | 2018-19
+Actual | 2019-20
+(Apr’19-Dec’19)
+Actual | Jan’19-
+Dec’19
+Actual | 2019-20
+(Jan’20-Mar’20)
+Projected",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p3_t2.csv,3,3,9,2,Unnamed: 0 | 85 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p4_t0.csv,8,6,8,0,"Agency | ACHIEVEMENT DURING
+APR.’19-DEC.’19 (lakh metre) | Unnamed: 2 | Unnamed: 3 | Achieved Apr’18-
+Dec’18 | Growth
+(%)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p4_t1.csv,3,3,9,2,Unnamed: 0 | 86 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p5_t0.csv,9,6,11,0,"Promotional Drilling by MECL, GSI, DGM (Nagaland) & DGM (Assam) | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p5_t1.csv,3,3,9,2,Unnamed: 0 | 87 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p6_t0.csv,13,6,15,0,STATE | Category-wise Coal Resources (in Million Tonnes) | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p6_t1.csv,3,3,9,2,Unnamed: 0 | 88 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p7_t0.csv,7,6,4,0,STATE | Category-wise Coal Resources (in Million Tonnes) | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p7_t1.csv,3,5,0,0,Formation | Proved | Indicated | Inferred | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p7_t2.csv,7,5,0,0,Coal Type | Proved | Indicated | Inferred | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p7_t3.csv,3,3,9,2,Unnamed: 0 | 89 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p8_t0.csv,8,6,0,0,"Year | No.of Drills | Metreage
+Drilling
+(target) | Metreage
+Drilling (actual) | Exploration
+Cost
+(in Crores) | Reserves Proved
+(mt)
+G1 stage",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p8_t1.csv,3,3,9,2,Unnamed: 0 | 90 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p9_t0.csv,8,6,0,0,State | Measured | Indicated | Inferred | Total | %,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p9_t1.csv,3,4,2,0,"Sl.No. | State | Target during
+2019-20 (in meters) | Achievement (April 2019 to
+November 2019) (Provl)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2019-20_p9_t3.csv,3,3,9,2,Unnamed: 0 | 91 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2020-21_p3_t0.csv,9,2,18,8,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2020-21_p4_t0.csv,6,2,12,5,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2020-21_p5_t0.csv,11,2,22,10,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2020-21_p6_t0.csv,4,1,4,3,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2020-21_p6_t1.csv,4,1,4,3,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2020-21_p7_t0.csv,5,1,5,4,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2020-21_p7_t1.csv,5,2,10,4,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2021-22_p3_t0.csv,13,4,8,1,"2016-17 2017-18 2018-19
+Actual Actual Actual | 2019-20
+Actual | 2020-21
+(Actual)
+Provisional | 2021-22
+(upto Nov 2021)
+(Provisional)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2021-22_p4_t0.csv,7,3,1,0,"19 2019-20 2019-20 2020-21 2020-21
+al Target (Provisional) Target (Provisional) | 2021-22
+Target
+(Estimated) | 2021-22
+(upto Nov,21)
+(Provisional)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2021-22_p5_t0.csv,13,3,0,0,"Company | 2018-19
+(Actual) | 2019-20 2019-20 2020-21 2020-21 20
+(Target) (Actual) (Target) (Actual) (T",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2021-22_p6_t0.csv,6,1,0,0,Lignite (MTe) Power Generation (NLCIL) (in MU),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2021-22_p6_t1.csv,8,2,0,0,"017-18 2018-19 2019-20 2020-21 | 2021-22
+(upto Nov'21)
+(Prov.)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2021-22_p7_t0.csv,8,3,2,0,Company | 2016-17 | 2017-18 2018-19 2019-20,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2021-22_p7_t1.csv,8,2,1,0,Year | Coal India Ltd. S,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2021-22_p7_t2.csv,2,3,1,0,"Name of
+PSU | 2020-21 202 | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2021-22_p8_t0.csv,2,3,2,0,"2020-21 Jan’21 to 2021-22 2021-22
+Mar’21
+Actual BE RE | 2021-22 (Upto Nov’
+21) (Provisional) | 2022-23",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2021-22_p8_t1.csv,2,3,0,0,17-18 2018-19 2019-20 2020-21 2021-22 | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2021-22_p8_t2.csv,7,1,0,0,ar Capital Expenditure of SCCL (` Crs.),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p10_t0.csv,5,1,0,0,ear Capital Expenditure of SCCL (` Crs.),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p3_t0.csv,13,4,8,1,"2017-18 2018-19 2019-20
+Actual Actual Actual | 2020-21
+(Actual) | 2021-22
+(Provisional) | 2022-23
+(up to Dec 2022)
+(Provisional)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p4_t0.csv,7,3,1,0,"2019-20 2020-21 2020-21 2021-22 2021-22
+Actual Target Actual Target (Provisional)
+(Estimated) | 2022-23
+Target
+(Estimated) | 2022-23
+(up to Dec,22)
+(Provisional)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p4_t1.csv,2,3,0,0,"20-21 2020-21 2021-22 2021-22 2022-23
+rget) (Actual) (Target) (Provisi Target
+onal) (Estima
+ted) | 2022-23
+(upto
+Dec,22)
+(Provi
+sional) | Achieve
+ment
+%",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p5_t0.csv,11,4,0,0,"Company | 2019-20
+(Target) | 2019-20
+(Actual) | 2020-21 2020-21 2021-22 2021-22
+(Target) (Actual) (Target) (Provisi
+onal)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p5_t1.csv,6,2,0,0,"Product | 2021-22
+20
+(Jan’22 to
+(upto
+BE Mar ’22)
+Unit
+2022-23
+Actual Target",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p6_t0.csv,10,2,0,0,Company-Wise Lignite Dispatch (in Million Tonnes) | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p6_t1.csv,4,3,0,0,"Power Non –
+Total
+d Coal Blended Coal Regulated
+Power
+lants based plants Sector | Non -
+Coking | Total
+Import",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p7_t0.csv,2,3,0,0,"Years | Coking
+Coal | Power N
+Total
+Imported Coal Blended Coal Reg
+Power
+Based Plants based plants S",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p7_t1.csv,12,2,6,0,Port of Discharge | Name of the power plant,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p7_t2.csv,2,2,0,0,"Year | Power Gen
+Lignite (in MT) Coal (in MT)
+(NLCIL) (i",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p8_t0.csv,4,2,0,0,"Power Generation
+MT) Coal (in MT)
+(NLCIL) (in MU) | Power Generation
+(NTPL) (in MU)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p8_t1.csv,8,2,0,0,"017-18 2018-19 2019-20 2020-21 | 2021-22
+(upto Nov'21)
+(Prov.)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p8_t2.csv,9,3,0,0,Coal India Ltd. Singareni Collieries Co. Ltd. | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p9_t0.csv,2,3,1,0,"Name of
+PSU | 2021-22 2022 | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p9_t2.csv,2,3,1,0,"Name
+of
+PSU | 2021-22 2022-2 | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2022-23_p9_t3.csv,4,1,0,0,Year Capital Expenditure o,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p3_t0.csv,9,8,8,0,Sector-wise Demand of Coal | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p4_t0.csv,6,9,6,0,COMPANY WISE COAL DISPATCH (APRIL TO MARCH) | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p4_t1.csv,14,8,2,0,"Company | 2021-22 | Unnamed: 2 | 2022-23 | Unnamed: 4 | 2023-24
+(Provisional) | Unnamed: 6 | Achievement
+%",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p5_t0.csv,8,4,2,0,Product | Unit | 2023-24 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p5_t1.csv,10,4,1,0,Company | 2021-22 | 2022-23 | 2023-24 (Provisional),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p5_t2.csv,5,4,0,0,Company-Wise Lignite Dispatch (in Million Tonnes) | Unnamed: 1 | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p6_t0.csv,6,4,0,0,Company-Wise Lignite Dispatch (in Million Tonnes) | Unnamed: 1 | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p6_t1.csv,6,8,6,0,"Years | Coking
+Coal | Power | Unnamed: 3 | Total
+Power | Non –
+Regulated
+Sector | Non -
+Coking | Total
+Import",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p7_t0.csv,5,5,0,0,"Year | Lignite (in MT) | Coal (in MT) | Power Generation
+(NLCIL) (in MU) | Power Generation
+(NTPL) (in MU)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p7_t1.csv,8,7,1,0,Year | Coal India Ltd. | Unnamed: 2 | Unnamed: 3 | Singareni Collieries Co. Ltd. | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p7_t2.csv,5,8,1,0,"Name of
+PSU | 2022-23 | Unnamed: 2 | Unnamed: 3 | 2023-24 | Unnamed: 5 | Unnamed: 6 | 2024-25",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2023-24_p8_t0.csv,10,2,0,0,Year | Capital Expenditure of SCCL (` Crs.),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p3_t0.csv,9,8,2,0,Sector-wise Demand of Coal | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p4_t0.csv,6,10,8,0,"COMPANY WISE COAL DISPATCH (APRIL TO MARCH) | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Projected
+Dispatch
+(Jan-Mar’25)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p4_t1.csv,14,9,3,0,"Company | 2022-23 | Unnamed: 2 | 2023-24 | Unnamed: 4 | 2024-25
+(upto Dec’24 Provisional) | Unnamed: 6 | Ach.
+% | Projected
+Production
+(Jan-Mar’25)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p5_t0.csv,10,4,1,0,Company | 2022-23 | 2023-24 | 2024-25 (Upto Dec’2024),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p5_t1.csv,10,4,0,0,Company-Wise Lignite Dispatch (in Million Tonnes) | Unnamed: 1 | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p6_t0.csv,9,8,13,0,"Years | Coking
+Coal | Power | Unnamed: 3 | Total
+Power | Non –
+Regulated
+Sector | Non -
+Coking | Total
+Import",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p6_t1.csv,6,5,0,0,"Year | Lignite (in MT) | Coal (in MT) | Power Generation
+(NLCIL) (in MU) | Power Generation
+(NTPL) (in MU)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p6_t2.csv,3,7,1,0,Year | Coal India Ltd. | Unnamed: 2 | Unnamed: 3 | Singareni Collieries Co. Ltd. | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p7_t0.csv,7,7,1,0,Year | Coal India Ltd. | Unnamed: 2 | Unnamed: 3 | Singareni Collieries Co. Ltd. | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p7_t1.csv,5,8,1,0,"Name of
+PSU | 2023-24 | Unnamed: 2 | Unnamed: 3 | 2024-25 | Unnamed: 5 | Unnamed: 6 | 2025-26",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p7_t2.csv,3,2,0,0,Year | Capital Expenditure of SCCL (` Crs.),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2024-25_p8_t0.csv,4,2,0,0,Year | Capital Expenditure of SCCL (` Crs.),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2025-26_p3_t1.csv,7,5,0,0,"Actual
+2020-21 | Actual
+2021-22 | Actual
+2022-23 | Actual
+2023-24 | Target
+2024-25",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2025-26_p3_t2.csv,6,12,9,0,"Fertilizers | Cement | Pulp
+&
+Paper | PCI+DRI+
+Thermal | Steel | Textile | Heavy
+Indus-
+tries | Mines
+(CPP) | Food &
+Pub. Dist. | Power | Unnamed: 10 | Unnamed: 11",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2025-26_p4_t0.csv,4,4,0,0,"FY 2022-23 | FY 2023-24 | FY 2024-25 | Growth (%)
+2023-24 to FY
+2024-25",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2025-26_p4_t1.csv,13,6,0,0,2023-24 | Unnamed: 1 | 2024-25 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2025-26_p5_t0.csv,10,5,2,0,"Unit | BE
+2025-26 | 2024-25 | 2025-26 (Upto Nov’25) | Unnamed: 4",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2025-26_p5_t1.csv,9,3,0,0,2022-23 | 2023-24 | 2024-25,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2025-26_p5_t2.csv,9,3,0,0,2022-23 | 2023-24 | 2024-25,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2025-26_p6_t0.csv,9,6,4,0,"Coking
+Coal | Power | Unnamed: 2 | Total Power | Non –
+Regulated
+Sector | Non -
+Coking",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2025-26_p6_t1.csv,10,5,0,0,Coal India Limited | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/ch9_2025-26_p7_t0.csv,5,6,0,0,2024-25 | Unnamed: 1 | Unnamed: 2 | 2025-26 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_0_p2_t0.csv,5,6,0,0,"Status | Unnamed: 1 | Production,
+Productivity &
+Safety | Coal
+Beneficiation and
+Utilisation | Environment
+& Ecology | Total",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_1_p1_t1.csv,7,4,6,0,"Sl No. | Particulars of the components of
+Master Plan | RCF(ECL) (April’08) | JCF (BCCL) (March’08)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_1_p2_t0.csv,13,4,6,0,"i) | BCCL (Taking into account
+superannuation) | Unnamed: 2 | 44155/ 25000",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_1_p5_t0.csv,12,9,5,0,"Company | Fatal
+Acci-
+dents | Fatali-
+ties | Serious
+Acci-
+dents | Seri-
+ous
+Inju-
+ries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_1_p5_t1.csv,12,17,1,0,ynapmoC | Fatal Accidents | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatalities | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Accidents | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injuries | Unnamed: 14 | Unnamed: 15 | Unnamed: 16,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_1_p6_t0.csv,4,17,1,0,"ynapmoC | Fatality Rate Per
+MT | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatality Rate Per
+3 lac manshifts | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Injuries Rate
+Per MT | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injuries Rate
+3 lac manshifts | Unnamed: 14 | Unnamed: 15 | Unnamed: 16",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_0_p2_t0.csv,4,6,0,0,"Status | Unnamed: 1 | Production,
+Productivity
+& Safety | Coal
+Beneficiation
+and Utilisa-
+tion | Environment
+& Ecology | Total",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p1_t0.csv,15,5,34,0,"Sl
+No. | Particulars of the different components of
+Master Plan | RCF(ECL)
+(April’08) | JCF (BCCL)
+(March’08) | Unnamed: 4",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p2_t0.csv,7,4,1,0,4 | Land required for rehabilitation (Ha) | 896.29 | 1504.99,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p3_t0.csv,1,1,1,0,53,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p4_t0.csv,12,9,5,0,"Com-
+pany | Fatal
+Accidents | Fatali-
+ties | Serious
+Accidents | Serious
+Inju-
+ries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p5_t0.csv,12,17,1,0,ynapmoC | Fatal Accidents | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatalities | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Accidents | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injuries | Unnamed: 14 | Unnamed: 15 | Unnamed: 16,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p5_t1.csv,4,17,1,0,"ynapmoC | Fatality Rate Per MT | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatality Rate Per 3 lac
+manshifts | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Injuries Rate
+Per MT | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injuries Rate
+3 lac manshifts | Unnamed: 14 | Unnamed: 15 | Unnamed: 16",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p5_t2.csv,1,1,1,0,55,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_0_p3_t0.csv,4,6,0,0,"Status | Unnamed: 1 | Production,
+Productivity
+& Safety | Coal
+Beneficiation
+and Utilisation | Environment
+& Ecology | Total",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_0_p4_t0.csv,4,6,0,0,"Status | Unnamed: 1 | Production,
+Productivity
+& Safety | Coal
+Beneficiation
+and Utilisation | Environment
+& Ecology | Total",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p11_t0.csv,5,2,0,0,Level | Monitored By,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p12_t0.csv,5,2,0,0,Level | Monitored By,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p13_t0.csv,9,5,3,0,"Parameters | Comparative Time
+frame | Unnamed: 2 | Reduction in
+absolute
+numbers | % of
+reduction",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p13_t1.csv,11,2,0,0,S. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p14_t0.csv,9,5,3,0,"Parameters | Comparative Time
+frame | Unnamed: 2 | Reduction in
+absolute
+numbers | % of
+reduction",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p14_t1.csv,11,2,0,0,S. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p15_t0.csv,6,7,3,0,"Year | Fatalities | Serious
+Injuries | Injury Rate per
+MT production | Unnamed: 4 | Injury Rate per Three
+Lakh Man Shifts | Unnamed: 6",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p15_t1.csv,9,9,1,0,"Time
+Period | Av. Fatal Accidents | Unnamed: 2 | Av. Serious Accidents | Unnamed: 4 | Av. Fatality Rate | Unnamed: 6 | Av. Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p15_t2.csv,12,9,5,0,"Company | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | F atality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p15_t3.csv,10,9,5,0,"Company | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p16_t0.csv,6,7,3,0,"Year | Fatalities | Serious
+Injuries | Injury Rate per
+MT production | Unnamed: 4 | Injury Rate per Three
+Lakh Man Shifts | Unnamed: 6",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p16_t1.csv,9,9,1,0,"Time
+Period | Av. Fatal Accidents | Unnamed: 2 | Av. Serious Accidents | Unnamed: 4 | Av. Fatality Rate | Unnamed: 6 | Av. Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p16_t2.csv,12,9,5,0,"Company | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | F atality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p16_t3.csv,10,9,5,0,"Compan y | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p17_t0.csv,4,17,1,0,"ynapmoC | Fatality Rate Per MT of Coal
+production | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatality Rate Per 3 lac man
+shifts | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Injuries Rate Per MT
+of Coalproduction | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injuries Rate 3 lac
+manshifts | Unnamed: 14 | Unnamed: 15 | Unnamed: 16",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p17_t1.csv,12,17,204,11,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Unnamed: 13 | Unnamed: 14 | Unnamed: 15 | Unnamed: 16,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p1_t0.csv,21,4,13,0,"Sl.
+No | Particulars of the different components of
+Master Plan | RCF (ECL)
+(April ’2008) | JCF (BCCL)
+(March ’2008)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p2_t0.csv,21,4,13,0,"Sl.
+No | Particulars of the different components of
+Master Plan | RCF (ECL)
+(April ’2008) | JCF (BCCL)
+(March ’2008)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p5_t0.csv,7,5,0,0,"Company | Number of
+district | No. of Roof bolting
+M/C reqd. | No. of roof bolting
+M/c available | Programme for
+Procurement",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p5_t1.csv,7,7,7,0,"Company | Methano-
+meter | CO - Detector | FSL | Multi-Gas
+Detector | LMD | ETMS",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p5_t2.csv,7,8,0,0,"Company | Universal
+Drilling
+Machine
+(UDM) | Hydraulic
+drilling
+machine | Mechanic
+al type
+roof
+bolter | SDL
+converted to
+roof drilling
+m/c/ Jumbo
+Drill | Pneumatic | Quad
+bolter | Total",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p5_t3.csv,10,5,1,0,Company | Number of Mines | Unnamed: 2 | Number of mines where training is imparted | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p6_t0.csv,7,5,0,0,"Company | Number of
+district | No. of Roof bolting
+M/C reqd. | No. of roof bolting
+M/c available | Programme for
+Procurement",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p6_t1.csv,7,7,7,0,"Company | Methano-
+meter | CO - Detector | FSL | Multi-Gas
+Detector | LMD | ETMS",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p6_t2.csv,7,8,0,0,"Company | Universal
+Drilling
+Machine
+(UDM) | Hydraulic
+drilling
+machine | Mechanic
+al type
+roof
+bolter | SDL
+converted to
+roof drilling
+m/c/ Jumbo
+Drill | Pneumatic | Quad
+bolter | Total",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p6_t3.csv,10,5,1,0,Company | Number of Mines | Unnamed: 2 | Number of mines where training is imparted | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p7_t0.csv,6,2,0,0,"Company | Number of persons
+trained by TRAINING
+SIMULATOR",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p7_t1.csv,9,8,0,0,"Company | PME
+Center | Doctors
+for PME | Para medical
+staffs for PME | X-Ray
+M/C | Spirometer | Audiometer | Pathology
+Lab.",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p8_t0.csv,6,2,0,0,"Company | Number of persons
+trained by TRAINING
+SIMULATOR",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p8_t1.csv,9,8,0,0,"Company | PME
+Center | Doctors
+for PME | Para medical
+staffs for PME | X-Ray
+M/C | Spirometer | Audiometer | Pathology
+Lab.",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2014-15_safety_ch8_1_p4_t0.csv,5,2,0,0,Level | Monitoring Mechanism,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2014-15_safety_ch8_1_p5_t0.csv,5,3,0,0,Year | Fatalities | Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2014-15_safety_ch8_1_p5_t1.csv,5,3,0,0,Year | Fatalities | Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_0_p1_t0.csv,2,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_0_p3_t0.csv,4,3,0,0,i) | Projects on-going as on 1.4.2015 | 12,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_0_p3_t1.csv,2,5,0,0,2014-15 | Unnamed: 1 | 2015-16 | Unnamed: 3 | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_0_p4_t0.csv,2,5,0,0,2014-15 | Unnamed: 1 | 2015-16 | Unnamed: 3 | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p10_t0.csv,6,3,0,0,Year | Fatalities | Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p10_t1.csv,2,9,5,0,"Company | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p1_t0.csv,2,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p3_t0.csv,10,9,1,0,"Time
+Period | Av. Fatal Accidents | Unnamed: 2 | Av. Serious Accidents | Unnamed: 4 | Av. Fatality Rate | Unnamed: 6 | Av. Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p5_t0.csv,8,6,0,0,SN | Parameters | 2014 | 2015 | Reduction in nos. | % of Reduction,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p7_t0.csv,5,2,0,0,Level | Monitored By,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p8_t0.csv,14,2,0,0,Sl. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p9_t0.csv,5,3,0,0,Year | Fatalities | Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_0_p1_t2.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_0_p3_t0.csv,2,1,2,1,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_0_p6_t1.csv,2,5,10,1,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p11_t0.csv,11,1,11,10,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p11_t1.csv,5,1,5,4,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p12_t0.csv,11,2,22,10,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p12_t1.csv,1,3,3,0,Unnamed: 0 | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p12_t2.csv,1,3,3,0,Unnamed: 0 | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p12_t3.csv,1,3,3,0,Unnamed: 0 | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p14_t0.csv,5,1,5,4,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p15_t0.csv,1,2,2,0,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p15_t1.csv,2,2,4,1,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p15_t2.csv,2,2,4,1,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p4_t0.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p5_t0.csv,5,2,10,4,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p5_t1.csv,9,3,27,8,Unnamed: 0 | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p5_t2.csv,8,6,48,7,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p6_t0.csv,9,1,9,8,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p6_t1.csv,12,1,12,11,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p2_t0.csv,4,3,0,0,Sl. No. | Parameters | Quantity,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p2_t1.csv,3,3,9,2,Unnamed: 0 | 69 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p3_t0.csv,2,3,0,0,"Sl.
+No. | Parameters | Quantity",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p3_t1.csv,2,5,0,0,2016-17 | Unnamed: 1 | 2017-18 | Unnamed: 3 | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p3_t2.csv,2,3,0,0,"Sl.
+No. | Parameters | Quantity",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p3_t3.csv,2,3,6,1,Unnamed: 0 | 70 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p4_t0.csv,2,5,0,0,2016-17 | Unnamed: 1 | 2017-18 | Unnamed: 3 | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p4_t1.csv,3,3,9,2,Unnamed: 0 | 71 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p10_t0.csv,9,4,2,0,Company | Rescue establishment presently operating | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p10_t1.csv,3,3,9,2,Unnamed: 0 | 95 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p11_t0.csv,9,2,0,0,5 | The Electricity Act- 2003,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p11_t1.csv,5,2,0,0,Level | Monitored By,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p11_t2.csv,4,2,0,0,Sl. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p11_t3.csv,2,3,6,1,Unnamed: 0 | 96 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p12_t0.csv,11,3,0,0,"Sl.
+No | Particulars | 2017 – 18
+Apr 17 to Nov 17
+Mines",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p12_t1.csv,5,3,0,0,Year | Fatalities | Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p12_t2.csv,2,3,1,0,Year | Safety Budget | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p12_t3.csv,2,7,3,0,"BASIC TRAINING | Unnamed: 1 | REFRESHER TRAINING | Unnamed: 3 | SPECIAL
+TRAINING | OTHER
+TRAINING | TOTAL NOS.
+OF PERSONS
+TRAINED",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p12_t4.csv,3,3,9,2,Unnamed: 0 | 97 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p13_t0.csv,1,5,0,0,YEAR | NO OF PRGMS. | EXE. | NON EXE. | TOTAL,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p13_t1.csv,1,6,0,0,YEAR | MINE-I | MINEIA | MINE-II | BARSINGSARMINE | NLCIL MINES,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p13_t2.csv,2,3,6,1,Unnamed: 0 | 98 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p14_t0.csv,6,3,5,0,"Sl.No | Type of Medical
+Examination | Number of
+persons",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p14_t1.csv,6,3,0,0,Year | Fatalities | Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p14_t2.csv,3,3,9,2,Unnamed: 0 | 99 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p15_t0.csv,2,9,5,0,"Company | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p15_t1.csv,2,20,0,0,Fatal Accidents | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatalities | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | Serious Accidents | Unnamed: 11 | Unnamed: 12 | Unnamed: 13 | Unnamed: 14 | Serious Injuries | Unnamed: 16 | Unnamed: 17 | Unnamed: 18 | Unnamed: 19,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p15_t2.csv,2,20,0,0,"Fatality rate per MT. | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatality rate per 3 lakh
+manshifts | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | Serious injuries per MT. | Unnamed: 11 | Unnamed: 12 | Unnamed: 13 | Unnamed: 14 | Serious Injuries
+per 3 lakh manshifts | Unnamed: 16 | Unnamed: 17 | Unnamed: 18 | Unnamed: 19",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p15_t3.csv,2,3,6,1,Unnamed: 0 | 100 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p16_t0.csv,3,3,9,2,Unnamed: 0 | 101 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p17_t0.csv,2,3,6,1,Unnamed: 0 | 102 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p18_t0.csv,3,3,9,2,Unnamed: 0 | 103 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p2_t0.csv,10,9,1,0,"Time
+frame | Av. Fatal Accidents | Unnamed: 2 | Av. Serious Accidents | Unnamed: 4 | Av. Fatality Rate | Unnamed: 6 | Av. Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p2_t1.csv,3,3,9,2,Unnamed: 0 | 87 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p3_t0.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p3_t1.csv,2,3,6,1,Unnamed: 0 | 88 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p4_t1.csv,5,9,45,4,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p4_t2.csv,8,6,0,0,"Sl. No. | Parameters | 2017 | 2016 | Change in
+absolute nos. | % of Change",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p4_t3.csv,10,9,5,0,"Company | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p4_t4.csv,3,3,9,2,Unnamed: 0 | 89 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p5_t0.csv,12,13,10,0,Company | Fatal Accidents | Unnamed: 2 | Unnamed: 3 | Fatalities | Unnamed: 5 | Unnamed: 6 | Serious Accidents | Unnamed: 8 | Unnamed: 9 | Serious Accidents.1 | Unnamed: 11 | Unnamed: 12,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p5_t1.csv,2,3,6,1,Unnamed: 0 | 90 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p6_t0.csv,2,1,2,1,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p6_t1.csv,3,3,9,2,Unnamed: 0 | 91 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p7_t0.csv,2,3,6,1,Unnamed: 0 | 92 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p8_t0.csv,3,3,9,2,Unnamed: 0 | 93 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p9_t0.csv,2,3,6,1,Unnamed: 0 | 94 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p3_t0.csv,4,3,0,0,Sl. No. | Parameters | Quantity,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p3_t1.csv,3,3,9,2,Unnamed: 0 | 73 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p4_t0.csv,4,3,0,0,"Sl.
+No. | Parameters | Quantity",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p4_t1.csv,2,4,0,0,2017-18 | Unnamed: 1 | 2018-19 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p4_t2.csv,2,3,6,1,Unnamed: 0 | 74 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p5_t0.csv,2,7,0,0,2017-18 | Unnamed: 1 | Unnamed: 2 | 2018-19 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p5_t1.csv,3,3,9,2,Unnamed: 0 | 75 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p10_t0.csv,2,3,6,1,Unnamed: 0 | 98 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p11_t0.csv,3,3,9,2,Unnamed: 0 | 99 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p12_t0.csv,2,3,6,1,Unnamed: 0 | 100 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p13_t0.csv,3,3,9,2,Unnamed: 0 | 101 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p14_t2.csv,2,3,6,1,Unnamed: 0 | 102 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p15_t0.csv,10,6,26,0,Company | Rescue establishment presently operating | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p15_t1.csv,3,3,9,2,Unnamed: 0 | 103 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p16_t0.csv,14,2,0,0,Sl. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p16_t1.csv,5,2,0,0,Level | Monitored By,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p16_t2.csv,2,3,6,1,Unnamed: 0 | 104 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p17_t0.csv,6,3,0,0,Year | Fatalities | Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p17_t1.csv,3,3,9,2,Unnamed: 0 | 105 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p18_t0.csv,11,3,0,0,Sl.No | Particulars | 2018-19 (April 2018 to March 2019) Mines,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p18_t1.csv,2,3,1,0,Year | Safety Budget | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p18_t2.csv,2,3,6,1,Unnamed: 0 | 106 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p19_t0.csv,2,8,2,0,"BASIC TRAINING | Unnamed: 1 | REFRESHER TRAINING | Unnamed: 3 | SPECIFIC JOB TRAINING | Unnamed: 5 | ORIENTATION
+TRAINING TO
+EXECUTIVES | Total no. of
+PERSONS
+TRAINED",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p19_t1.csv,1,6,0,0,YEAR | MINE-I | MINE-IA | MINE-II | Barsingsar Mine | NLCIL MINES,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p19_t2.csv,3,3,1,0,"Type of Medical
+Examination | Number of persons | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p19_t3.csv,3,3,9,2,Unnamed: 0 | 107 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p20_t0.csv,6,9,5,0,"Year | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p20_t1.csv,7,9,5,0,"Year | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p20_t2.csv,2,3,6,1,Unnamed: 0 | 108 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p21_t0.csv,3,3,9,2,Unnamed: 0 | 109 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p22_t0.csv,4,2,0,0,Level | Monitored by,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p22_t1.csv,2,3,6,1,Unnamed: 0 | 110 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p2_t0.csv,4,4,15,2,"Unnamed: 0 | Annual Report | 2018-19
+90 | Unnamed: 2 | Unnamed: 3",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p3_t0.csv,10,9,1,0,"Time
+frame | Av. Fatal Accidents | Unnamed: 2 | Av. Serious Accidents | Unnamed: 4 | Av. Fatality Rate | Unnamed: 6 | Av. Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p3_t1.csv,3,3,9,2,Unnamed: 0 | 91 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p4_t0.csv,2,3,6,1,Unnamed: 0 | 92 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p5_t1.csv,9,9,81,8,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p5_t2.csv,8,6,0,0,"Sl. No. | Parameters | 2017 | 2018 | Change in
+absolute nos. | % of Change",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p5_t3.csv,10,9,5,0,"Company | Fatal Ac-
+cidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p5_t4.csv,3,3,9,2,Unnamed: 0 | 93 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p6_t0.csv,20,13,10,0,Company | Fatal Accidents | Unnamed: 2 | Unnamed: 3 | Fatalities | Unnamed: 5 | Unnamed: 6 | Serious Accidents | Unnamed: 8 | Unnamed: 9 | Serious Accidents.1 | Unnamed: 11 | Unnamed: 12,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p6_t1.csv,2,3,6,1,Unnamed: 0 | 94 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p7_t0.csv,3,3,9,2,Unnamed: 0 | 95 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p8_t0.csv,2,3,6,1,Unnamed: 0 | 96 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p9_t0.csv,3,3,9,2,Unnamed: 0 | 97 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p3_t0.csv,4,3,0,0,Sl. No. | Parameters | Quantity,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p3_t1.csv,2,7,0,0,2018-19 | Unnamed: 1 | Unnamed: 2 | 2019-20 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p3_t2.csv,3,3,9,2,Unnamed: 0 | 79 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p4_t0.csv,4,3,0,0,"Sl.
+No. | Parameters | Quantity",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p4_t1.csv,2,4,0,0,2018-19 | Unnamed: 1 | 2019-20 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p4_t2.csv,3,3,9,2,Unnamed: 0 | 80 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p5_t0.csv,3,3,9,2,Unnamed: 0 | 81 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p6_t0.csv,3,3,9,2,Unnamed: 0 | 82 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p10_t0.csv,10,13,1,0,Company | Fatal Accidents | Unnamed: 2 | Unnamed: 3 | Fatalities | Unnamed: 5 | Unnamed: 6 | Serious Accidents | Unnamed: 8 | Unnamed: 9 | Serious injuries | Unnamed: 11 | Unnamed: 12,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p10_t1.csv,10,13,1,0,"Company | Fatality Rate Per MT of
+coal production | Unnamed: 2 | Unnamed: 3 | Fatality Rate Per 3
+lac manshifts | Unnamed: 5 | Unnamed: 6 | Serious Injury Rate Per
+MT of coal production | Unnamed: 8 | Unnamed: 9 | Serious Injury per Rate 3
+lac manshifts | Unnamed: 11 | Unnamed: 12",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p10_t2.csv,3,3,9,2,Unnamed: 0 | 108 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p11_t0.csv,3,3,9,2,Unnamed: 0 | 109 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p12_t0.csv,3,3,9,2,Unnamed: 0 | 110 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p13_t0.csv,3,3,9,2,Unnamed: 0 | 111 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p14_t0.csv,3,3,9,2,Unnamed: 0 | 112 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p15_t0.csv,3,3,9,2,Unnamed: 0 | 113 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p16_t0.csv,3,3,9,2,Unnamed: 0 | 114 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p17_t0.csv,3,3,9,2,Unnamed: 0 | 115 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p18_t0.csv,3,3,9,2,Unnamed: 0 | 116 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p19_t0.csv,3,3,9,2,Unnamed: 0 | 117 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p20_t0.csv,9,4,2,0,Company | Rescue establishment presently operating | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p20_t1.csv,6,3,0,0,Year | Fatalities | Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p20_t2.csv,3,3,9,2,Unnamed: 0 | 118 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p21_t0.csv,11,3,0,0,"Sl. No | Particulars | 2019-20
+April’ 19 to November ‘19 Mines",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p21_t1.csv,2,3,1,0,Year | Safety Budget | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p21_t2.csv,2,8,2,0,"Basic training | Unnamed: 1 | Refresher training | Unnamed: 3 | Specific job training | Unnamed: 5 | Orientation
+training to
+executives | Total no.
+Of persons
+trained",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p21_t3.csv,1,6,0,0,YEAR | MINE-I | MINEIA | MINE-II | Barsingsar Mine | NLCIL MINES,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p21_t4.csv,3,3,9,2,Unnamed: 0 | 119 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p22_t0.csv,3,3,1,0,"Type of Medical
+Examination | Number of persons | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p22_t1.csv,3,3,9,2,Unnamed: 0 | 120 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p23_t0.csv,7,9,5,0,"Year | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p23_t1.csv,7,9,5,0,"Year | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p23_t2.csv,3,3,9,2,Unnamed: 0 | 121 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p24_t0.csv,3,3,9,2,Unnamed: 0 | 122 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p25_t0.csv,3,3,9,2,Unnamed: 0 | 123 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p2_t0.csv,4,4,15,2,"Unnamed: 0 | Annual Report | 2019-20
+100 | Unnamed: 2 | Unnamed: 3",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p3_t0.csv,12,2,0,0,Sl. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p3_t1.csv,2,2,0,0,Sl. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p3_t2.csv,3,3,9,2,Unnamed: 0 | 101 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p4_t0.csv,3,3,9,2,Unnamed: 0 | 102 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p5_t0.csv,3,3,9,2,Unnamed: 0 | 103 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p6_t0.csv,3,3,9,2,Unnamed: 0 | 104 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p7_t0.csv,10,9,1,0,"Time
+frame | Av. Fatal Accidents | Unnamed: 2 | Av. Serious Accidents | Unnamed: 4 | Av. Fatality Rate | Unnamed: 6 | Av. Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p7_t1.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p7_t2.csv,3,3,9,2,Unnamed: 0 | 105 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p8_t1.csv,3,3,9,2,Unnamed: 0 | 106 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p9_t0.csv,8,6,0,0,"Sl.
+No. | Parameters | 2018 | 2019 | Reduction in
+absolute nos. | % of
+Reduction",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p9_t1.csv,10,9,5,0,"Company | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p9_t2.csv,3,3,9,2,Unnamed: 0 | 107 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p1_t0.csv,1,2,2,0,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p3_t0.csv,13,2,26,12,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p4_t0.csv,15,4,60,14,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p4_t1.csv,10,4,40,9,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p5_t0.csv,13,10,130,12,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Unnamed: 9,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p6_t0.csv,7,2,14,6,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p7_t0.csv,9,7,63,8,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p7_t1.csv,2,10,20,1,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Unnamed: 9,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p8_t1.csv,7,2,14,6,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p10_t0.csv,8,2,16,7,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p12_t2.csv,8,6,48,7,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p13_t0.csv,10,6,60,9,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p13_t1.csv,10,6,60,9,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p14_t1.csv,10,6,60,9,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p14_t2.csv,6,2,12,5,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p15_t0.csv,14,1,14,13,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p17_t0.csv,7,3,21,6,Unnamed: 0 | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p1_t0.csv,1,3,3,0,Unnamed: 0 | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p6_t0.csv,8,1,8,7,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p9_t0.csv,8,1,8,7,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p15_t0.csv,7,3,0,0,"Product | Unit | 2020-21
+2021
+(Jan’21 to
+BE (upto D
+Mar ’21)
+2021-22
+Actual Target",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p16_t0.csv,2,1,2,1,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p16_t1.csv,7,2,14,6,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p17_t0.csv,2,2,0,0,"OMS | 2020-21
+Unit
+Actual T",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p17_t1.csv,7,1,0,0,"PLF 2020-21 Actual
+T",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p18_t0.csv,5,1,0,0,"Sales 2020-21 Sales 2021-22
+(`Crore) (`Crore) upto NOV 2021 (Prov)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p18_t1.csv,4,2,0,0,nical Non-Technical Others | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p18_t2.csv,1,1,0,0,"Actual %
+(Jan- Nov, 2021) Ach",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p19_t0.csv,7,3,2,0,Company Wise Coal Despatch [Million Tonn | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p19_t1.csv,3,2,1,0,Year | Singareni Collieries Co,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p21_t0.csv,1,2,0,0,YEAR | 2016-17 2017-18 2018-19 2019-20,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p21_t1.csv,14,2,9,1,Unnamed: 0 | Coal Production,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p22_t0.csv,30,3,28,0,2016-17 2017-18 | 2018-19 | 2019-20,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p5_t0.csv,12,2,1,0,"Sl No. | Manpower Strength
+Company
+as on 01.12.2020",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p6_t0.csv,3,1,0,0,105,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p15_t0.csv,9,2,1,0,Company | Rescue establishment presently op,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p17_t0.csv,6,1,0,0,Year Fatalities,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p18_t0.csv,7,1,0,0,of training Persons trained,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p20_t0.csv,8,3,1,0,"Fatality Rate
+Serious Serious
+es Per Per 3 lakh
+Accidents Injuries
+MT man-shifts | Serious Injury Rate | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p20_t1.csv,8,3,1,0,"Serious Serious Fatality Rate
+Accidents Injuries
+Per Per 3 lakh
+MT man-shifts | Serious Injury Rate | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p3_t0.csv,3,5,0,0,"ccidents Av. Serious Accidents | Av. Fatality Rate | Unnamed: 2 | Av. Serious Injury
+Rate | Unnamed: 4",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p4_t0.csv,10,3,0,0,"Av. Serious Accidents Av. Fatality Rate | Av. Serious Injury
+Rate | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p6_t0.csv,8,3,0,0,"s 2020 2021* | Reduction in
+absolute nos. | % of
+Reduction",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p6_t1.csv,10,3,1,0,"s Serious Serious Fatality Rate
+Accidents Injuries
+Per Per 3 lac
+Mill. Te manshifts | Serious Injury Rate | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p7_t0.csv,10,4,1,0,Company | Fatal Accidents Fatalities Serious A | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p7_t1.csv,10,4,1,0,"Company | Fatality Rate Per MT Fatality Rate Per 3 lac Serious In
+of coal manshifts Per MT
+production produ | Unnamed: 2 | Unnamed: 3",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p13_t0.csv,7,3,0,0,"Product | Unit | 2021-22 (Jan’22
+2022-23 (up
+BE
+to Mar ’22)
+2022-23
+Actual Target Ac",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p14_t0.csv,2,1,2,1,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p14_t1.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p15_t0.csv,1,2,2,0,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p15_t1.csv,2,2,0,0,"OMS | 2021-22
+Unit
+Actual Tar",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p15_t2.csv,6,1,0,0,"PLF 2020-21 Actual
+Tar",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p16_t0.csv,1,1,0,0,"Actual Achievement
+(January-December 2022)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p16_t1.csv,1,1,0,0,"Actual Achievement
+(January-December 2022)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p16_t2.csv,7,3,3,0,Company Wise Coal Despatch [Million Tonnes] | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p16_t3.csv,3,2,0,0,Singareni Collieries Co. Ltd. | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p19_t0.csv,7,2,5,1,Unnamed: 0 | Coal Production,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p20_t0.csv,6,2,0,0,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p20_t1.csv,7,3,11,0,mpany Wise Coal Despatch [Million Tonnes] | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p20_t2.csv,15,2,3,0,2019-20 2020-21 2021-22 | 2022-23 till Dec,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p21_t0.csv,11,3,17,0,NEC | 2018-19 2019-20 2020-21 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p5_t0.csv,12,2,1,0,"Sl No. | Manpower Strength
+Company
+as on 01.12.2021",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p13_t0.csv,9,2,1,0,Company | Rescue establishment presently op,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p14_t0.csv,13,3,0,0,"nts Av. Serious Av. Fatality Rate
+Accidents | Av. Serious Injury
+Rate | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p16_t0.csv,8,2,0,0,arameters 2022 (upto Nov) | 2021,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p16_t1.csv,10,3,1,0,"s Serious Serious Fatality Rate
+Accidents Injuries
+Per Per 3 lac
+Mill. Te manshifts | Serious Injury Rate | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p17_t0.csv,10,6,1,0,"Com-
+pany | Fatal Accidents | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatalities Serious Acc",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p17_t1.csv,10,5,1,0,"Com-
+pany | Fatality Rate Per MT of coal Fatality Rate Per 3 lac man Serious Injury Ra
+production shifts coal prod | Unnamed: 2 | Unnamed: 3 | Unnamed: 4",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p18_t0.csv,4,2,0,0,"er Incidents Jan-Nov, 2022 | 2021",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p18_t1.csv,9,3,1,0,"s Serious Serious Fatality Rate
+Accidents Injuries
+Per Per 3 lac
+Mill. Te manshifts | Serious Injury Rate | Unnamed: 2",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p19_t0.csv,8,3,0,0,"Year | Fatal
+Accidents | Fatalities Serious Serious Fatality Ra
+Accidents Injuries
+Per Per
+Mill. Te man",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p20_t0.csv,6,1,0,4,Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p22_t0.csv,7,1,0,0,of training Persons trained,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p22_t1.csv,3,1,0,0,"Number of persons Jan
+2022 to NOV 2022",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p5_t0.csv,4,1,0,0,Sl. No.,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p15_t0.csv,6,6,5,0,Unnamed: 0 | 2019-20 | 2020-21 | 2021-22 | 2022-23 | 2023-24,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p15_t1.csv,2,2,0,0,Investment | (` Crore),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p15_t2.csv,8,4,2,0,Product | Unit | 2023-24 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p16_t0.csv,2,3,6,1,Unnamed: 0 | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p16_t1.csv,1,3,3,0,Unnamed: 0 | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p17_t0.csv,1,3,3,0,Unnamed: 0 | Unnamed: 1 | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p17_t1.csv,2,4,0,0,"OMS | Unit | 2022-23
+(Actual) | 2023-24
+(Actual)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p17_t2.csv,6,3,0,0,"PLF (in %) | 2022-23
+Actual | 2023-24
+Actual",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p18_t0.csv,2,6,2,0,Company | APR’23 to MAR’ 24 | Unnamed: 2 | Unnamed: 3 | APR’22 to MAR’ 23 | % growth,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p18_t1.csv,2,6,2,0,Company | APR’23 to MAR’ 24 | Unnamed: 2 | Unnamed: 3 | APR’22 to MAR’ 23 | % growth,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p18_t2.csv,6,4,0,0,"Sector | Actual
+(Apr 23 - Mar, 24) | Actual
+(Apr 22 - Mar, 23) | Growth (%)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p18_t3.csv,3,4,1,0,Year | Singareni Collieries Co. Ltd. | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p21_t0.csv,7,4,8,0,1. | Coal Production | Unit | Quantity,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p21_t1.csv,5,4,1,0,1 | i. Dispatch | Tonnes | 179426.60,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p22_t0.csv,6,9,19,0,"Month | Production | Unnamed: 2 | Manshift | Unnamed: 4 | Total
+Manshift | OMS | Unnamed: 7 | Overall
+OMS",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p22_t1.csv,5,6,0,0,Coal Production (Fig. in tes) | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p22_t2.csv,5,6,0,0,OB REMOVAL (Fig.in Cum.) | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p22_t3.csv,5,6,0,0,Coal Despatch (Fig. in Tonnes) | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p22_t4.csv,2,6,0,0,O.M.S. | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p23_t0.csv,5,6,4,0,Colliery | 2019-20 | 2020-21 | 2021-22 | 2022-23 | 2023-24,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p5_t0.csv,12,4,1,0,"Sl No. | Company | Manpower Strength
+as on 01.04.2023 | Manpower Strength
+as on 01.04.2024",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p7_t0.csv,3,4,0,0,Particulars | 2021-22 | 2022-23 | 2023-24,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p7_t1.csv,2,4,0,0,"Particulars | 2021-
+22 | 2022-
+23 | 2023-24",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p14_t0.csv,8,4,3,0,Company | Rescue establishment presently operating | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p15_t0.csv,11,9,1,0,"Time
+frame | Av. Fatal Accidents | Unnamed: 2 | Av. Serious
+Accidents | Unnamed: 4 | Av. Fatality Rate | Unnamed: 6 | Av. Serious Injury
+Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p16_t0.csv,8,5,0,0,"Sl. No. | Parameters | 2024 (upto
+March) | 2023 | 2022",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p17_t0.csv,10,9,5,0,"Com-
+pany | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p17_t1.csv,10,9,5,0,"Com-
+pany | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p18_t0.csv,10,17,1,0,"Com-
+pany | Fatal Accidents | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatalities | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Accidents | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious injuries | Unnamed: 14 | Unnamed: 15 | Unnamed: 16",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p18_t1.csv,10,17,1,0,"Com-
+pany | Fatality Rate Per MT of coal
+production | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatality Rate Per 3 lac man
+shifts | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Injury Rate Per MT of
+coal production | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injury per Rate 3 lac
+man shifts | Unnamed: 14 | Unnamed: 15 | Unnamed: 16",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p19_t0.csv,4,5,0,0,"SN | Other Incidents | 2024 (upto
+March) | 2023 | 2022",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p19_t1.csv,11,9,5,0,"Year | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p21_t0.csv,6,2,0,2,Fatalities | Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p4_t0.csv,8,2,0,0,Sl. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p4_t1.csv,6,2,0,0,Sl. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p15_t0.csv,5,7,6,0,"Unnamed: 0 | 2019-20 | 2020-21 | 2021-22 | 2022-23 | 2023-24 | 2024-25
+(upto Sep
+2024)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p15_t1.csv,1,7,0,0,"Particular | 2019-20 | 2020-21 | 2021-22 | 2022-23 | 2023-24 | 2024-25
+(Upto Sept,
+2024)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p15_t2.csv,2,2,0,0,Investment | (` Crore),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p16_t0.csv,10,7,4,0,"Product | Unit | BE
+2024-25 | 2023-24 | 2024-25
+(Upto Nov’24) | Unnamed: 5 | Dec 2024 to
+March 2025
+(Projection)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p16_t1.csv,2,4,8,1,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p16_t2.csv,1,4,4,0,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p17_t0.csv,1,4,4,0,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p17_t1.csv,3,5,3,0,OMS | Unit | 2023-24 Actual | 2024-25 (upto Nov’24) | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p17_t2.csv,7,4,2,0,"PLF (in %) | 2023-24
+Actual | 2024-25 (upto Nov ’24) | Unnamed: 3",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p18_t0.csv,2,1,2,1,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p18_t1.csv,2,6,0,0,"2024-25 (Provisional) Jan - Dec, 2024 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p18_t2.csv,2,6,0,0,"2024-25 (Provisional) Jan - Dec, 2024 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p18_t3.csv,8,4,0,0,SECTOR | JAN23 TO DEC23 | JAN24 TO DEC24 | Growth%,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p19_t0.csv,3,4,1,0,Year | Singareni Collieries Co. Ltd. | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p4_t0.csv,12,5,1,0,"Sl No. | Company | Manpower Strength
+as on 01.04.2023 | Manpower Strength
+as on 01.04.2024 | Manpower Strength
+as on 01.01.2025",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p6_t0.csv,3,4,0,0,"Particulars | 2022-
+23 | 2023-
+24 | 2024-25
+( upto 30.11.24)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p6_t1.csv,2,4,0,0,"Particulars | 2022-
+23 | 2023-
+24 | 2024-25
+(upto 30.11.24)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p17_t0.csv,11,9,1,0,"Time frame | Av. Fatal Accidents | Unnamed: 2 | Av. Serious
+Accidents | Unnamed: 4 | Av. Fatality Rate | Unnamed: 6 | Av. Serious Injury
+Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p18_t1.csv,8,4,0,0,Sl. No. | Parameters | 2024 | 2023,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p18_t2.csv,5,9,5,0,"Com-
+pany | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p19_t0.csv,6,9,5,0,"Com-
+pany | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p19_t1.csv,10,17,1,0,"Com-
+pany | Fatal Accidents | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatalities | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Accidents | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious injuries | Unnamed: 14 | Unnamed: 15 | Unnamed: 16",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p19_t2.csv,6,17,1,0,"Com-
+pany | Fatality Rate Per MT of coal
+production | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatality Rate Per 3 lac man
+shifts | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Injury Rate Per MT of
+coal production | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injury per Rate 3 lac
+man shifts | Unnamed: 14 | Unnamed: 15 | Unnamed: 16",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p20_t0.csv,5,17,1,0,"Com-
+pany | Fatality Rate Per MT of coal
+production | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Fatality Rate Per 3 lac man
+shifts | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Serious Injury Rate Per MT of
+coal production | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Serious Injury per Rate 3 lac
+man shifts | Unnamed: 14 | Unnamed: 15 | Unnamed: 16",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p20_t1.csv,4,4,0,0,"SN | Other Incidents | 2024 (Upto
+Nov) | 2023",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p20_t2.csv,5,9,5,0,"Year | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p21_t0.csv,7,9,5,0,"Year | Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 6 | Serious Injury Rate | Unnamed: 8",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p32_t0.csv,11,3,0,0,"Sl.
+No. | Awareness/Audit Programs | Period",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p32_t1.csv,10,3,2,0,"Sl.
+No. | Awareness/Audit Programs | Period",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p33_t0.csv,6,3,0,0,Year | Fatalities | Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p34_t0.csv,10,4,11,0,GVTC-No of persons Trained During the Calendar Year 2024 (Jan 2024 to Nov 2024) | Unnamed: 1 | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p35_t0.csv,2,2,0,0,"Type of Medical
+Examination | Number of persons
+Jan 2024 to Nov 2024
+(Actual)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p35_t1.csv,1,4,0,0,Year | Internal | External | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p4_t0.csv,3,2,0,0,Sl. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p4_t1.csv,9,2,0,0,Sl. No. | Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p16_t0.csv,1,5,0,0,2020-21 | 2021-22 | 2022-23 | 2023-24 | 2024-25,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p17_t0.csv,10,5,2,0,"Unit | BE
+2025-26 | 2024-25 | 2025-26
+(Upto Nov’25) | Unnamed: 4",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p19_t0.csv,3,3,2,0,Unit | 2024-25 Actual | Unnamed: 2,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p19_t1.csv,7,2,1,0,2024-25 Actual | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p1_t0.csv,1,2,2,0,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p20_t0.csv,1,4,0,0,"Target
+(Jan-25to Dec-25) | Act | Ach % | Jan 24 to Dec 24",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p20_t1.csv,1,4,0,0,"Target
+(Jan-25 to Dec-25) | Act | Ach % | Jan 24 to Dec 24",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p20_t2.csv,8,2,0,0,JAN 24 TO DEC24 | JAN 25 TO DEC 25,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p20_t3.csv,1,2,0,0,UG | OC,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p20_t4.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p3_t0.csv,1,2,2,0,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p4_t0.csv,12,5,1,0,"Company | Manpower Strength
+as on 01.04.2023 | Manpower
+Strength
+as on
+01.04.2024 | Manpower
+Strength
+as on
+01.01.2025 | Manpower
+Strength
+as on
+01.04.2025",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p4_t1.csv,2,1,2,1,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p7_t0.csv,3,2,0,0,2023-24 | 2024-25,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p8_t0.csv,2,2,0,0,2023-24 | 2024-25,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p18_t0.csv,7,2,1,0,"Mine Rescue
+Station (MRS) | Rescue room with Refreshers
+Training (RRRT)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p19_t0.csv,8,7,0,0,"Av. Fatal Accidents | Unnamed: 1 | Av. Serious
+Accidents | Unnamed: 3 | Av. Fatality Rate | Unnamed: 5 | Unnamed: 6",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p1_t0.csv,1,2,2,0,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p20_t0.csv,5,8,17,0,"Unnamed: 0 | Av. Fatal Accidents | Unnamed: 2 | Av. Serious
+Accidents | Unnamed: 4 | Av. Fatality Rate | Unnamed: 6 | Unnamed: 7",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p20_t1.csv,1,2,0,0,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p21_t0.csv,8,2,0,0,Parameters | 2025,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p21_t1.csv,10,7,4,0,"Fatal
+Accidents | Fatalities | Serious
+Accidents | Serious
+Injuries | Fatality Rate | Unnamed: 5 | Unnamed: 6",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p21_t2.csv,7,15,0,0,Fatal Accidents | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Fatalities | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Serious Accidents | Unnamed: 9 | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Unnamed: 13 | Unnamed: 14,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p22_t0.csv,4,15,0,0,Fatal Accidents | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Fatalities | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Serious Accidents | Unnamed: 9 | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Unnamed: 13 | Unnamed: 14,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p22_t1.csv,10,15,0,0,"Fatality Rate Per MT of
+coal production | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Fatality Rate Per 3 lac
+man shifts | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Serious Injury Rate Per
+MT of coal production | Unnamed: 9 | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Unnamed: 13 | Unnamed: 14",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p22_t2.csv,4,2,0,0,Other Incidents | 2025 (Upto Nov),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p22_t3.csv,4,2,0,1,Fatalities | Serious Injuries,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p22_t4.csv,2,2,0,0,Year | Fatalities,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p25_t0.csv,8,2,6,1,Type of training | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p26_t0.csv,2,1,0,0,"Number of persons
+Jan 2025 to Nov 2025
+(Actual)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p26_t1.csv,1,3,0,0,Internal | External | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p27_t0.csv,2,4,0,0,2025 | Unnamed: 1 | 2024 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p27_t1.csv,2,4,0,0,2025 | Unnamed: 1 | 2024 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p28_t0.csv,7,1,0,0,10,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p28_t1.csv,9,1,0,0,SUBJECT,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p28_t2.csv,2,1,2,1,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p29_t0.csv,1,1,0,0,"Observing 56th Annual Safety Fortnight
+– 2024",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p3_t0.csv,1,2,2,0,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p4_t0.csv,11,1,0,0,Statute,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/nlcil_safety_statistics.csv,6,17,18,0,year | aggregation_level | entity_name | fatal_accidents | fatalities | serious_accidents | serious_injuries | coal_production_mt | fatality_rate_per_mt | mine_category | workforce | source_document | source_url | source_page | reporting_period | data_status | notes,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p19_t0.csv,10,4,0,0,Year | Fatal Accident | Fatalities | Fatalities per Fatal Accident,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p20_t0.csv,10,4,0,0,Year | Serious Accident | Seriously Injured | Seriously Injured per Serious Accident,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p21_t0.csv,9,1,3,2,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p21_t1.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p21_t2.csv,9,1,3,2,468,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p21_t3.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p21_t4.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p21_t5.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p22_t0.csv,3,3,0,0,Place | Total Fatal Accident | Percentage,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p22_t1.csv,8,1,1,0,40,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p22_t2.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p22_t3.csv,1,1,1,0,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p23_t0.csv,23,40,920,22,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Unnamed: 13 | Unnamed: 14 | Unnamed: 15 | Unnamed: 16 | Unnamed: 17 | Unnamed: 18 | Unnamed: 19 | Unnamed: 20 | Unnamed: 21 | Unnamed: 22 | Unnamed: 23 | Unnamed: 24 | Unnamed: 25 | Unnamed: 26 | Unnamed: 27 | Unnamed: 28 | Unnamed: 29 | Unnamed: 30 | Unnamed: 31 | Unnamed: 32 | Unnamed: 33 | Unnamed: 34 | Unnamed: 35 | Unnamed: 36 | Unnamed: 37 | Unnamed: 38 | Unnamed: 39,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p25_t0.csv,3,3,0,0,Place | Total Fatal Accident | Percentage,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p25_t1.csv,7,1,1,0,336,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p26_t0.csv,17,39,663,16,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Unnamed: 13 | Unnamed: 14 | Unnamed: 15 | Unnamed: 16 | Unnamed: 17 | Unnamed: 18 | Unnamed: 19 | Unnamed: 20 | Unnamed: 21 | Unnamed: 22 | Unnamed: 23 | Unnamed: 24 | Unnamed: 25 | Unnamed: 26 | Unnamed: 27 | Unnamed: 28 | Unnamed: 29 | Unnamed: 30 | Unnamed: 31 | Unnamed: 32 | Unnamed: 33 | Unnamed: 34 | Unnamed: 35 | Unnamed: 36 | Unnamed: 37 | Unnamed: 38,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p27_t0.csv,1,2,2,0,Unnamed: 0 | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p28_t0.csv,24,4,32,0,Zone Name | Zone Code | Region Name | Region Code,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/sanket_deep_p30_t0.csv,19,12,1,0,"Sl.
+No | Cause | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2018-19_p1_t0.csv,12,6,3,0,"Sl. No. | Name of the Coal India Subsidiary /
+Company | No. of Mine Type | Unnamed: 3 | Unnamed: 4 | Unnamed: 5",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2018-19_p1_t1.csv,8,14,3,0,"Sl.
+No. | Star
+Rating | BCCL | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | CCL | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | ECL | Unnamed: 11 | Unnamed: 12 | Unnamed: 13",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2018-19_p1_t2.csv,8,14,3,0,"Sl.
+No. | Star
+Rating | MCL | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | NEC | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | NCL | Unnamed: 11 | Unnamed: 12 | Unnamed: 13",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2018-19_p2_t0.csv,8,14,3,0,"Sl.
+No. | Star
+Rating | SECL | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | WCL | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | SCCL | Unnamed: 11 | Unnamed: 12 | Unnamed: 13",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2018-19_p2_t1.csv,8,10,3,0,"Sl. No. | Star
+Rating | NLC India Ltd | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Grand Total | Unnamed: 7 | Unnamed: 8 | Unnamed: 9",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p10_t0.csv,23,6,138,22,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p11_t0.csv,23,6,138,22,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p12_t0.csv,23,6,138,22,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p13_t0.csv,24,6,144,23,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p14_t0.csv,20,6,120,19,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p15_t0.csv,18,6,108,17,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p2_t0.csv,29,6,174,28,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p3_t0.csv,30,6,180,29,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p4_t0.csv,33,6,198,32,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p5_t0.csv,32,6,192,31,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p6_t0.csv,27,6,162,26,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p7_t0.csv,30,6,180,29,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p8_t0.csv,19,5,95,18,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2019-20_p9_t0.csv,23,6,138,22,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t0.csv,7,5,0,0,BCCL | OC | UG | MX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t1.csv,7,5,0,0,CCL | OC | UG | MX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t10.csv,7,5,0,0,Others | OC | UG | MX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t11.csv,8,15,84,0,Unnamed: 0 | All | Unnamed: 2 | OC | Unnamed: 4 | Unnamed: 5 | UG | Unnamed: 7 | Unnamed: 8 | MX | Unnamed: 10 | Unnamed: 11 | Total | Unnamed: 13 | Unnamed: 14,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t2.csv,7,5,0,0,ECL | OC | UG | MX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t3.csv,7,5,0,0,MCL | OC | UG | MX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t4.csv,7,5,0,0,NCL | OC | UG | MX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t5.csv,7,5,0,0,NEC | OC | UG | MX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t6.csv,7,5,0,0,SECL | OC | UG | MX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t7.csv,7,5,0,0,WCL | OC | UG | MX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t8.csv,7,5,0,0,SCCL | OC | UG | MX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t9.csv,7,5,0,0,NLCIL | OC | UG | MX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t0.csv,7,5,0,0,BCCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t1.csv,7,5,0,0,CCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t10.csv,7,5,0,0,Others | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t11.csv,8,15,84,0,Unnamed: 0 | All | Unnamed: 2 | OC | Unnamed: 4 | Unnamed: 5 | UG | Unnamed: 7 | Unnamed: 8 | MIX | Unnamed: 10 | Unnamed: 11 | Total | Unnamed: 13 | Unnamed: 14,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t2.csv,7,5,0,0,ECL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t3.csv,7,5,0,0,MCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t4.csv,7,5,0,0,NCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t5.csv,7,5,0,0,NEC | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t6.csv,7,5,0,0,SECL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t7.csv,7,5,0,0,WCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t8.csv,7,5,0,0,SCCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t9.csv,7,5,0,0,NLCIL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p10_t0.csv,48,2,2,1,Abbreviations used | Unnamed: 1,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p2_t0.csv,54,7,6,0,Annexure - A | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p3_t0.csv,57,7,6,0,Annexure - A | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p4_t0.csv,26,7,6,0,Annexure - A | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p5_t0.csv,86,7,6,0,Annexure-B | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p6_t0.csv,86,7,6,0,Annexure-B | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p7_t0.csv,40,7,6,0,Annexure-B | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p8_t0.csv,11,7,6,0,Annexure-C | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p9_t0.csv,39,7,12,0,Annexure-D | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t0.csv,7,5,0,0,BCCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t1.csv,7,5,0,0,CCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t10.csv,7,5,0,0,Others | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t11.csv,7,5,0,0,"All
+Companies | OC | UG | MIX | Total",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t2.csv,7,5,0,0,ECL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t3.csv,7,5,0,0,MCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t4.csv,7,5,0,0,NCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t5.csv,7,5,0,0,NEC | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t6.csv,7,5,0,0,SECL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t7.csv,7,5,0,0,WCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t8.csv,7,5,0,0,SCCL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t9.csv,7,5,0,0,NLCIL | OC | UG | MIX | Total,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/sanket_causes_by_year.csv,180,4,0,0,year | cause | reportable_occurrences | source,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/expanded_collection/star_rating_mine_level.csv,1099,4,0,400,year | raw_data | source_pdf | page,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/historical_company_safety/expansion_1999_2025/annual_coverage_summary_1999_2025.csv,27,10,18,0,reporting_year | national_totals_available | cil_aggregate_available | subsidiaries_with_values | subsidiary_count | all_four_core_measures_available | reporting_period_status | number_of_source_observations | unresolved_source_conflicts | coverage_notes,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/historical_company_safety/expansion_1999_2025/annual_coverage_summary_1999_2025_v2.csv,27,10,18,0,reporting_year | national_totals_available | cil_aggregate_available | subsidiaries_with_values | subsidiary_count | all_four_core_measures_available | reporting_period_status | number_of_source_observations | unresolved_source_conflicts | coverage_notes,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/historical_company_safety/expansion_1999_2025/historical_company_safety_reconciled_1999_2025.csv,243,12,13,0,reporting_year | entity_name | entity_level | fatal_accidents | fatalities | serious_accidents | serious_injuries | selected_source_id | selection_reason | reconciliation_status | provisional_or_final | known_coverage_limitations,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/historical_company_safety/expansion_1999_2025/historical_company_safety_reconciled_1999_2025_v2.csv,243,12,13,0,reporting_year | entity_name | entity_level | fatal_accidents | fatalities | serious_accidents | serious_injuries | selected_source_id | selection_reason | reconciliation_status | provisional_or_final | known_coverage_limitations,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/historical_company_safety/expansion_1999_2025/historical_company_safety_source_observations.csv,252,25,2113,0,source_id | source_vintage | reporting_year | entity_name | entity_level | parent_entity | fatal_accidents | fatalities | serious_accidents | serious_injuries | production | workforce | number_of_mines | fatal_accident_rate | fatality_rate | serious_accident_rate | serious_injury_rate | provisional_or_final | printed_page | PDF_page | table_number_or_heading | source_url | verification_status | revision_notes | limitations,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/historical_company_safety/expansion_1999_2025/historical_company_safety_source_observations_v2.csv,252,25,2113,0,source_id | source_vintage | reporting_year | entity_name | entity_level | parent_entity | fatal_accidents | fatalities | serious_accidents | serious_injuries | production | workforce | number_of_mines | fatal_accident_rate | fatality_rate | serious_accident_rate | serious_injury_rate | provisional_or_final | printed_page | PDF_page | table_number_or_heading | source_url | verification_status | revision_notes | limitations,True,selected source input; see source policy
+indian_coal_safety_data/historical_company_safety/expansion_1999_2025/source_coverage_matrix_1999_2025.csv,252,24,819,0,source_id | organization | document_title | document_year | publication_date | reporting_year | reporting_period_start | reporting_period_end | printed_page | PDF_page | table_number_or_heading | geographic_scope | entity_level | entity_name | fatal_accidents | fatalities | serious_accidents | serious_injuries | production_or_denominator | provisional_or_final | source_url | local_file_path | verification_status | notes,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/historical_company_safety/expansion_1999_2025/source_coverage_matrix_1999_2025_v2.csv,252,24,819,0,source_id | organization | document_title | document_year | publication_date | reporting_year | reporting_period_start | reporting_period_end | printed_page | PDF_page | table_number_or_heading | geographic_scope | entity_level | entity_name | fatal_accidents | fatalities | serious_accidents | serious_injuries | production_or_denominator | provisional_or_final | source_url | local_file_path | verification_status | notes,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/historical_company_safety/expansion_1999_2025/source_discrepancy_and_revision_ledger.csv,8,10,0,0,discrepancy_id | reporting_year | entity_name | measure | candidate_values | source_a | source_b | cause_assessment | resolution_status | justification_or_next_step,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/historical_company_safety/expansion_1999_2025/source_discrepancy_and_revision_ledger_v2.csv,8,10,0,0,discrepancy_id | reporting_year | entity_name | measure | candidate_values | source_a | source_b | cause_assessment | resolution_status | justification_or_next_step,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/historical_company_safety/historical_company_safety_2000_2016.csv,153,13,54,0,reference_year | company_or_subsidiary | aggregation_level | fatal_accidents | fatalities | serious_accidents | serious_injuries | source_report | source_table | source_page | source_url | reporting_status | verification_notes,True,selected source input; see source policy
+indian_coal_safety_data/historical_company_safety/historical_company_safety_source_ledger.csv,153,13,54,0,reference_year | company_or_subsidiary | aggregation_level | fatal_accidents | fatalities | serious_accidents | serious_injuries | source_report | source_table | source_page | source_url | reporting_status | verification_notes,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/indian_coal_safety_data.csv,42,16,216,0,year | aggregation_level | entity_name | fatal_accidents | fatalities | serious_accidents | serious_injuries | coal_production_mt | fatality_rate_per_mt | mine_category | workforce | source_document | source_page | reporting_period | data_status | notes,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/mine_level/extraction_test/lok_sabha_q181_sample_20261026.csv,13,10,0,0,state | year | mine_name | fatal_accidents | fatalities | serious_injuries_fatal_accidents | serious_accidents | serious_injuries_serious_accidents | source_pdf_page | data_status,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/mine_level/lok_sabha_q181_mine_accidents_2020_2024.csv,502,13,916,0,state | year | mine_name | fatal_accidents | fatalities | serious_injuries_fatal_accidents | serious_accidents | serious_injuries_serious_accidents | source_pdf_page | source_table_row | data_status | source_footnote | review_note,False,separate descriptive mine-level display only; not used to fit company model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p15_t0.csv,5,7,6,0,"Unnamed: 0 | 2019-20 | 2020-21 | 2021-22 | 2022-23 | 2023-24 | 2024-25
+(upto Sep
+2024)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p15_t2.csv,2,2,0,0,Investment | (` Crore),False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p16_t0.csv,10,7,4,0,"Product | Unit | BE
+2024-25 | 2023-24 | 2024-25
+(Upto Nov’24) | Unnamed: 5 | Dec 2024 to
+March 2025
+(Projection)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p16_t1.csv,2,4,8,1,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p17_t1.csv,3,5,3,0,OMS | Unit | 2023-24 Actual | 2024-25 (upto Nov’24) | Unnamed: 4,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p17_t2.csv,7,4,2,0,"PLF (in %) | 2023-24
+Actual | 2024-25 (upto Nov ’24) | Unnamed: 3",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p18_t0.csv,2,1,2,1,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p18_t1.csv,2,6,0,0,"2024-25 (Provisional) Jan - Dec, 2024 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p18_t2.csv,2,6,0,0,"2024-25 (Provisional) Jan - Dec, 2024 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p18_t3.csv,8,4,0,0,SECTOR | JAN23 TO DEC23 | JAN24 TO DEC24 | Growth%,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p19_t0.csv,3,4,1,0,Year | Singareni Collieries Co. Ltd. | Unnamed: 2 | Unnamed: 3,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p4_t0.csv,12,5,1,0,"Sl No. | Company | Manpower Strength
+as on 01.04.2023 | Manpower Strength
+as on 01.04.2024 | Manpower Strength
+as on 01.01.2025",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p6_t0.csv,3,4,0,0,"Particulars | 2022-
+23 | 2023-
+24 | 2024-25
+( upto 30.11.24)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/moc_ch8_MoC_AR_2024-25_Chapter8_p6_t1.csv,2,4,0,0,"Particulars | 2022-
+23 | 2023-
+24 | 2024-25
+(upto 30.11.24)",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/project_audit_20261026/indian_only_data_inventory.csv,24,11,24,0,file_path_or_family | artifact_type | source_document_and_url | publication_date_or_vintage | years_and_actual_size | observation_level | measures_or_explanatory_fields | reporting_period_and_status | missingness_and_duplicate_key_concerns | known_discrepancies_and_verification | active_pipeline_use,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/project_audit_20261026/project_artifact_inventory.csv,951,5,0,0,path | type | size_bytes | category | relevance_or_origin,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/project_audit_20261026/targeted_data_discrepancy_register.csv,11,10,0,0,issue_id | year | level | measure | source_a_value | source_a_locator | source_b_value | source_b_locator | finding_status | modeling_implication,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/project_audit_20261026_dgms_discrepancy_investigation/historical_source_verification_supplement.csv,256,20,218,0,calendar_year | subsidiary_name_as_reported | normalized_entity_code | fatal_accident_count_inherited_candidate | fatal_accident_count_in_DGMS_source | measure_definition | source_organization | source_document_title | table_or_statement | printed_page | pdf_page | reporting_period_end | reporting_period | publication_date_as_stated | source_status | source_url | local_source_file | verification_status | other_published_value_or_source | notes,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/project_audit_20261026_dgms_discrepancy_investigation/updated_discrepancy_register.csv,8,12,0,0,issue_id | year_or_period | entities | measure | published_values | source_period_status | new_finding | resolution_status | action | source_references_and_locators | source_urls_or_local_paths | publication_dates_as_stated,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/project_audit_20261026_fatal_accident_verification/fatal_accident_discrepancy_register_1999_2025.csv,8,7,0,0,year_or_period | entities | measure | sources_compared | published_values_or_issue | period_and_status_context | finding_and_action,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/project_audit_20261026_fatal_accident_verification/fatal_accident_source_verification_ledger_1999_2025.csv,216,18,552,0,calendar_year | subsidiary_name_as_reported | normalized_entity_code | fatal_accident_count_candidate | fatal_accident_count_direct_source | primary_source_organization | exact_source_title | table_or_annexure | printed_page | pdf_page | publication_date | reporting_period_end | source_status | source_url | local_source_file | verification_classification | alternate_or_conflicting_value_and_source | notes,True,selected source input; see source policy
+indian_coal_safety_data/project_audit_20261026_integration/data_coverage_aggregation_matrix.csv,19,11,3,0,dataset_id | exact_path | artifact_role | rows_or_pages | columns | schema_or_key_fields | time_coverage | aggregation_level | source_document_and_reference | missing_duplicate_concerns | verification_and_overlap_status,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/project_audit_20261026_integration/source_verification_discrepancy_register.csv,21,10,21,0,issue_id | datasets | exact_project_file_paths | reference_year_or_period | entity_or_aggregation_level | measure | source_document_table_page_url | observed_evidence | verification_classification | safe_handling,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p19_t0.csv,10,4,0,0,Year | Fatal Accident | Fatalities | Fatalities per Fatal Accident,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p20_t0.csv,10,4,0,0,Year | Serious Accident | Seriously Injured | Seriously Injured per Serious Accident,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p21_t0.csv,9,1,3,2,Unnamed: 0,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p21_t2.csv,9,1,3,2,468,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p22_t0.csv,3,3,0,0,Place | Total Fatal Accident | Percentage,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p22_t1.csv,8,1,1,0,40,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p23_t0.csv,23,40,920,22,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Unnamed: 13 | Unnamed: 14 | Unnamed: 15 | Unnamed: 16 | Unnamed: 17 | Unnamed: 18 | Unnamed: 19 | Unnamed: 20 | Unnamed: 21 | Unnamed: 22 | Unnamed: 23 | Unnamed: 24 | Unnamed: 25 | Unnamed: 26 | Unnamed: 27 | Unnamed: 28 | Unnamed: 29 | Unnamed: 30 | Unnamed: 31 | Unnamed: 32 | Unnamed: 33 | Unnamed: 34 | Unnamed: 35 | Unnamed: 36 | Unnamed: 37 | Unnamed: 38 | Unnamed: 39,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p25_t0.csv,3,3,0,0,Place | Total Fatal Accident | Percentage,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p25_t1.csv,7,1,1,0,336,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p26_t0.csv,17,39,663,16,Unnamed: 0 | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Unnamed: 6 | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | Unnamed: 10 | Unnamed: 11 | Unnamed: 12 | Unnamed: 13 | Unnamed: 14 | Unnamed: 15 | Unnamed: 16 | Unnamed: 17 | Unnamed: 18 | Unnamed: 19 | Unnamed: 20 | Unnamed: 21 | Unnamed: 22 | Unnamed: 23 | Unnamed: 24 | Unnamed: 25 | Unnamed: 26 | Unnamed: 27 | Unnamed: 28 | Unnamed: 29 | Unnamed: 30 | Unnamed: 31 | Unnamed: 32 | Unnamed: 33 | Unnamed: 34 | Unnamed: 35 | Unnamed: 36 | Unnamed: 37 | Unnamed: 38,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p28_t0.csv,24,4,32,0,Zone Name | Zone Code | Region Name | Region Code,False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/sanket_table_p30_t0.csv,19,12,1,0,"Sl.
+No | Cause | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022",False,inventory/provenance only; not automatically included in model
+indian_coal_safety_data/source_inventory.csv,9,9,2,0,Report Title | Reporting Year/Period | Publication Year | Official Source URL | Downloaded Filename | Data Categories Available | Extraction Status | Page/Table References | Limitations,False,inventory/provenance only; not automatically included in model

@@ -1,0 +1,7 @@
+model,n_test,test_years,mae,mae_minus_persistence,ci95_low,ci95_high
+Rolling 3-year mean,55,2010-2020,1.97,-0.558,-1.005,-0.167
+Rolling 5-year mean,55,2010-2020,1.991,-0.536,-1.111,-0.035
+Gradient Boosting,55,2010-2020,2.342,-0.185,-0.658,0.315
+Poisson GLM,55,2010-2020,2.491,-0.036,-0.549,0.447
+Persistence (prior year),55,2010-2020,2.527,0.0,0.0,0.0
+Expanding subsidiary mean,55,2010-2020,2.581,0.054,-0.618,0.762

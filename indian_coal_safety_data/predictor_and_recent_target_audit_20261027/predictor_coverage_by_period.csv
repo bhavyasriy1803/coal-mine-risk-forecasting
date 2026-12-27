@@ -1,0 +1,8 @@
+variable,period,year_basis,subsidiary_rows,expected_subsidiaries,all_subsidiaries_present,missing_subsidiaries,availability_before_calendar_target
+coal_production,2018-19,financial_year,8,8,true,,unknown; source publication date not established; FY may overlap target calendar year
+coal_production,2019-20,financial_year,8,8,true,,unknown; source publication date not established; FY may overlap target calendar year
+coal_production,2020-21,financial_year,8,8,true,,unknown; source publication date not established; FY may overlap target calendar year
+coal_production,2021-22,financial_year,8,8,true,,unknown; source publication date not established; FY may overlap target calendar year
+coal_production,2022-23,financial_year,8,8,true,,unknown; source publication date not established; FY may overlap target calendar year
+coal_production,2023-24,financial_year,8,8,true,,unknown; source publication date not established; FY may overlap target calendar year
+coal_production,2024-25,financial_year,8,8,true,,unknown; source publication date not established; FY may overlap target calendar year

@@ -1,0 +1,9 @@
+quantity,value
+n_test_predictions,100.0
+mean_actual_fatal_accidents,5.76
+mae_rolling_3yr,2.173
+mae_as_pct_of_mean_actual,37.7
+noise_floor_A_mu_from_3yr_prediction,1.891
+noise_floor_B_mu_from_centred_actuals,1.768
+gap_mae_minus_floor_A,0.282
+gap_mae_minus_floor_B,0.405

@@ -1,0 +1,7 @@
+model,n_test,mae,rmse,poisson_deviance,bias_mean_predicted_minus_actual
+Rolling 5-year mean,135,2.13,2.76,1.357,0.768
+Rolling 3-year mean,135,2.149,2.795,1.327,0.552
+Poisson GLM,135,2.458,3.072,1.835,0.686
+Gradient Boosting,135,2.485,3.203,1.731,1.156
+Persistence (prior year),135,2.556,3.442,2.402,0.348
+Expanding subsidiary mean,135,2.854,3.665,1.972,2.006

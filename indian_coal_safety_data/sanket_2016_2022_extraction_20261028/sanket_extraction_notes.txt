@@ -1,0 +1,7 @@
+2016 NEC: not listed in Statement 3.2; Statement 3.5 prints fatal=0, Statement 3.6 prints serious=0 (explicit cause-table values)
+2017 NEC: not listed in Statement 4.2; Statement 4.5 prints fatal=0, Statement 4.6 prints serious=0 (explicit cause-table values)
+2018 NEC: not listed in Statement 5.2; Statement 5.5 prints fatal=0, Statement 5.6 prints serious=0 (explicit cause-table values)
+2019 NEC: not listed in Statement 6.2; Statement 6.5 prints fatal=0, Statement 6.6 prints serious=0 (explicit cause-table values)
+2020 NEC: not listed in Statement 7.2; Statement 7.5 prints fatal=0, Statement 7.6 prints serious=0 (explicit cause-table values)
+2021 NEC: not listed in Statement 8.2; Statement 8.5 prints fatal=0, Statement 8.6 prints serious=0 (explicit cause-table values)
+2022 NEC: not listed in Statement 9.2; Statement 9.5 prints fatal=0, Statement 9.6 prints serious=0 (explicit cause-table values)

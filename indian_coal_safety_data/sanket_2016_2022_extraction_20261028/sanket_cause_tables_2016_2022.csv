@@ -1,0 +1,2941 @@
+reference_year,table,statement,pdf_page,row_type,label,company,accidents,persons_killed,persons_seriously_injured
+2016,fatal,3.5,46,cause,Fall of Roof,BCCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Roof,CCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Roof,ECL,1,1,1
+2016,fatal,3.5,46,cause,Fall of Roof,MCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Roof,NCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Roof,NEC,0,0,0
+2016,fatal,3.5,46,cause,Fall of Roof,SECL,4,5,1
+2016,fatal,3.5,46,cause,Fall of Roof,WCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Roof,CIL,5,6,2
+2016,fatal,3.5,46,cause,Fall of Roof,SCCL,3,5,1
+2016,fatal,3.5,46,cause,Fall of Roof,IISCO,0,0,0
+2016,fatal,3.5,46,cause,Fall of Roof,NLC,0,0,0
+2016,fatal,3.5,46,cause,Fall of Roof,TISCO,0,0,0
+2016,fatal,3.5,46,cause,Fall of Roof,OTHERS,0,0,0
+2016,fatal,3.5,46,cause,Fall of Roof,TOTAL,8,11,3
+2016,fatal,3.5,46,cause,Fall of Sides,BCCL,1,1,0
+2016,fatal,3.5,46,cause,Fall of Sides,CCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Sides,ECL,1,1,0
+2016,fatal,3.5,46,cause,Fall of Sides,MCL,1,1,0
+2016,fatal,3.5,46,cause,Fall of Sides,NCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Sides,NEC,0,0,0
+2016,fatal,3.5,46,cause,Fall of Sides,SECL,1,1,0
+2016,fatal,3.5,46,cause,Fall of Sides,WCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Sides,CIL,4,4,0
+2016,fatal,3.5,46,cause,Fall of Sides,SCCL,1,1,0
+2016,fatal,3.5,46,cause,Fall of Sides,IISCO,0,0,0
+2016,fatal,3.5,46,cause,Fall of Sides,NLC,0,0,0
+2016,fatal,3.5,46,cause,Fall of Sides,TISCO,0,0,0
+2016,fatal,3.5,46,cause,Fall of Sides,OTHERS,0,0,0
+2016,fatal,3.5,46,cause,Fall of Sides,TOTAL,5,5,0
+2016,fatal,3.5,46,cause,Rope Haulage,BCCL,0,0,0
+2016,fatal,3.5,46,cause,Rope Haulage,CCL,0,0,0
+2016,fatal,3.5,46,cause,Rope Haulage,ECL,2,2,0
+2016,fatal,3.5,46,cause,Rope Haulage,MCL,0,0,0
+2016,fatal,3.5,46,cause,Rope Haulage,NCL,0,0,0
+2016,fatal,3.5,46,cause,Rope Haulage,NEC,0,0,0
+2016,fatal,3.5,46,cause,Rope Haulage,SECL,0,0,0
+2016,fatal,3.5,46,cause,Rope Haulage,WCL,0,0,0
+2016,fatal,3.5,46,cause,Rope Haulage,CIL,2,2,0
+2016,fatal,3.5,46,cause,Rope Haulage,SCCL,2,2,0
+2016,fatal,3.5,46,cause,Rope Haulage,IISCO,0,0,0
+2016,fatal,3.5,46,cause,Rope Haulage,NLC,0,0,0
+2016,fatal,3.5,46,cause,Rope Haulage,TISCO,1,1,0
+2016,fatal,3.5,46,cause,Rope Haulage,OTHERS,0,0,0
+2016,fatal,3.5,46,cause,Rope Haulage,TOTAL,5,5,0
+2016,fatal,3.5,46,cause,Dumpers,BCCL,2,2,0
+2016,fatal,3.5,46,cause,Dumpers,CCL,1,1,0
+2016,fatal,3.5,46,cause,Dumpers,ECL,1,1,0
+2016,fatal,3.5,46,cause,Dumpers,MCL,0,0,0
+2016,fatal,3.5,46,cause,Dumpers,NCL,4,4,2
+2016,fatal,3.5,46,cause,Dumpers,NEC,0,0,0
+2016,fatal,3.5,46,cause,Dumpers,SECL,0,0,0
+2016,fatal,3.5,46,cause,Dumpers,WCL,0,0,0
+2016,fatal,3.5,46,cause,Dumpers,CIL,8,8,2
+2016,fatal,3.5,46,cause,Dumpers,SCCL,1,1,0
+2016,fatal,3.5,46,cause,Dumpers,IISCO,0,0,0
+2016,fatal,3.5,46,cause,Dumpers,NLC,0,0,0
+2016,fatal,3.5,46,cause,Dumpers,TISCO,0,0,0
+2016,fatal,3.5,46,cause,Dumpers,OTHERS,0,0,0
+2016,fatal,3.5,46,cause,Dumpers,TOTAL,9,9,2
+2016,fatal,3.5,46,cause,Trucks,BCCL,2,3,0
+2016,fatal,3.5,46,cause,Trucks,CCL,3,3,0
+2016,fatal,3.5,46,cause,Trucks,ECL,1,1,0
+2016,fatal,3.5,46,cause,Trucks,MCL,0,0,0
+2016,fatal,3.5,46,cause,Trucks,NCL,0,0,0
+2016,fatal,3.5,46,cause,Trucks,NEC,0,0,0
+2016,fatal,3.5,46,cause,Trucks,SECL,4,4,0
+2016,fatal,3.5,46,cause,Trucks,WCL,1,1,0
+2016,fatal,3.5,46,cause,Trucks,CIL,11,12,0
+2016,fatal,3.5,46,cause,Trucks,SCCL,0,0,0
+2016,fatal,3.5,46,cause,Trucks,IISCO,0,0,0
+2016,fatal,3.5,46,cause,Trucks,NLC,0,0,0
+2016,fatal,3.5,46,cause,Trucks,TISCO,0,0,0
+2016,fatal,3.5,46,cause,Trucks,OTHERS,0,0,0
+2016,fatal,3.5,46,cause,Trucks,TOTAL,11,12,0
+2016,fatal,3.5,46,cause,Other Machinery,BCCL,1,1,0
+2016,fatal,3.5,46,cause,Other Machinery,CCL,1,1,0
+2016,fatal,3.5,46,cause,Other Machinery,ECL,3,3,0
+2016,fatal,3.5,46,cause,Other Machinery,MCL,1,1,0
+2016,fatal,3.5,46,cause,Other Machinery,NCL,0,0,0
+2016,fatal,3.5,46,cause,Other Machinery,NEC,0,0,0
+2016,fatal,3.5,46,cause,Other Machinery,SECL,1,1,0
+2016,fatal,3.5,46,cause,Other Machinery,WCL,3,3,0
+2016,fatal,3.5,46,cause,Other Machinery,CIL,10,10,0
+2016,fatal,3.5,46,cause,Other Machinery,SCCL,1,1,0
+2016,fatal,3.5,46,cause,Other Machinery,IISCO,0,0,0
+2016,fatal,3.5,46,cause,Other Machinery,NLC,0,0,0
+2016,fatal,3.5,46,cause,Other Machinery,TISCO,1,1,2
+2016,fatal,3.5,46,cause,Other Machinery,OTHERS,1,1,0
+2016,fatal,3.5,46,cause,Other Machinery,TOTAL,13,13,2
+2016,fatal,3.5,46,cause,Explosives,BCCL,0,0,0
+2016,fatal,3.5,46,cause,Explosives,CCL,0,0,0
+2016,fatal,3.5,46,cause,Explosives,ECL,0,0,0
+2016,fatal,3.5,46,cause,Explosives,MCL,0,0,0
+2016,fatal,3.5,46,cause,Explosives,NCL,0,0,0
+2016,fatal,3.5,46,cause,Explosives,NEC,0,0,0
+2016,fatal,3.5,46,cause,Explosives,SECL,0,0,0
+2016,fatal,3.5,46,cause,Explosives,WCL,0,0,0
+2016,fatal,3.5,46,cause,Explosives,CIL,0,0,0
+2016,fatal,3.5,46,cause,Explosives,SCCL,0,0,0
+2016,fatal,3.5,46,cause,Explosives,IISCO,0,0,0
+2016,fatal,3.5,46,cause,Explosives,NLC,0,0,0
+2016,fatal,3.5,46,cause,Explosives,TISCO,0,0,0
+2016,fatal,3.5,46,cause,Explosives,OTHERS,0,0,0
+2016,fatal,3.5,46,cause,Explosives,TOTAL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,BCCL,3,3,0
+2016,fatal,3.5,46,cause,Fall of Persons,CCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,ECL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,MCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,NCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,NEC,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,SECL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,WCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,CIL,3,3,0
+2016,fatal,3.5,46,cause,Fall of Persons,SCCL,1,1,0
+2016,fatal,3.5,46,cause,Fall of Persons,IISCO,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,NLC,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,TISCO,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,OTHERS,0,0,0
+2016,fatal,3.5,46,cause,Fall of Persons,TOTAL,4,4,0
+2016,fatal,3.5,46,cause,Fall of Objects,BCCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Objects,CCL,1,1,0
+2016,fatal,3.5,46,cause,Fall of Objects,ECL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Objects,MCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Objects,NCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Objects,NEC,0,0,0
+2016,fatal,3.5,46,cause,Fall of Objects,SECL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Objects,WCL,1,1,0
+2016,fatal,3.5,46,cause,Fall of Objects,CIL,2,2,0
+2016,fatal,3.5,46,cause,Fall of Objects,SCCL,0,0,0
+2016,fatal,3.5,46,cause,Fall of Objects,IISCO,0,0,0
+2016,fatal,3.5,46,cause,Fall of Objects,NLC,0,0,0
+2016,fatal,3.5,46,cause,Fall of Objects,TISCO,0,0,0
+2016,fatal,3.5,46,cause,Fall of Objects,OTHERS,0,0,0
+2016,fatal,3.5,46,cause,Fall of Objects,TOTAL,2,2,0
+2016,fatal,3.5,46,cause,Other causes,BCCL,2,2,0
+2016,fatal,3.5,46,cause,Other causes,CCL,0,0,0
+2016,fatal,3.5,46,cause,Other causes,ECL,3,26,0
+2016,fatal,3.5,46,cause,Other causes,MCL,0,0,0
+2016,fatal,3.5,46,cause,Other causes,NCL,0,0,0
+2016,fatal,3.5,46,cause,Other causes,NEC,0,0,0
+2016,fatal,3.5,46,cause,Other causes,SECL,0,0,0
+2016,fatal,3.5,46,cause,Other causes,WCL,1,1,0
+2016,fatal,3.5,46,cause,Other causes,CIL,6,29,0
+2016,fatal,3.5,46,cause,Other causes,SCCL,1,1,0
+2016,fatal,3.5,46,cause,Other causes,IISCO,1,1,0
+2016,fatal,3.5,46,cause,Other causes,NLC,2,2,0
+2016,fatal,3.5,46,cause,Other causes,TISCO,0,0,0
+2016,fatal,3.5,46,cause,Other causes,OTHERS,0,0,0
+2016,fatal,3.5,46,cause,Other causes,TOTAL,10,33,0
+2016,fatal,3.5,46,place,Belowground,BCCL,1,1,0
+2016,fatal,3.5,46,place,Belowground,CCL,0,0,0
+2016,fatal,3.5,46,place,Belowground,ECL,7,7,1
+2016,fatal,3.5,46,place,Belowground,MCL,1,1,0
+2016,fatal,3.5,46,place,Belowground,NCL,0,0,0
+2016,fatal,3.5,46,place,Belowground,NEC,0,0,0
+2016,fatal,3.5,46,place,Belowground,SECL,6,7,1
+2016,fatal,3.5,46,place,Belowground,WCL,3,3,0
+2016,fatal,3.5,46,place,Belowground,CIL,18,19,2
+2016,fatal,3.5,46,place,Belowground,SCCL,8,10,1
+2016,fatal,3.5,46,place,Belowground,IISCO,0,0,0
+2016,fatal,3.5,46,place,Belowground,NLC,0,0,0
+2016,fatal,3.5,46,place,Belowground,TISCO,0,0,0
+2016,fatal,3.5,46,place,Belowground,OTHERS,0,0,0
+2016,fatal,3.5,46,place,Belowground,TOTAL,26,29,3
+2016,fatal,3.5,46,place,Opencast,BCCL,7,7,0
+2016,fatal,3.5,46,place,Opencast,CCL,5,5,0
+2016,fatal,3.5,46,place,Opencast,ECL,2,24,0
+2016,fatal,3.5,46,place,Opencast,MCL,1,1,0
+2016,fatal,3.5,46,place,Opencast,NCL,4,4,2
+2016,fatal,3.5,46,place,Opencast,NEC,0,0,0
+2016,fatal,3.5,46,place,Opencast,SECL,4,4,0
+2016,fatal,3.5,46,place,Opencast,WCL,2,2,0
+2016,fatal,3.5,46,place,Opencast,CIL,25,47,2
+2016,fatal,3.5,46,place,Opencast,SCCL,1,1,0
+2016,fatal,3.5,46,place,Opencast,IISCO,1,1,0
+2016,fatal,3.5,46,place,Opencast,NLC,2,2,0
+2016,fatal,3.5,46,place,Opencast,TISCO,0,0,0
+2016,fatal,3.5,46,place,Opencast,OTHERS,1,1,0
+2016,fatal,3.5,46,place,Opencast,TOTAL,30,52,2
+2016,fatal,3.5,46,place,Aboveground,BCCL,3,4,0
+2016,fatal,3.5,46,place,Aboveground,CCL,1,1,0
+2016,fatal,3.5,46,place,Aboveground,ECL,3,4,0
+2016,fatal,3.5,46,place,Aboveground,MCL,0,0,0
+2016,fatal,3.5,46,place,Aboveground,NCL,0,0,0
+2016,fatal,3.5,46,place,Aboveground,NEC,0,0,0
+2016,fatal,3.5,46,place,Aboveground,SECL,0,0,0
+2016,fatal,3.5,46,place,Aboveground,WCL,1,1,0
+2016,fatal,3.5,46,place,Aboveground,CIL,8,10,0
+2016,fatal,3.5,46,place,Aboveground,SCCL,1,1,0
+2016,fatal,3.5,46,place,Aboveground,IISCO,0,0,0
+2016,fatal,3.5,46,place,Aboveground,NLC,0,0,0
+2016,fatal,3.5,46,place,Aboveground,TISCO,2,2,2
+2016,fatal,3.5,46,place,Aboveground,OTHERS,0,0,0
+2016,fatal,3.5,46,place,Aboveground,TOTAL,11,13,2
+2016,fatal,3.5,46,total,TOTAL,BCCL,11,12,0
+2016,fatal,3.5,46,total,TOTAL,CCL,6,6,0
+2016,fatal,3.5,46,total,TOTAL,ECL,12,35,1
+2016,fatal,3.5,46,total,TOTAL,MCL,2,2,0
+2016,fatal,3.5,46,total,TOTAL,NCL,4,4,2
+2016,fatal,3.5,46,total,TOTAL,NEC,0,0,0
+2016,fatal,3.5,46,total,TOTAL,SECL,10,11,1
+2016,fatal,3.5,46,total,TOTAL,WCL,6,6,0
+2016,fatal,3.5,46,total,TOTAL,CIL,51,76,4
+2016,fatal,3.5,46,total,TOTAL,SCCL,10,12,1
+2016,fatal,3.5,46,total,TOTAL,IISCO,1,1,0
+2016,fatal,3.5,46,total,TOTAL,NLC,2,2,0
+2016,fatal,3.5,46,total,TOTAL,TISCO,2,2,2
+2016,fatal,3.5,46,total,TOTAL,OTHERS,1,1,0
+2016,fatal,3.5,46,total,TOTAL,TOTAL,67,94,7
+2016,serious,3.6,47,cause,Fall of Roof,BCCL,0,,0
+2016,serious,3.6,47,cause,Fall of Roof,CCL,0,,0
+2016,serious,3.6,47,cause,Fall of Roof,ECL,4,,4
+2016,serious,3.6,47,cause,Fall of Roof,MCL,0,,0
+2016,serious,3.6,47,cause,Fall of Roof,NCL,0,,0
+2016,serious,3.6,47,cause,Fall of Roof,NEC,0,,0
+2016,serious,3.6,47,cause,Fall of Roof,SECL,4,,4
+2016,serious,3.6,47,cause,Fall of Roof,WCL,1,,1
+2016,serious,3.6,47,cause,Fall of Roof,CIL,9,,9
+2016,serious,3.6,47,cause,Fall of Roof,SCCL,0,,0
+2016,serious,3.6,47,cause,Fall of Roof,IISCO,0,,0
+2016,serious,3.6,47,cause,Fall of Roof,NLC,0,,0
+2016,serious,3.6,47,cause,Fall of Roof,TISCO,0,,0
+2016,serious,3.6,47,cause,Fall of Roof,OTHERS,2,,2
+2016,serious,3.6,47,cause,Fall of Roof,TOTAL,11,,11
+2016,serious,3.6,47,cause,Fall of Sides,BCCL,0,,0
+2016,serious,3.6,47,cause,Fall of Sides,CCL,0,,0
+2016,serious,3.6,47,cause,Fall of Sides,ECL,1,,1
+2016,serious,3.6,47,cause,Fall of Sides,MCL,0,,0
+2016,serious,3.6,47,cause,Fall of Sides,NCL,0,,0
+2016,serious,3.6,47,cause,Fall of Sides,NEC,0,,0
+2016,serious,3.6,47,cause,Fall of Sides,SECL,1,,1
+2016,serious,3.6,47,cause,Fall of Sides,WCL,4,,4
+2016,serious,3.6,47,cause,Fall of Sides,CIL,6,,6
+2016,serious,3.6,47,cause,Fall of Sides,SCCL,2,,2
+2016,serious,3.6,47,cause,Fall of Sides,IISCO,0,,0
+2016,serious,3.6,47,cause,Fall of Sides,NLC,0,,0
+2016,serious,3.6,47,cause,Fall of Sides,TISCO,0,,0
+2016,serious,3.6,47,cause,Fall of Sides,OTHERS,0,,0
+2016,serious,3.6,47,cause,Fall of Sides,TOTAL,8,,8
+2016,serious,3.6,47,cause,Rope Haulage,BCCL,0,,0
+2016,serious,3.6,47,cause,Rope Haulage,CCL,0,,0
+2016,serious,3.6,47,cause,Rope Haulage,ECL,2,,2
+2016,serious,3.6,47,cause,Rope Haulage,MCL,0,,0
+2016,serious,3.6,47,cause,Rope Haulage,NCL,0,,0
+2016,serious,3.6,47,cause,Rope Haulage,NEC,0,,0
+2016,serious,3.6,47,cause,Rope Haulage,SECL,1,,1
+2016,serious,3.6,47,cause,Rope Haulage,WCL,1,,1
+2016,serious,3.6,47,cause,Rope Haulage,CIL,4,,4
+2016,serious,3.6,47,cause,Rope Haulage,SCCL,22,,22
+2016,serious,3.6,47,cause,Rope Haulage,IISCO,0,,0
+2016,serious,3.6,47,cause,Rope Haulage,NLC,0,,0
+2016,serious,3.6,47,cause,Rope Haulage,TISCO,0,,0
+2016,serious,3.6,47,cause,Rope Haulage,OTHERS,0,,0
+2016,serious,3.6,47,cause,Rope Haulage,TOTAL,26,,26
+2016,serious,3.6,47,cause,Dumpers,BCCL,1,,1
+2016,serious,3.6,47,cause,Dumpers,CCL,0,,0
+2016,serious,3.6,47,cause,Dumpers,ECL,0,,0
+2016,serious,3.6,47,cause,Dumpers,MCL,0,,0
+2016,serious,3.6,47,cause,Dumpers,NCL,4,,4
+2016,serious,3.6,47,cause,Dumpers,NEC,0,,0
+2016,serious,3.6,47,cause,Dumpers,SECL,0,,0
+2016,serious,3.6,47,cause,Dumpers,WCL,1,,1
+2016,serious,3.6,47,cause,Dumpers,CIL,6,,6
+2016,serious,3.6,47,cause,Dumpers,SCCL,0,,0
+2016,serious,3.6,47,cause,Dumpers,IISCO,0,,0
+2016,serious,3.6,47,cause,Dumpers,NLC,0,,0
+2016,serious,3.6,47,cause,Dumpers,TISCO,0,,0
+2016,serious,3.6,47,cause,Dumpers,OTHERS,0,,0
+2016,serious,3.6,47,cause,Dumpers,TOTAL,6,,6
+2016,serious,3.6,47,cause,Trucks,BCCL,0,,0
+2016,serious,3.6,47,cause,Trucks,CCL,0,,0
+2016,serious,3.6,47,cause,Trucks,ECL,1,,1
+2016,serious,3.6,47,cause,Trucks,MCL,1,,1
+2016,serious,3.6,47,cause,Trucks,NCL,0,,0
+2016,serious,3.6,47,cause,Trucks,NEC,0,,0
+2016,serious,3.6,47,cause,Trucks,SECL,2,,2
+2016,serious,3.6,47,cause,Trucks,WCL,0,,0
+2016,serious,3.6,47,cause,Trucks,CIL,4,,4
+2016,serious,3.6,47,cause,Trucks,SCCL,2,,2
+2016,serious,3.6,47,cause,Trucks,IISCO,0,,0
+2016,serious,3.6,47,cause,Trucks,NLC,0,,0
+2016,serious,3.6,47,cause,Trucks,TISCO,0,,0
+2016,serious,3.6,47,cause,Trucks,OTHERS,0,,0
+2016,serious,3.6,47,cause,Trucks,TOTAL,6,,6
+2016,serious,3.6,47,cause,Other Machinery,BCCL,1,,1
+2016,serious,3.6,47,cause,Other Machinery,CCL,1,,1
+2016,serious,3.6,47,cause,Other Machinery,ECL,2,,2
+2016,serious,3.6,47,cause,Other Machinery,MCL,1,,1
+2016,serious,3.6,47,cause,Other Machinery,NCL,0,,0
+2016,serious,3.6,47,cause,Other Machinery,NEC,0,,0
+2016,serious,3.6,47,cause,Other Machinery,SECL,3,,3
+2016,serious,3.6,47,cause,Other Machinery,WCL,5,,5
+2016,serious,3.6,47,cause,Other Machinery,CIL,13,,13
+2016,serious,3.6,47,cause,Other Machinery,SCCL,10,,10
+2016,serious,3.6,47,cause,Other Machinery,IISCO,0,,0
+2016,serious,3.6,47,cause,Other Machinery,NLC,0,,0
+2016,serious,3.6,47,cause,Other Machinery,TISCO,1,,1
+2016,serious,3.6,47,cause,Other Machinery,OTHERS,0,,0
+2016,serious,3.6,47,cause,Other Machinery,TOTAL,24,,24
+2016,serious,3.6,47,cause,Explosives,BCCL,0,,0
+2016,serious,3.6,47,cause,Explosives,CCL,0,,0
+2016,serious,3.6,47,cause,Explosives,ECL,1,,1
+2016,serious,3.6,47,cause,Explosives,MCL,0,,0
+2016,serious,3.6,47,cause,Explosives,NCL,0,,0
+2016,serious,3.6,47,cause,Explosives,NEC,0,,0
+2016,serious,3.6,47,cause,Explosives,SECL,0,,0
+2016,serious,3.6,47,cause,Explosives,WCL,2,,2
+2016,serious,3.6,47,cause,Explosives,CIL,3,,3
+2016,serious,3.6,47,cause,Explosives,SCCL,0,,0
+2016,serious,3.6,47,cause,Explosives,IISCO,0,,0
+2016,serious,3.6,47,cause,Explosives,NLC,0,,0
+2016,serious,3.6,47,cause,Explosives,TISCO,0,,0
+2016,serious,3.6,47,cause,Explosives,OTHERS,0,,0
+2016,serious,3.6,47,cause,Explosives,TOTAL,3,,3
+2016,serious,3.6,47,cause,Fall of Persons,BCCL,3,,3
+2016,serious,3.6,47,cause,Fall of Persons,CCL,4,,4
+2016,serious,3.6,47,cause,Fall of Persons,ECL,4,,4
+2016,serious,3.6,47,cause,Fall of Persons,MCL,2,,2
+2016,serious,3.6,47,cause,Fall of Persons,NCL,3,,3
+2016,serious,3.6,47,cause,Fall of Persons,NEC,0,,0
+2016,serious,3.6,47,cause,Fall of Persons,SECL,6,,6
+2016,serious,3.6,47,cause,Fall of Persons,WCL,3,,3
+2016,serious,3.6,47,cause,Fall of Persons,CIL,25,,25
+2016,serious,3.6,47,cause,Fall of Persons,SCCL,60,,60
+2016,serious,3.6,47,cause,Fall of Persons,IISCO,1,,1
+2016,serious,3.6,47,cause,Fall of Persons,NLC,0,,0
+2016,serious,3.6,47,cause,Fall of Persons,TISCO,0,,0
+2016,serious,3.6,47,cause,Fall of Persons,OTHERS,1,,1
+2016,serious,3.6,47,cause,Fall of Persons,TOTAL,87,,87
+2016,serious,3.6,47,cause,Fall of Objects,BCCL,1,,1
+2016,serious,3.6,47,cause,Fall of Objects,CCL,0,,0
+2016,serious,3.6,47,cause,Fall of Objects,ECL,2,,2
+2016,serious,3.6,47,cause,Fall of Objects,MCL,0,,0
+2016,serious,3.6,47,cause,Fall of Objects,NCL,1,,1
+2016,serious,3.6,47,cause,Fall of Objects,NEC,0,,0
+2016,serious,3.6,47,cause,Fall of Objects,SECL,4,,4
+2016,serious,3.6,47,cause,Fall of Objects,WCL,0,,0
+2016,serious,3.6,47,cause,Fall of Objects,CIL,8,,8
+2016,serious,3.6,47,cause,Fall of Objects,SCCL,35,,35
+2016,serious,3.6,47,cause,Fall of Objects,IISCO,0,,0
+2016,serious,3.6,47,cause,Fall of Objects,NLC,0,,0
+2016,serious,3.6,47,cause,Fall of Objects,TISCO,0,,0
+2016,serious,3.6,47,cause,Fall of Objects,OTHERS,0,,0
+2016,serious,3.6,47,cause,Fall of Objects,TOTAL,43,,43
+2016,serious,3.6,47,cause,Other causes,BCCL,0,,0
+2016,serious,3.6,47,cause,Other causes,CCL,2,,2
+2016,serious,3.6,47,cause,Other causes,ECL,2,,2
+2016,serious,3.6,47,cause,Other causes,MCL,0,,0
+2016,serious,3.6,47,cause,Other causes,NCL,1,,1
+2016,serious,3.6,47,cause,Other causes,NEC,0,,0
+2016,serious,3.6,47,cause,Other causes,SECL,2,,2
+2016,serious,3.6,47,cause,Other causes,WCL,0,,0
+2016,serious,3.6,47,cause,Other causes,CIL,7,,7
+2016,serious,3.6,47,cause,Other causes,SCCL,46,,47
+2016,serious,3.6,47,cause,Other causes,IISCO,0,,0
+2016,serious,3.6,47,cause,Other causes,NLC,1,,1
+2016,serious,3.6,47,cause,Other causes,TISCO,0,,0
+2016,serious,3.6,47,cause,Other causes,OTHERS,1,,3
+2016,serious,3.6,47,cause,Other causes,TOTAL,55,,58
+2016,serious,3.6,47,place,Belowground,BCCL,2,,2
+2016,serious,3.6,47,place,Belowground,CCL,3,,3
+2016,serious,3.6,47,place,Belowground,ECL,17,,17
+2016,serious,3.6,47,place,Belowground,MCL,2,,2
+2016,serious,3.6,47,place,Belowground,NCL,0,,0
+2016,serious,3.6,47,place,Belowground,NEC,0,,0
+2016,serious,3.6,47,place,Belowground,SECL,14,,14
+2016,serious,3.6,47,place,Belowground,WCL,10,,10
+2016,serious,3.6,47,place,Belowground,CIL,48,,48
+2016,serious,3.6,47,place,Belowground,SCCL,126,,126
+2016,serious,3.6,47,place,Belowground,IISCO,1,,1
+2016,serious,3.6,47,place,Belowground,NLC,0,,0
+2016,serious,3.6,47,place,Belowground,TISCO,1,,1
+2016,serious,3.6,47,place,Belowground,OTHERS,2,,2
+2016,serious,3.6,47,place,Belowground,TOTAL,178,,178
+2016,serious,3.6,47,place,Opencast,BCCL,2,,2
+2016,serious,3.6,47,place,Opencast,CCL,1,,1
+2016,serious,3.6,47,place,Opencast,ECL,1,,1
+2016,serious,3.6,47,place,Opencast,MCL,2,,2
+2016,serious,3.6,47,place,Opencast,NCL,8,,8
+2016,serious,3.6,47,place,Opencast,NEC,0,,0
+2016,serious,3.6,47,place,Opencast,SECL,5,,5
+2016,serious,3.6,47,place,Opencast,WCL,3,,3
+2016,serious,3.6,47,place,Opencast,CIL,22,,22
+2016,serious,3.6,47,place,Opencast,SCCL,23,,23
+2016,serious,3.6,47,place,Opencast,IISCO,0,,0
+2016,serious,3.6,47,place,Opencast,NLC,1,,1
+2016,serious,3.6,47,place,Opencast,TISCO,0,,0
+2016,serious,3.6,47,place,Opencast,OTHERS,1,,1
+2016,serious,3.6,47,place,Opencast,TOTAL,47,,47
+2016,serious,3.6,47,place,Aboveground,BCCL,2,,2
+2016,serious,3.6,47,place,Aboveground,CCL,3,,3
+2016,serious,3.6,47,place,Aboveground,ECL,1,,1
+2016,serious,3.6,47,place,Aboveground,MCL,0,,0
+2016,serious,3.6,47,place,Aboveground,NCL,1,,1
+2016,serious,3.6,47,place,Aboveground,NEC,0,,0
+2016,serious,3.6,47,place,Aboveground,SECL,4,,4
+2016,serious,3.6,47,place,Aboveground,WCL,4,,4
+2016,serious,3.6,47,place,Aboveground,CIL,15,,15
+2016,serious,3.6,47,place,Aboveground,SCCL,28,,29
+2016,serious,3.6,47,place,Aboveground,IISCO,0,,0
+2016,serious,3.6,47,place,Aboveground,NLC,0,,0
+2016,serious,3.6,47,place,Aboveground,TISCO,0,,0
+2016,serious,3.6,47,place,Aboveground,OTHERS,1,,3
+2016,serious,3.6,47,place,Aboveground,TOTAL,44,,47
+2016,serious,3.6,47,total,TOTAL,BCCL,6,,6
+2016,serious,3.6,47,total,TOTAL,CCL,7,,7
+2016,serious,3.6,47,total,TOTAL,ECL,19,,19
+2016,serious,3.6,47,total,TOTAL,MCL,4,,4
+2016,serious,3.6,47,total,TOTAL,NCL,9,,9
+2016,serious,3.6,47,total,TOTAL,NEC,0,,0
+2016,serious,3.6,47,total,TOTAL,SECL,23,,23
+2016,serious,3.6,47,total,TOTAL,WCL,17,,17
+2016,serious,3.6,47,total,TOTAL,CIL,85,,85
+2016,serious,3.6,47,total,TOTAL,SCCL,177,,178
+2016,serious,3.6,47,total,TOTAL,IISCO,1,,1
+2016,serious,3.6,47,total,TOTAL,NLC,1,,1
+2016,serious,3.6,47,total,TOTAL,TISCO,1,,1
+2016,serious,3.6,47,total,TOTAL,OTHERS,4,,6
+2016,serious,3.6,47,total,TOTAL,TOTAL,269,,272
+2017,fatal,4.5,92,cause,Fall of Roof,BCCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Roof,CCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Roof,ECL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Roof,MCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Roof,NCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Roof,NEC,0,0,0
+2017,fatal,4.5,92,cause,Fall of Roof,SECL,2,4,0
+2017,fatal,4.5,92,cause,Fall of Roof,WCL,1,1,0
+2017,fatal,4.5,92,cause,Fall of Roof,CIL,3,5,0
+2017,fatal,4.5,92,cause,Fall of Roof,SCCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Roof,IISCO,0,0,0
+2017,fatal,4.5,92,cause,Fall of Roof,NLC,0,0,0
+2017,fatal,4.5,92,cause,Fall of Roof,TISCO,0,0,0
+2017,fatal,4.5,92,cause,Fall of Roof,OTHERS,0,0,0
+2017,fatal,4.5,92,cause,Fall of Roof,TOTAL,3,5,0
+2017,fatal,4.5,92,cause,Fall of Sides,BCCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Sides,CCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Sides,ECL,2,2,0
+2017,fatal,4.5,92,cause,Fall of Sides,MCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Sides,NCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Sides,NEC,0,0,0
+2017,fatal,4.5,92,cause,Fall of Sides,SECL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Sides,WCL,2,2,0
+2017,fatal,4.5,92,cause,Fall of Sides,CIL,4,4,0
+2017,fatal,4.5,92,cause,Fall of Sides,SCCL,1,1,0
+2017,fatal,4.5,92,cause,Fall of Sides,IISCO,0,0,0
+2017,fatal,4.5,92,cause,Fall of Sides,NLC,0,0,0
+2017,fatal,4.5,92,cause,Fall of Sides,TISCO,0,0,0
+2017,fatal,4.5,92,cause,Fall of Sides,OTHERS,0,0,0
+2017,fatal,4.5,92,cause,Fall of Sides,TOTAL,5,5,0
+2017,fatal,4.5,92,cause,Rope Haulage,BCCL,1,1,0
+2017,fatal,4.5,92,cause,Rope Haulage,CCL,0,0,0
+2017,fatal,4.5,92,cause,Rope Haulage,ECL,1,1,0
+2017,fatal,4.5,92,cause,Rope Haulage,MCL,0,0,0
+2017,fatal,4.5,92,cause,Rope Haulage,NCL,0,0,0
+2017,fatal,4.5,92,cause,Rope Haulage,NEC,0,0,0
+2017,fatal,4.5,92,cause,Rope Haulage,SECL,0,0,0
+2017,fatal,4.5,92,cause,Rope Haulage,WCL,0,0,0
+2017,fatal,4.5,92,cause,Rope Haulage,CIL,2,2,0
+2017,fatal,4.5,92,cause,Rope Haulage,SCCL,3,3,0
+2017,fatal,4.5,92,cause,Rope Haulage,IISCO,0,0,0
+2017,fatal,4.5,92,cause,Rope Haulage,NLC,0,0,0
+2017,fatal,4.5,92,cause,Rope Haulage,TISCO,0,0,0
+2017,fatal,4.5,92,cause,Rope Haulage,OTHERS,0,0,0
+2017,fatal,4.5,92,cause,Rope Haulage,TOTAL,5,5,0
+2017,fatal,4.5,92,cause,Dumpers,BCCL,1,1,0
+2017,fatal,4.5,92,cause,Dumpers,CCL,0,0,0
+2017,fatal,4.5,92,cause,Dumpers,ECL,1,1,0
+2017,fatal,4.5,92,cause,Dumpers,MCL,3,3,0
+2017,fatal,4.5,92,cause,Dumpers,NCL,3,3,0
+2017,fatal,4.5,92,cause,Dumpers,NEC,0,0,0
+2017,fatal,4.5,92,cause,Dumpers,SECL,0,0,0
+2017,fatal,4.5,92,cause,Dumpers,WCL,0,0,0
+2017,fatal,4.5,92,cause,Dumpers,CIL,8,8,0
+2017,fatal,4.5,92,cause,Dumpers,SCCL,1,1,0
+2017,fatal,4.5,92,cause,Dumpers,IISCO,0,0,0
+2017,fatal,4.5,92,cause,Dumpers,NLC,1,1,0
+2017,fatal,4.5,92,cause,Dumpers,TISCO,0,0,0
+2017,fatal,4.5,92,cause,Dumpers,OTHERS,0,0,0
+2017,fatal,4.5,92,cause,Dumpers,TOTAL,10,10,0
+2017,fatal,4.5,92,cause,Trucks,BCCL,0,0,0
+2017,fatal,4.5,92,cause,Trucks,CCL,2,2,0
+2017,fatal,4.5,92,cause,Trucks,ECL,2,2,0
+2017,fatal,4.5,92,cause,Trucks,MCL,1,1,0
+2017,fatal,4.5,92,cause,Trucks,NCL,0,0,0
+2017,fatal,4.5,92,cause,Trucks,NEC,0,0,0
+2017,fatal,4.5,92,cause,Trucks,SECL,2,2,0
+2017,fatal,4.5,92,cause,Trucks,WCL,0,0,0
+2017,fatal,4.5,92,cause,Trucks,CIL,7,7,0
+2017,fatal,4.5,92,cause,Trucks,SCCL,2,2,0
+2017,fatal,4.5,92,cause,Trucks,IISCO,0,0,0
+2017,fatal,4.5,92,cause,Trucks,NLC,0,0,0
+2017,fatal,4.5,92,cause,Trucks,TISCO,0,0,0
+2017,fatal,4.5,92,cause,Trucks,OTHERS,0,0,0
+2017,fatal,4.5,92,cause,Trucks,TOTAL,9,9,0
+2017,fatal,4.5,92,cause,Other Machinery,BCCL,0,0,0
+2017,fatal,4.5,92,cause,Other Machinery,CCL,1,1,0
+2017,fatal,4.5,92,cause,Other Machinery,ECL,1,1,0
+2017,fatal,4.5,92,cause,Other Machinery,MCL,1,1,0
+2017,fatal,4.5,92,cause,Other Machinery,NCL,1,1,0
+2017,fatal,4.5,92,cause,Other Machinery,NEC,0,0,0
+2017,fatal,4.5,92,cause,Other Machinery,SECL,2,2,0
+2017,fatal,4.5,92,cause,Other Machinery,WCL,1,2,0
+2017,fatal,4.5,92,cause,Other Machinery,CIL,7,8,0
+2017,fatal,4.5,92,cause,Other Machinery,SCCL,3,4,0
+2017,fatal,4.5,92,cause,Other Machinery,IISCO,0,0,0
+2017,fatal,4.5,92,cause,Other Machinery,NLC,0,0,0
+2017,fatal,4.5,92,cause,Other Machinery,TISCO,0,0,0
+2017,fatal,4.5,92,cause,Other Machinery,OTHERS,2,2,0
+2017,fatal,4.5,92,cause,Other Machinery,TOTAL,12,14,0
+2017,fatal,4.5,92,cause,Explosives,BCCL,0,0,0
+2017,fatal,4.5,92,cause,Explosives,CCL,1,1,0
+2017,fatal,4.5,92,cause,Explosives,ECL,0,0,0
+2017,fatal,4.5,92,cause,Explosives,MCL,0,0,0
+2017,fatal,4.5,92,cause,Explosives,NCL,0,0,0
+2017,fatal,4.5,92,cause,Explosives,NEC,0,0,0
+2017,fatal,4.5,92,cause,Explosives,SECL,1,1,0
+2017,fatal,4.5,92,cause,Explosives,WCL,0,0,0
+2017,fatal,4.5,92,cause,Explosives,CIL,2,2,0
+2017,fatal,4.5,92,cause,Explosives,SCCL,0,0,0
+2017,fatal,4.5,92,cause,Explosives,IISCO,0,0,0
+2017,fatal,4.5,92,cause,Explosives,NLC,0,0,0
+2017,fatal,4.5,92,cause,Explosives,TISCO,0,0,0
+2017,fatal,4.5,92,cause,Explosives,OTHERS,0,0,0
+2017,fatal,4.5,92,cause,Explosives,TOTAL,2,2,0
+2017,fatal,4.5,92,cause,Fall of Persons,BCCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Persons,CCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Persons,ECL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Persons,MCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Persons,NCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Persons,NEC,0,0,0
+2017,fatal,4.5,92,cause,Fall of Persons,SECL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Persons,WCL,1,1,0
+2017,fatal,4.5,92,cause,Fall of Persons,CIL,1,1,0
+2017,fatal,4.5,92,cause,Fall of Persons,SCCL,1,1,0
+2017,fatal,4.5,92,cause,Fall of Persons,IISCO,0,0,0
+2017,fatal,4.5,92,cause,Fall of Persons,NLC,0,0,0
+2017,fatal,4.5,92,cause,Fall of Persons,TISCO,0,0,0
+2017,fatal,4.5,92,cause,Fall of Persons,OTHERS,0,0,0
+2017,fatal,4.5,92,cause,Fall of Persons,TOTAL,2,2,0
+2017,fatal,4.5,92,cause,Fall of Objects,BCCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Objects,CCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Objects,ECL,1,1,0
+2017,fatal,4.5,92,cause,Fall of Objects,MCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Objects,NCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Objects,NEC,0,0,0
+2017,fatal,4.5,92,cause,Fall of Objects,SECL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Objects,WCL,0,0,0
+2017,fatal,4.5,92,cause,Fall of Objects,CIL,1,1,0
+2017,fatal,4.5,92,cause,Fall of Objects,SCCL,1,1,0
+2017,fatal,4.5,92,cause,Fall of Objects,IISCO,0,0,0
+2017,fatal,4.5,92,cause,Fall of Objects,NLC,0,0,0
+2017,fatal,4.5,92,cause,Fall of Objects,TISCO,0,0,0
+2017,fatal,4.5,92,cause,Fall of Objects,OTHERS,0,0,0
+2017,fatal,4.5,92,cause,Fall of Objects,TOTAL,2,2,0
+2017,fatal,4.5,92,cause,Other causes,BCCL,0,0,0
+2017,fatal,4.5,92,cause,Other causes,CCL,3,4,0
+2017,fatal,4.5,92,cause,Other causes,ECL,2,2,0
+2017,fatal,4.5,92,cause,Other causes,MCL,0,0,0
+2017,fatal,4.5,92,cause,Other causes,NCL,0,0,0
+2017,fatal,4.5,92,cause,Other causes,NEC,0,0,0
+2017,fatal,4.5,92,cause,Other causes,SECL,1,1,0
+2017,fatal,4.5,92,cause,Other causes,WCL,0,0,0
+2017,fatal,4.5,92,cause,Other causes,CIL,6,7,0
+2017,fatal,4.5,92,cause,Other causes,SCCL,0,0,0
+2017,fatal,4.5,92,cause,Other causes,IISCO,0,0,0
+2017,fatal,4.5,92,cause,Other causes,NLC,0,0,0
+2017,fatal,4.5,92,cause,Other causes,TISCO,0,0,0
+2017,fatal,4.5,92,cause,Other causes,OTHERS,0,0,0
+2017,fatal,4.5,92,cause,Other causes,TOTAL,6,7,0
+2017,fatal,4.5,92,place,Belowground,BCCL,1,1,0
+2017,fatal,4.5,92,place,Belowground,CCL,2,3,0
+2017,fatal,4.5,92,place,Belowground,ECL,5,5,0
+2017,fatal,4.5,92,place,Belowground,MCL,0,0,0
+2017,fatal,4.5,92,place,Belowground,NCL,0,0,0
+2017,fatal,4.5,92,place,Belowground,NEC,0,0,0
+2017,fatal,4.5,92,place,Belowground,SECL,3,5,0
+2017,fatal,4.5,92,place,Belowground,WCL,3,3,0
+2017,fatal,4.5,92,place,Belowground,CIL,14,17,0
+2017,fatal,4.5,92,place,Belowground,SCCL,4,4,0
+2017,fatal,4.5,92,place,Belowground,IISCO,0,0,0
+2017,fatal,4.5,92,place,Belowground,NLC,0,0,0
+2017,fatal,4.5,92,place,Belowground,TISCO,0,0,0
+2017,fatal,4.5,92,place,Belowground,OTHERS,0,0,0
+2017,fatal,4.5,92,place,Belowground,TOTAL,18,21,0
+2017,fatal,4.5,92,place,Opencast,BCCL,0,0,0
+2017,fatal,4.5,92,place,Opencast,CCL,5,5,0
+2017,fatal,4.5,92,place,Opencast,ECL,3,3,0
+2017,fatal,4.5,92,place,Opencast,MCL,5,5,0
+2017,fatal,4.5,92,place,Opencast,NCL,4,4,0
+2017,fatal,4.5,92,place,Opencast,NEC,0,0,0
+2017,fatal,4.5,92,place,Opencast,SECL,4,4,0
+2017,fatal,4.5,92,place,Opencast,WCL,1,1,0
+2017,fatal,4.5,92,place,Opencast,CIL,22,22,0
+2017,fatal,4.5,92,place,Opencast,SCCL,5,5,0
+2017,fatal,4.5,92,place,Opencast,IISCO,0,0,0
+2017,fatal,4.5,92,place,Opencast,NLC,1,1,0
+2017,fatal,4.5,92,place,Opencast,TISCO,0,0,0
+2017,fatal,4.5,92,place,Opencast,OTHERS,1,1,0
+2017,fatal,4.5,92,place,Opencast,TOTAL,29,29,0
+2017,fatal,4.5,92,place,Aboveground,BCCL,1,1,0
+2017,fatal,4.5,92,place,Aboveground,CCL,0,0,0
+2017,fatal,4.5,92,place,Aboveground,ECL,2,2,0
+2017,fatal,4.5,92,place,Aboveground,MCL,0,0,0
+2017,fatal,4.5,92,place,Aboveground,NCL,0,0,0
+2017,fatal,4.5,92,place,Aboveground,NEC,0,0,0
+2017,fatal,4.5,92,place,Aboveground,SECL,1,1,0
+2017,fatal,4.5,92,place,Aboveground,WCL,1,2,0
+2017,fatal,4.5,92,place,Aboveground,CIL,5,6,0
+2017,fatal,4.5,92,place,Aboveground,SCCL,3,4,0
+2017,fatal,4.5,92,place,Aboveground,IISCO,0,0,0
+2017,fatal,4.5,92,place,Aboveground,NLC,0,0,0
+2017,fatal,4.5,92,place,Aboveground,TISCO,0,0,0
+2017,fatal,4.5,92,place,Aboveground,OTHERS,1,1,0
+2017,fatal,4.5,92,place,Aboveground,TOTAL,9,11,0
+2017,fatal,4.5,92,total,TOTAL,BCCL,2,2,0
+2017,fatal,4.5,92,total,TOTAL,CCL,7,8,0
+2017,fatal,4.5,92,total,TOTAL,ECL,10,10,0
+2017,fatal,4.5,92,total,TOTAL,MCL,5,5,0
+2017,fatal,4.5,92,total,TOTAL,NCL,4,4,0
+2017,fatal,4.5,92,total,TOTAL,NEC,0,0,0
+2017,fatal,4.5,92,total,TOTAL,SECL,8,10,0
+2017,fatal,4.5,92,total,TOTAL,WCL,5,6,0
+2017,fatal,4.5,92,total,TOTAL,CIL,41,45,0
+2017,fatal,4.5,92,total,TOTAL,SCCL,12,13,0
+2017,fatal,4.5,92,total,TOTAL,IISCO,0,0,0
+2017,fatal,4.5,92,total,TOTAL,NLC,1,1,0
+2017,fatal,4.5,92,total,TOTAL,TISCO,0,0,0
+2017,fatal,4.5,92,total,TOTAL,OTHERS,2,2,0
+2017,fatal,4.5,92,total,TOTAL,TOTAL,56,61,0
+2017,serious,4.6,93,cause,Fall of Roof,BCCL,0,,0
+2017,serious,4.6,93,cause,Fall of Roof,CCL,0,,0
+2017,serious,4.6,93,cause,Fall of Roof,ECL,0,,0
+2017,serious,4.6,93,cause,Fall of Roof,MCL,0,,0
+2017,serious,4.6,93,cause,Fall of Roof,NCL,0,,0
+2017,serious,4.6,93,cause,Fall of Roof,NEC,0,,0
+2017,serious,4.6,93,cause,Fall of Roof,SECL,1,,1
+2017,serious,4.6,93,cause,Fall of Roof,WCL,0,,0
+2017,serious,4.6,93,cause,Fall of Roof,CIL,1,,1
+2017,serious,4.6,93,cause,Fall of Roof,SCCL,6,,7
+2017,serious,4.6,93,cause,Fall of Roof,IISCO,0,,0
+2017,serious,4.6,93,cause,Fall of Roof,NLC,0,,0
+2017,serious,4.6,93,cause,Fall of Roof,TISCO,0,,0
+2017,serious,4.6,93,cause,Fall of Roof,OTHERS,0,,0
+2017,serious,4.6,93,cause,Fall of Roof,TOTAL,7,,8
+2017,serious,4.6,93,cause,Fall of Sides,BCCL,1,,1
+2017,serious,4.6,93,cause,Fall of Sides,CCL,0,,0
+2017,serious,4.6,93,cause,Fall of Sides,ECL,0,,0
+2017,serious,4.6,93,cause,Fall of Sides,MCL,0,,0
+2017,serious,4.6,93,cause,Fall of Sides,NCL,0,,0
+2017,serious,4.6,93,cause,Fall of Sides,NEC,0,,0
+2017,serious,4.6,93,cause,Fall of Sides,SECL,3,,3
+2017,serious,4.6,93,cause,Fall of Sides,WCL,1,,1
+2017,serious,4.6,93,cause,Fall of Sides,CIL,5,,5
+2017,serious,4.6,93,cause,Fall of Sides,SCCL,8,,9
+2017,serious,4.6,93,cause,Fall of Sides,IISCO,0,,0
+2017,serious,4.6,93,cause,Fall of Sides,NLC,0,,0
+2017,serious,4.6,93,cause,Fall of Sides,TISCO,3,,3
+2017,serious,4.6,93,cause,Fall of Sides,OTHERS,0,,0
+2017,serious,4.6,93,cause,Fall of Sides,TOTAL,16,,17
+2017,serious,4.6,93,cause,Rope Haulage,BCCL,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,CCL,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,ECL,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,MCL,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,NCL,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,NEC,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,SECL,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,WCL,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,CIL,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,SCCL,20,,20
+2017,serious,4.6,93,cause,Rope Haulage,IISCO,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,NLC,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,TISCO,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,OTHERS,0,,0
+2017,serious,4.6,93,cause,Rope Haulage,TOTAL,20,,20
+2017,serious,4.6,93,cause,Dumpers,BCCL,0,,0
+2017,serious,4.6,93,cause,Dumpers,CCL,0,,0
+2017,serious,4.6,93,cause,Dumpers,ECL,1,,1
+2017,serious,4.6,93,cause,Dumpers,MCL,0,,0
+2017,serious,4.6,93,cause,Dumpers,NCL,0,,0
+2017,serious,4.6,93,cause,Dumpers,NEC,0,,0
+2017,serious,4.6,93,cause,Dumpers,SECL,0,,0
+2017,serious,4.6,93,cause,Dumpers,WCL,0,,0
+2017,serious,4.6,93,cause,Dumpers,CIL,1,,1
+2017,serious,4.6,93,cause,Dumpers,SCCL,3,,3
+2017,serious,4.6,93,cause,Dumpers,IISCO,0,,0
+2017,serious,4.6,93,cause,Dumpers,NLC,0,,0
+2017,serious,4.6,93,cause,Dumpers,TISCO,0,,0
+2017,serious,4.6,93,cause,Dumpers,OTHERS,0,,0
+2017,serious,4.6,93,cause,Dumpers,TOTAL,4,,4
+2017,serious,4.6,93,cause,Trucks,BCCL,0,,0
+2017,serious,4.6,93,cause,Trucks,CCL,0,,0
+2017,serious,4.6,93,cause,Trucks,ECL,0,,0
+2017,serious,4.6,93,cause,Trucks,MCL,1,,1
+2017,serious,4.6,93,cause,Trucks,NCL,0,,0
+2017,serious,4.6,93,cause,Trucks,NEC,0,,0
+2017,serious,4.6,93,cause,Trucks,SECL,0,,0
+2017,serious,4.6,93,cause,Trucks,WCL,0,,0
+2017,serious,4.6,93,cause,Trucks,CIL,1,,1
+2017,serious,4.6,93,cause,Trucks,SCCL,3,,3
+2017,serious,4.6,93,cause,Trucks,IISCO,0,,0
+2017,serious,4.6,93,cause,Trucks,NLC,0,,0
+2017,serious,4.6,93,cause,Trucks,TISCO,0,,0
+2017,serious,4.6,93,cause,Trucks,OTHERS,0,,0
+2017,serious,4.6,93,cause,Trucks,TOTAL,4,,4
+2017,serious,4.6,93,cause,Other Machinery,BCCL,2,,2
+2017,serious,4.6,93,cause,Other Machinery,CCL,0,,0
+2017,serious,4.6,93,cause,Other Machinery,ECL,2,,2
+2017,serious,4.6,93,cause,Other Machinery,MCL,0,,0
+2017,serious,4.6,93,cause,Other Machinery,NCL,2,,2
+2017,serious,4.6,93,cause,Other Machinery,NEC,0,,0
+2017,serious,4.6,93,cause,Other Machinery,SECL,2,,2
+2017,serious,4.6,93,cause,Other Machinery,WCL,2,,2
+2017,serious,4.6,93,cause,Other Machinery,CIL,10,,10
+2017,serious,4.6,93,cause,Other Machinery,SCCL,10,,10
+2017,serious,4.6,93,cause,Other Machinery,IISCO,0,,0
+2017,serious,4.6,93,cause,Other Machinery,NLC,0,,0
+2017,serious,4.6,93,cause,Other Machinery,TISCO,0,,0
+2017,serious,4.6,93,cause,Other Machinery,OTHERS,0,,0
+2017,serious,4.6,93,cause,Other Machinery,TOTAL,20,,20
+2017,serious,4.6,93,cause,Explosives,BCCL,0,,0
+2017,serious,4.6,93,cause,Explosives,CCL,0,,0
+2017,serious,4.6,93,cause,Explosives,ECL,0,,0
+2017,serious,4.6,93,cause,Explosives,MCL,0,,0
+2017,serious,4.6,93,cause,Explosives,NCL,0,,0
+2017,serious,4.6,93,cause,Explosives,NEC,0,,0
+2017,serious,4.6,93,cause,Explosives,SECL,1,,1
+2017,serious,4.6,93,cause,Explosives,WCL,0,,0
+2017,serious,4.6,93,cause,Explosives,CIL,1,,1
+2017,serious,4.6,93,cause,Explosives,SCCL,2,,5
+2017,serious,4.6,93,cause,Explosives,IISCO,0,,0
+2017,serious,4.6,93,cause,Explosives,NLC,0,,0
+2017,serious,4.6,93,cause,Explosives,TISCO,0,,0
+2017,serious,4.6,93,cause,Explosives,OTHERS,0,,0
+2017,serious,4.6,93,cause,Explosives,TOTAL,3,,6
+2017,serious,4.6,93,cause,Fall of Persons,BCCL,2,,2
+2017,serious,4.6,93,cause,Fall of Persons,CCL,1,,1
+2017,serious,4.6,93,cause,Fall of Persons,ECL,1,,1
+2017,serious,4.6,93,cause,Fall of Persons,MCL,1,,1
+2017,serious,4.6,93,cause,Fall of Persons,NCL,2,,2
+2017,serious,4.6,93,cause,Fall of Persons,NEC,0,,0
+2017,serious,4.6,93,cause,Fall of Persons,SECL,2,,2
+2017,serious,4.6,93,cause,Fall of Persons,WCL,2,,2
+2017,serious,4.6,93,cause,Fall of Persons,CIL,11,,11
+2017,serious,4.6,93,cause,Fall of Persons,SCCL,75,,75
+2017,serious,4.6,93,cause,Fall of Persons,IISCO,0,,0
+2017,serious,4.6,93,cause,Fall of Persons,NLC,0,,0
+2017,serious,4.6,93,cause,Fall of Persons,TISCO,0,,0
+2017,serious,4.6,93,cause,Fall of Persons,OTHERS,0,,0
+2017,serious,4.6,93,cause,Fall of Persons,TOTAL,86,,86
+2017,serious,4.6,93,cause,Fall of Objects,BCCL,0,,0
+2017,serious,4.6,93,cause,Fall of Objects,CCL,0,,0
+2017,serious,4.6,93,cause,Fall of Objects,ECL,0,,0
+2017,serious,4.6,93,cause,Fall of Objects,MCL,0,,0
+2017,serious,4.6,93,cause,Fall of Objects,NCL,0,,0
+2017,serious,4.6,93,cause,Fall of Objects,NEC,0,,0
+2017,serious,4.6,93,cause,Fall of Objects,SECL,0,,0
+2017,serious,4.6,93,cause,Fall of Objects,WCL,1,,1
+2017,serious,4.6,93,cause,Fall of Objects,CIL,1,,1
+2017,serious,4.6,93,cause,Fall of Objects,SCCL,60,,61
+2017,serious,4.6,93,cause,Fall of Objects,IISCO,0,,0
+2017,serious,4.6,93,cause,Fall of Objects,NLC,0,,0
+2017,serious,4.6,93,cause,Fall of Objects,TISCO,1,,1
+2017,serious,4.6,93,cause,Fall of Objects,OTHERS,1,,1
+2017,serious,4.6,93,cause,Fall of Objects,TOTAL,63,,64
+2017,serious,4.6,93,cause,Other causes,BCCL,0,,0
+2017,serious,4.6,93,cause,Other causes,CCL,2,,2
+2017,serious,4.6,93,cause,Other causes,ECL,2,,2
+2017,serious,4.6,93,cause,Other causes,MCL,0,,0
+2017,serious,4.6,93,cause,Other causes,NCL,2,,2
+2017,serious,4.6,93,cause,Other causes,NEC,0,,0
+2017,serious,4.6,93,cause,Other causes,SECL,2,,2
+2017,serious,4.6,93,cause,Other causes,WCL,2,,2
+2017,serious,4.6,93,cause,Other causes,CIL,10,,10
+2017,serious,4.6,93,cause,Other causes,SCCL,32,,32
+2017,serious,4.6,93,cause,Other causes,IISCO,0,,0
+2017,serious,4.6,93,cause,Other causes,NLC,0,,0
+2017,serious,4.6,93,cause,Other causes,TISCO,1,,1
+2017,serious,4.6,93,cause,Other causes,OTHERS,0,,0
+2017,serious,4.6,93,cause,Other causes,TOTAL,43,,43
+2017,serious,4.6,93,place,Belowground,BCCL,4,,4
+2017,serious,4.6,93,place,Belowground,CCL,2,,2
+2017,serious,4.6,93,place,Belowground,ECL,5,,5
+2017,serious,4.6,93,place,Belowground,MCL,0,,0
+2017,serious,4.6,93,place,Belowground,NCL,0,,0
+2017,serious,4.6,93,place,Belowground,NEC,0,,0
+2017,serious,4.6,93,place,Belowground,SECL,8,,8
+2017,serious,4.6,93,place,Belowground,WCL,3,,3
+2017,serious,4.6,93,place,Belowground,CIL,22,,22
+2017,serious,4.6,93,place,Belowground,SCCL,163,,168
+2017,serious,4.6,93,place,Belowground,IISCO,0,,0
+2017,serious,4.6,93,place,Belowground,NLC,0,,0
+2017,serious,4.6,93,place,Belowground,TISCO,5,,5
+2017,serious,4.6,93,place,Belowground,OTHERS,0,,0
+2017,serious,4.6,93,place,Belowground,TOTAL,190,,195
+2017,serious,4.6,93,place,Opencast,BCCL,0,,0
+2017,serious,4.6,93,place,Opencast,CCL,0,,0
+2017,serious,4.6,93,place,Opencast,ECL,1,,1
+2017,serious,4.6,93,place,Opencast,MCL,1,,1
+2017,serious,4.6,93,place,Opencast,NCL,6,,6
+2017,serious,4.6,93,place,Opencast,NEC,0,,0
+2017,serious,4.6,93,place,Opencast,SECL,2,,2
+2017,serious,4.6,93,place,Opencast,WCL,2,,2
+2017,serious,4.6,93,place,Opencast,CIL,12,,12
+2017,serious,4.6,93,place,Opencast,SCCL,19,,19
+2017,serious,4.6,93,place,Opencast,IISCO,0,,0
+2017,serious,4.6,93,place,Opencast,NLC,0,,0
+2017,serious,4.6,93,place,Opencast,TISCO,0,,0
+2017,serious,4.6,93,place,Opencast,OTHERS,1,,1
+2017,serious,4.6,93,place,Opencast,TOTAL,32,,32
+2017,serious,4.6,93,place,Aboveground,BCCL,1,,1
+2017,serious,4.6,93,place,Aboveground,CCL,1,,1
+2017,serious,4.6,93,place,Aboveground,ECL,0,,0
+2017,serious,4.6,93,place,Aboveground,MCL,1,,1
+2017,serious,4.6,93,place,Aboveground,NCL,0,,0
+2017,serious,4.6,93,place,Aboveground,NEC,0,,0
+2017,serious,4.6,93,place,Aboveground,SECL,1,,1
+2017,serious,4.6,93,place,Aboveground,WCL,3,,3
+2017,serious,4.6,93,place,Aboveground,CIL,7,,7
+2017,serious,4.6,93,place,Aboveground,SCCL,37,,38
+2017,serious,4.6,93,place,Aboveground,IISCO,0,,0
+2017,serious,4.6,93,place,Aboveground,NLC,0,,0
+2017,serious,4.6,93,place,Aboveground,TISCO,0,,0
+2017,serious,4.6,93,place,Aboveground,OTHERS,0,,0
+2017,serious,4.6,93,place,Aboveground,TOTAL,44,,45
+2017,serious,4.6,93,total,TOTAL,BCCL,5,,5
+2017,serious,4.6,93,total,TOTAL,CCL,3,,3
+2017,serious,4.6,93,total,TOTAL,ECL,6,,6
+2017,serious,4.6,93,total,TOTAL,MCL,2,,2
+2017,serious,4.6,93,total,TOTAL,NCL,6,,6
+2017,serious,4.6,93,total,TOTAL,NEC,0,,0
+2017,serious,4.6,93,total,TOTAL,SECL,11,,11
+2017,serious,4.6,93,total,TOTAL,WCL,8,,8
+2017,serious,4.6,93,total,TOTAL,CIL,41,,41
+2017,serious,4.6,93,total,TOTAL,SCCL,219,,225
+2017,serious,4.6,93,total,TOTAL,IISCO,0,,0
+2017,serious,4.6,93,total,TOTAL,NLC,0,,0
+2017,serious,4.6,93,total,TOTAL,TISCO,5,,5
+2017,serious,4.6,93,total,TOTAL,OTHERS,1,,1
+2017,serious,4.6,93,total,TOTAL,TOTAL,266,,272
+2018,fatal,5.5,131,cause,Fall of Roof,BCCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Roof,CCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Roof,ECL,1,2,0
+2018,fatal,5.5,131,cause,Fall of Roof,MCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Roof,NCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Roof,NEC,0,0,0
+2018,fatal,5.5,131,cause,Fall of Roof,SECL,1,2,0
+2018,fatal,5.5,131,cause,Fall of Roof,WCL,1,4,0
+2018,fatal,5.5,131,cause,Fall of Roof,CIL,3,8,0
+2018,fatal,5.5,131,cause,Fall of Roof,SCCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Roof,IISCO,0,0,0
+2018,fatal,5.5,131,cause,Fall of Roof,NLC,0,0,0
+2018,fatal,5.5,131,cause,Fall of Roof,TISCO,0,0,0
+2018,fatal,5.5,131,cause,Fall of Roof,OTHERS,0,0,0
+2018,fatal,5.5,131,cause,Fall of Roof,TOTAL,3,8,0
+2018,fatal,5.5,131,cause,Fall of Sides,BCCL,1,3,0
+2018,fatal,5.5,131,cause,Fall of Sides,CCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Sides,ECL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Sides,MCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Sides,NCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Sides,NEC,0,0,0
+2018,fatal,5.5,131,cause,Fall of Sides,SECL,1,1,1
+2018,fatal,5.5,131,cause,Fall of Sides,WCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Sides,CIL,2,4,1
+2018,fatal,5.5,131,cause,Fall of Sides,SCCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Sides,IISCO,0,0,0
+2018,fatal,5.5,131,cause,Fall of Sides,NLC,0,0,0
+2018,fatal,5.5,131,cause,Fall of Sides,TISCO,0,0,0
+2018,fatal,5.5,131,cause,Fall of Sides,OTHERS,0,0,0
+2018,fatal,5.5,131,cause,Fall of Sides,TOTAL,2,4,1
+2018,fatal,5.5,131,cause,Rope Haulage,BCCL,0,0,0
+2018,fatal,5.5,131,cause,Rope Haulage,CCL,1,1,0
+2018,fatal,5.5,131,cause,Rope Haulage,ECL,0,0,0
+2018,fatal,5.5,131,cause,Rope Haulage,MCL,0,0,0
+2018,fatal,5.5,131,cause,Rope Haulage,NCL,0,0,0
+2018,fatal,5.5,131,cause,Rope Haulage,NEC,0,0,0
+2018,fatal,5.5,131,cause,Rope Haulage,SECL,0,0,0
+2018,fatal,5.5,131,cause,Rope Haulage,WCL,0,0,0
+2018,fatal,5.5,131,cause,Rope Haulage,CIL,1,1,0
+2018,fatal,5.5,131,cause,Rope Haulage,SCCL,1,1,0
+2018,fatal,5.5,131,cause,Rope Haulage,IISCO,0,0,0
+2018,fatal,5.5,131,cause,Rope Haulage,NLC,0,0,0
+2018,fatal,5.5,131,cause,Rope Haulage,TISCO,0,0,0
+2018,fatal,5.5,131,cause,Rope Haulage,OTHERS,0,0,0
+2018,fatal,5.5,131,cause,Rope Haulage,TOTAL,2,2,0
+2018,fatal,5.5,131,cause,Dumpers,BCCL,1,1,0
+2018,fatal,5.5,131,cause,Dumpers,CCL,0,0,0
+2018,fatal,5.5,131,cause,Dumpers,ECL,0,0,0
+2018,fatal,5.5,131,cause,Dumpers,MCL,1,1,0
+2018,fatal,5.5,131,cause,Dumpers,NCL,2,2,0
+2018,fatal,5.5,131,cause,Dumpers,NEC,0,0,0
+2018,fatal,5.5,131,cause,Dumpers,SECL,4,4,0
+2018,fatal,5.5,131,cause,Dumpers,WCL,0,0,0
+2018,fatal,5.5,131,cause,Dumpers,CIL,8,8,0
+2018,fatal,5.5,131,cause,Dumpers,SCCL,1,1,0
+2018,fatal,5.5,131,cause,Dumpers,IISCO,0,0,0
+2018,fatal,5.5,131,cause,Dumpers,NLC,0,0,0
+2018,fatal,5.5,131,cause,Dumpers,TISCO,0,0,0
+2018,fatal,5.5,131,cause,Dumpers,OTHERS,1,2,0
+2018,fatal,5.5,131,cause,Dumpers,TOTAL,10,11,0
+2018,fatal,5.5,131,cause,Trucks,BCCL,0,0,0
+2018,fatal,5.5,131,cause,Trucks,CCL,0,0,0
+2018,fatal,5.5,131,cause,Trucks,ECL,0,0,0
+2018,fatal,5.5,131,cause,Trucks,MCL,1,1,1
+2018,fatal,5.5,131,cause,Trucks,NCL,0,0,0
+2018,fatal,5.5,131,cause,Trucks,NEC,0,0,0
+2018,fatal,5.5,131,cause,Trucks,SECL,2,2,0
+2018,fatal,5.5,131,cause,Trucks,WCL,0,0,0
+2018,fatal,5.5,131,cause,Trucks,CIL,3,3,1
+2018,fatal,5.5,131,cause,Trucks,SCCL,2,2,0
+2018,fatal,5.5,131,cause,Trucks,IISCO,0,0,0
+2018,fatal,5.5,131,cause,Trucks,NLC,0,0,0
+2018,fatal,5.5,131,cause,Trucks,TISCO,0,0,0
+2018,fatal,5.5,131,cause,Trucks,OTHERS,0,0,0
+2018,fatal,5.5,131,cause,Trucks,TOTAL,5,5,1
+2018,fatal,5.5,131,cause,Other Machinery,BCCL,1,1,0
+2018,fatal,5.5,131,cause,Other Machinery,CCL,2,5,7
+2018,fatal,5.5,131,cause,Other Machinery,ECL,0,0,0
+2018,fatal,5.5,131,cause,Other Machinery,MCL,2,2,0
+2018,fatal,5.5,131,cause,Other Machinery,NCL,1,1,0
+2018,fatal,5.5,131,cause,Other Machinery,NEC,0,0,0
+2018,fatal,5.5,131,cause,Other Machinery,SECL,2,2,0
+2018,fatal,5.5,131,cause,Other Machinery,WCL,0,0,0
+2018,fatal,5.5,131,cause,Other Machinery,CIL,8,11,7
+2018,fatal,5.5,131,cause,Other Machinery,SCCL,2,2,0
+2018,fatal,5.5,131,cause,Other Machinery,IISCO,0,0,0
+2018,fatal,5.5,131,cause,Other Machinery,NLC,0,0,0
+2018,fatal,5.5,131,cause,Other Machinery,TISCO,0,0,0
+2018,fatal,5.5,131,cause,Other Machinery,OTHERS,1,1,0
+2018,fatal,5.5,131,cause,Other Machinery,TOTAL,11,14,7
+2018,fatal,5.5,131,cause,Explosives,BCCL,0,0,0
+2018,fatal,5.5,131,cause,Explosives,CCL,0,0,0
+2018,fatal,5.5,131,cause,Explosives,ECL,0,0,0
+2018,fatal,5.5,131,cause,Explosives,MCL,1,1,0
+2018,fatal,5.5,131,cause,Explosives,NCL,0,0,0
+2018,fatal,5.5,131,cause,Explosives,NEC,0,0,0
+2018,fatal,5.5,131,cause,Explosives,SECL,1,1,0
+2018,fatal,5.5,131,cause,Explosives,WCL,0,0,0
+2018,fatal,5.5,131,cause,Explosives,CIL,2,2,0
+2018,fatal,5.5,131,cause,Explosives,SCCL,0,0,0
+2018,fatal,5.5,131,cause,Explosives,IISCO,0,0,0
+2018,fatal,5.5,131,cause,Explosives,NLC,0,0,0
+2018,fatal,5.5,131,cause,Explosives,TISCO,0,0,0
+2018,fatal,5.5,131,cause,Explosives,OTHERS,0,0,0
+2018,fatal,5.5,131,cause,Explosives,TOTAL,2,2,0
+2018,fatal,5.5,131,cause,Fall of Persons,BCCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Persons,CCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Persons,ECL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Persons,MCL,1,1,0
+2018,fatal,5.5,131,cause,Fall of Persons,NCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Persons,NEC,0,0,0
+2018,fatal,5.5,131,cause,Fall of Persons,SECL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Persons,WCL,1,1,0
+2018,fatal,5.5,131,cause,Fall of Persons,CIL,2,2,0
+2018,fatal,5.5,131,cause,Fall of Persons,SCCL,1,1,0
+2018,fatal,5.5,131,cause,Fall of Persons,IISCO,0,0,0
+2018,fatal,5.5,131,cause,Fall of Persons,NLC,0,0,0
+2018,fatal,5.5,131,cause,Fall of Persons,TISCO,0,0,0
+2018,fatal,5.5,131,cause,Fall of Persons,OTHERS,0,0,0
+2018,fatal,5.5,131,cause,Fall of Persons,TOTAL,3,3,0
+2018,fatal,5.5,131,cause,Fall of Objects,BCCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,CCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,ECL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,MCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,NCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,NEC,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,SECL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,WCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,CIL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,SCCL,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,IISCO,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,NLC,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,TISCO,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,OTHERS,0,0,0
+2018,fatal,5.5,131,cause,Fall of Objects,TOTAL,0,0,0
+2018,fatal,5.5,131,cause,Other causes,BCCL,1,1,0
+2018,fatal,5.5,131,cause,Other causes,CCL,2,2,1
+2018,fatal,5.5,131,cause,Other causes,ECL,0,0,0
+2018,fatal,5.5,131,cause,Other causes,MCL,2,2,1
+2018,fatal,5.5,131,cause,Other causes,NCL,1,1,0
+2018,fatal,5.5,131,cause,Other causes,NEC,0,0,0
+2018,fatal,5.5,131,cause,Other causes,SECL,2,4,0
+2018,fatal,5.5,131,cause,Other causes,WCL,1,1,0
+2018,fatal,5.5,131,cause,Other causes,CIL,9,11,2
+2018,fatal,5.5,131,cause,Other causes,SCCL,1,1,0
+2018,fatal,5.5,131,cause,Other causes,IISCO,0,0,0
+2018,fatal,5.5,131,cause,Other causes,NLC,1,1,0
+2018,fatal,5.5,131,cause,Other causes,TISCO,0,0,0
+2018,fatal,5.5,131,cause,Other causes,OTHERS,0,0,0
+2018,fatal,5.5,131,cause,Other causes,TOTAL,11,13,2
+2018,fatal,5.5,131,place,Belowground,BCCL,0,0,0
+2018,fatal,5.5,131,place,Belowground,CCL,2,2,0
+2018,fatal,5.5,131,place,Belowground,ECL,1,2,0
+2018,fatal,5.5,131,place,Belowground,MCL,1,1,0
+2018,fatal,5.5,131,place,Belowground,NCL,0,0,0
+2018,fatal,5.5,131,place,Belowground,NEC,0,0,0
+2018,fatal,5.5,131,place,Belowground,SECL,5,8,1
+2018,fatal,5.5,131,place,Belowground,WCL,1,4,0
+2018,fatal,5.5,131,place,Belowground,CIL,10,17,1
+2018,fatal,5.5,131,place,Belowground,SCCL,2,2,0
+2018,fatal,5.5,131,place,Belowground,IISCO,0,0,0
+2018,fatal,5.5,131,place,Belowground,NLC,0,0,0
+2018,fatal,5.5,131,place,Belowground,TISCO,0,0,0
+2018,fatal,5.5,131,place,Belowground,OTHERS,0,0,0
+2018,fatal,5.5,131,place,Belowground,TOTAL,12,19,1
+2018,fatal,5.5,131,place,Opencast,BCCL,2,4,0
+2018,fatal,5.5,131,place,Opencast,CCL,2,2,1
+2018,fatal,5.5,131,place,Opencast,ECL,0,0,0
+2018,fatal,5.5,131,place,Opencast,MCL,6,6,2
+2018,fatal,5.5,131,place,Opencast,NCL,3,3,0
+2018,fatal,5.5,131,place,Opencast,NEC,0,0,0
+2018,fatal,5.5,131,place,Opencast,SECL,7,7,0
+2018,fatal,5.5,131,place,Opencast,WCL,1,1,0
+2018,fatal,5.5,131,place,Opencast,CIL,21,23,3
+2018,fatal,5.5,131,place,Opencast,SCCL,5,5,0
+2018,fatal,5.5,131,place,Opencast,IISCO,0,0,0
+2018,fatal,5.5,131,place,Opencast,NLC,1,1,0
+2018,fatal,5.5,131,place,Opencast,TISCO,0,0,0
+2018,fatal,5.5,131,place,Opencast,OTHERS,2,3,0
+2018,fatal,5.5,131,place,Opencast,TOTAL,29,32,3
+2018,fatal,5.5,131,place,Aboveground,BCCL,2,2,0
+2018,fatal,5.5,131,place,Aboveground,CCL,1,4,7
+2018,fatal,5.5,131,place,Aboveground,ECL,0,0,0
+2018,fatal,5.5,131,place,Aboveground,MCL,1,1,0
+2018,fatal,5.5,131,place,Aboveground,NCL,1,1,0
+2018,fatal,5.5,131,place,Aboveground,NEC,0,0,0
+2018,fatal,5.5,131,place,Aboveground,SECL,1,1,0
+2018,fatal,5.5,131,place,Aboveground,WCL,1,1,0
+2018,fatal,5.5,131,place,Aboveground,CIL,7,10,7
+2018,fatal,5.5,131,place,Aboveground,SCCL,1,1,0
+2018,fatal,5.5,131,place,Aboveground,IISCO,0,0,0
+2018,fatal,5.5,131,place,Aboveground,NLC,0,0,0
+2018,fatal,5.5,131,place,Aboveground,TISCO,0,0,0
+2018,fatal,5.5,131,place,Aboveground,OTHERS,0,0,0
+2018,fatal,5.5,131,place,Aboveground,TOTAL,8,11,7
+2018,fatal,5.5,131,total,TOTAL,BCCL,4,6,0
+2018,fatal,5.5,131,total,TOTAL,CCL,5,8,8
+2018,fatal,5.5,131,total,TOTAL,ECL,1,2,0
+2018,fatal,5.5,131,total,TOTAL,MCL,8,8,2
+2018,fatal,5.5,131,total,TOTAL,NCL,4,4,0
+2018,fatal,5.5,131,total,TOTAL,NEC,0,0,0
+2018,fatal,5.5,131,total,TOTAL,SECL,13,16,1
+2018,fatal,5.5,131,total,TOTAL,WCL,3,6,0
+2018,fatal,5.5,131,total,TOTAL,CIL,38,50,11
+2018,fatal,5.5,131,total,TOTAL,SCCL,8,8,0
+2018,fatal,5.5,131,total,TOTAL,IISCO,0,0,0
+2018,fatal,5.5,131,total,TOTAL,NLC,1,1,0
+2018,fatal,5.5,131,total,TOTAL,TISCO,0,0,0
+2018,fatal,5.5,131,total,TOTAL,OTHERS,2,3,0
+2018,fatal,5.5,131,total,TOTAL,TOTAL,49,62,11
+2018,serious,5.6,132,cause,Fall of Roof,BCCL,0,,0
+2018,serious,5.6,132,cause,Fall of Roof,CCL,1,,1
+2018,serious,5.6,132,cause,Fall of Roof,ECL,0,,0
+2018,serious,5.6,132,cause,Fall of Roof,MCL,0,,0
+2018,serious,5.6,132,cause,Fall of Roof,NCL,0,,0
+2018,serious,5.6,132,cause,Fall of Roof,NEC,0,,0
+2018,serious,5.6,132,cause,Fall of Roof,SECL,2,,3
+2018,serious,5.6,132,cause,Fall of Roof,WCL,1,,1
+2018,serious,5.6,132,cause,Fall of Roof,CIL,4,,5
+2018,serious,5.6,132,cause,Fall of Roof,SCCL,5,,5
+2018,serious,5.6,132,cause,Fall of Roof,IISCO,0,,0
+2018,serious,5.6,132,cause,Fall of Roof,NLC,0,,0
+2018,serious,5.6,132,cause,Fall of Roof,TISCO,0,,0
+2018,serious,5.6,132,cause,Fall of Roof,OTHERS,0,,0
+2018,serious,5.6,132,cause,Fall of Roof,TOTAL,9,,10
+2018,serious,5.6,132,cause,Fall of Sides,BCCL,2,,2
+2018,serious,5.6,132,cause,Fall of Sides,CCL,0,,0
+2018,serious,5.6,132,cause,Fall of Sides,ECL,1,,2
+2018,serious,5.6,132,cause,Fall of Sides,MCL,0,,0
+2018,serious,5.6,132,cause,Fall of Sides,NCL,0,,0
+2018,serious,5.6,132,cause,Fall of Sides,NEC,0,,0
+2018,serious,5.6,132,cause,Fall of Sides,SECL,1,,1
+2018,serious,5.6,132,cause,Fall of Sides,WCL,1,,1
+2018,serious,5.6,132,cause,Fall of Sides,CIL,5,,6
+2018,serious,5.6,132,cause,Fall of Sides,SCCL,9,,9
+2018,serious,5.6,132,cause,Fall of Sides,IISCO,0,,0
+2018,serious,5.6,132,cause,Fall of Sides,NLC,0,,0
+2018,serious,5.6,132,cause,Fall of Sides,TISCO,0,,0
+2018,serious,5.6,132,cause,Fall of Sides,OTHERS,0,,0
+2018,serious,5.6,132,cause,Fall of Sides,TOTAL,14,,15
+2018,serious,5.6,132,cause,Rope Haulage,BCCL,0,,0
+2018,serious,5.6,132,cause,Rope Haulage,CCL,0,,0
+2018,serious,5.6,132,cause,Rope Haulage,ECL,0,,0
+2018,serious,5.6,132,cause,Rope Haulage,MCL,0,,0
+2018,serious,5.6,132,cause,Rope Haulage,NCL,0,,0
+2018,serious,5.6,132,cause,Rope Haulage,NEC,0,,0
+2018,serious,5.6,132,cause,Rope Haulage,SECL,1,,1
+2018,serious,5.6,132,cause,Rope Haulage,WCL,0,,0
+2018,serious,5.6,132,cause,Rope Haulage,CIL,1,,1
+2018,serious,5.6,132,cause,Rope Haulage,SCCL,19,,19
+2018,serious,5.6,132,cause,Rope Haulage,IISCO,0,,0
+2018,serious,5.6,132,cause,Rope Haulage,NLC,0,,0
+2018,serious,5.6,132,cause,Rope Haulage,TISCO,0,,0
+2018,serious,5.6,132,cause,Rope Haulage,OTHERS,0,,0
+2018,serious,5.6,132,cause,Rope Haulage,TOTAL,20,,20
+2018,serious,5.6,132,cause,Dumpers,BCCL,1,,1
+2018,serious,5.6,132,cause,Dumpers,CCL,1,,1
+2018,serious,5.6,132,cause,Dumpers,ECL,0,,0
+2018,serious,5.6,132,cause,Dumpers,MCL,1,,1
+2018,serious,5.6,132,cause,Dumpers,NCL,2,,2
+2018,serious,5.6,132,cause,Dumpers,NEC,0,,0
+2018,serious,5.6,132,cause,Dumpers,SECL,0,,0
+2018,serious,5.6,132,cause,Dumpers,WCL,0,,0
+2018,serious,5.6,132,cause,Dumpers,CIL,5,,5
+2018,serious,5.6,132,cause,Dumpers,SCCL,3,,3
+2018,serious,5.6,132,cause,Dumpers,IISCO,0,,0
+2018,serious,5.6,132,cause,Dumpers,NLC,0,,0
+2018,serious,5.6,132,cause,Dumpers,TISCO,0,,0
+2018,serious,5.6,132,cause,Dumpers,OTHERS,0,,0
+2018,serious,5.6,132,cause,Dumpers,TOTAL,8,,8
+2018,serious,5.6,132,cause,Trucks,BCCL,0,,0
+2018,serious,5.6,132,cause,Trucks,CCL,0,,0
+2018,serious,5.6,132,cause,Trucks,ECL,0,,0
+2018,serious,5.6,132,cause,Trucks,MCL,0,,0
+2018,serious,5.6,132,cause,Trucks,NCL,1,,1
+2018,serious,5.6,132,cause,Trucks,NEC,0,,0
+2018,serious,5.6,132,cause,Trucks,SECL,0,,0
+2018,serious,5.6,132,cause,Trucks,WCL,0,,0
+2018,serious,5.6,132,cause,Trucks,CIL,1,,1
+2018,serious,5.6,132,cause,Trucks,SCCL,4,,4
+2018,serious,5.6,132,cause,Trucks,IISCO,0,,0
+2018,serious,5.6,132,cause,Trucks,NLC,0,,0
+2018,serious,5.6,132,cause,Trucks,TISCO,0,,0
+2018,serious,5.6,132,cause,Trucks,OTHERS,0,,0
+2018,serious,5.6,132,cause,Trucks,TOTAL,5,,5
+2018,serious,5.6,132,cause,Other Machinery,BCCL,1,,1
+2018,serious,5.6,132,cause,Other Machinery,CCL,1,,1
+2018,serious,5.6,132,cause,Other Machinery,ECL,5,,5
+2018,serious,5.6,132,cause,Other Machinery,MCL,0,,0
+2018,serious,5.6,132,cause,Other Machinery,NCL,0,,0
+2018,serious,5.6,132,cause,Other Machinery,NEC,0,,0
+2018,serious,5.6,132,cause,Other Machinery,SECL,3,,3
+2018,serious,5.6,132,cause,Other Machinery,WCL,3,,3
+2018,serious,5.6,132,cause,Other Machinery,CIL,13,,13
+2018,serious,5.6,132,cause,Other Machinery,SCCL,31,,31
+2018,serious,5.6,132,cause,Other Machinery,IISCO,0,,0
+2018,serious,5.6,132,cause,Other Machinery,NLC,0,,0
+2018,serious,5.6,132,cause,Other Machinery,TISCO,0,,0
+2018,serious,5.6,132,cause,Other Machinery,OTHERS,0,,0
+2018,serious,5.6,132,cause,Other Machinery,TOTAL,44,,44
+2018,serious,5.6,132,cause,Explosives,BCCL,0,,0
+2018,serious,5.6,132,cause,Explosives,CCL,0,,0
+2018,serious,5.6,132,cause,Explosives,ECL,0,,0
+2018,serious,5.6,132,cause,Explosives,MCL,0,,0
+2018,serious,5.6,132,cause,Explosives,NCL,0,,0
+2018,serious,5.6,132,cause,Explosives,NEC,0,,0
+2018,serious,5.6,132,cause,Explosives,SECL,0,,0
+2018,serious,5.6,132,cause,Explosives,WCL,0,,0
+2018,serious,5.6,132,cause,Explosives,CIL,0,,0
+2018,serious,5.6,132,cause,Explosives,SCCL,1,,1
+2018,serious,5.6,132,cause,Explosives,IISCO,0,,0
+2018,serious,5.6,132,cause,Explosives,NLC,0,,0
+2018,serious,5.6,132,cause,Explosives,TISCO,0,,0
+2018,serious,5.6,132,cause,Explosives,OTHERS,0,,0
+2018,serious,5.6,132,cause,Explosives,TOTAL,1,,1
+2018,serious,5.6,132,cause,Fall of Persons,BCCL,1,,1
+2018,serious,5.6,132,cause,Fall of Persons,CCL,1,,1
+2018,serious,5.6,132,cause,Fall of Persons,ECL,1,,1
+2018,serious,5.6,132,cause,Fall of Persons,MCL,0,,0
+2018,serious,5.6,132,cause,Fall of Persons,NCL,3,,3
+2018,serious,5.6,132,cause,Fall of Persons,NEC,0,,0
+2018,serious,5.6,132,cause,Fall of Persons,SECL,1,,1
+2018,serious,5.6,132,cause,Fall of Persons,WCL,4,,4
+2018,serious,5.6,132,cause,Fall of Persons,CIL,11,,11
+2018,serious,5.6,132,cause,Fall of Persons,SCCL,61,,62
+2018,serious,5.6,132,cause,Fall of Persons,IISCO,1,,1
+2018,serious,5.6,132,cause,Fall of Persons,NLC,0,,0
+2018,serious,5.6,132,cause,Fall of Persons,TISCO,0,,0
+2018,serious,5.6,132,cause,Fall of Persons,OTHERS,1,,1
+2018,serious,5.6,132,cause,Fall of Persons,TOTAL,74,,75
+2018,serious,5.6,132,cause,Fall of Objects,BCCL,1,,1
+2018,serious,5.6,132,cause,Fall of Objects,CCL,0,,0
+2018,serious,5.6,132,cause,Fall of Objects,ECL,1,,1
+2018,serious,5.6,132,cause,Fall of Objects,MCL,1,,1
+2018,serious,5.6,132,cause,Fall of Objects,NCL,0,,0
+2018,serious,5.6,132,cause,Fall of Objects,NEC,0,,0
+2018,serious,5.6,132,cause,Fall of Objects,SECL,0,,0
+2018,serious,5.6,132,cause,Fall of Objects,WCL,2,,2
+2018,serious,5.6,132,cause,Fall of Objects,CIL,5,,5
+2018,serious,5.6,132,cause,Fall of Objects,SCCL,35,,35
+2018,serious,5.6,132,cause,Fall of Objects,IISCO,0,,0
+2018,serious,5.6,132,cause,Fall of Objects,NLC,0,,0
+2018,serious,5.6,132,cause,Fall of Objects,TISCO,0,,0
+2018,serious,5.6,132,cause,Fall of Objects,OTHERS,0,,0
+2018,serious,5.6,132,cause,Fall of Objects,TOTAL,40,,40
+2018,serious,5.6,132,cause,Other causes,BCCL,0,,0
+2018,serious,5.6,132,cause,Other causes,CCL,1,,1
+2018,serious,5.6,132,cause,Other causes,ECL,1,,1
+2018,serious,5.6,132,cause,Other causes,MCL,0,,0
+2018,serious,5.6,132,cause,Other causes,NCL,1,,1
+2018,serious,5.6,132,cause,Other causes,NEC,0,,0
+2018,serious,5.6,132,cause,Other causes,SECL,4,,4
+2018,serious,5.6,132,cause,Other causes,WCL,3,,3
+2018,serious,5.6,132,cause,Other causes,CIL,10,,10
+2018,serious,5.6,132,cause,Other causes,SCCL,39,,39
+2018,serious,5.6,132,cause,Other causes,IISCO,0,,0
+2018,serious,5.6,132,cause,Other causes,NLC,0,,0
+2018,serious,5.6,132,cause,Other causes,TISCO,0,,0
+2018,serious,5.6,132,cause,Other causes,OTHERS,1,,1
+2018,serious,5.6,132,cause,Other causes,TOTAL,50,,50
+2018,serious,5.6,132,place,Belowground,BCCL,4,,4
+2018,serious,5.6,132,place,Belowground,CCL,2,,2
+2018,serious,5.6,132,place,Belowground,ECL,6,,7
+2018,serious,5.6,132,place,Belowground,MCL,0,,0
+2018,serious,5.6,132,place,Belowground,NCL,0,,0
+2018,serious,5.6,132,place,Belowground,NEC,0,,0
+2018,serious,5.6,132,place,Belowground,SECL,10,,11
+2018,serious,5.6,132,place,Belowground,WCL,8,,8
+2018,serious,5.6,132,place,Belowground,CIL,30,,32
+2018,serious,5.6,132,place,Belowground,SCCL,144,,145
+2018,serious,5.6,132,place,Belowground,IISCO,0,,0
+2018,serious,5.6,132,place,Belowground,NLC,0,,0
+2018,serious,5.6,132,place,Belowground,TISCO,0,,0
+2018,serious,5.6,132,place,Belowground,OTHERS,0,,0
+2018,serious,5.6,132,place,Belowground,TOTAL,174,,177
+2018,serious,5.6,132,place,Opencast,BCCL,1,,1
+2018,serious,5.6,132,place,Opencast,CCL,3,,3
+2018,serious,5.6,132,place,Opencast,ECL,0,,0
+2018,serious,5.6,132,place,Opencast,MCL,1,,1
+2018,serious,5.6,132,place,Opencast,NCL,7,,7
+2018,serious,5.6,132,place,Opencast,NEC,0,,0
+2018,serious,5.6,132,place,Opencast,SECL,0,,0
+2018,serious,5.6,132,place,Opencast,WCL,4,,4
+2018,serious,5.6,132,place,Opencast,CIL,16,,16
+2018,serious,5.6,132,place,Opencast,SCCL,24,,24
+2018,serious,5.6,132,place,Opencast,IISCO,1,,1
+2018,serious,5.6,132,place,Opencast,NLC,0,,0
+2018,serious,5.6,132,place,Opencast,TISCO,0,,0
+2018,serious,5.6,132,place,Opencast,OTHERS,2,,2
+2018,serious,5.6,132,place,Opencast,TOTAL,43,,43
+2018,serious,5.6,132,place,Aboveground,BCCL,1,,1
+2018,serious,5.6,132,place,Aboveground,CCL,0,,0
+2018,serious,5.6,132,place,Aboveground,ECL,3,,3
+2018,serious,5.6,132,place,Aboveground,MCL,1,,1
+2018,serious,5.6,132,place,Aboveground,NCL,0,,0
+2018,serious,5.6,132,place,Aboveground,NEC,0,,0
+2018,serious,5.6,132,place,Aboveground,SECL,2,,2
+2018,serious,5.6,132,place,Aboveground,WCL,2,,2
+2018,serious,5.6,132,place,Aboveground,CIL,9,,9
+2018,serious,5.6,132,place,Aboveground,SCCL,39,,39
+2018,serious,5.6,132,place,Aboveground,IISCO,0,,0
+2018,serious,5.6,132,place,Aboveground,NLC,0,,0
+2018,serious,5.6,132,place,Aboveground,TISCO,0,,0
+2018,serious,5.6,132,place,Aboveground,OTHERS,0,,0
+2018,serious,5.6,132,place,Aboveground,TOTAL,48,,48
+2018,serious,5.6,132,total,TOTAL,BCCL,6,,6
+2018,serious,5.6,132,total,TOTAL,CCL,5,,5
+2018,serious,5.6,132,total,TOTAL,ECL,9,,10
+2018,serious,5.6,132,total,TOTAL,MCL,2,,2
+2018,serious,5.6,132,total,TOTAL,NCL,7,,7
+2018,serious,5.6,132,total,TOTAL,NEC,0,,0
+2018,serious,5.6,132,total,TOTAL,SECL,12,,13
+2018,serious,5.6,132,total,TOTAL,WCL,14,,14
+2018,serious,5.6,132,total,TOTAL,CIL,55,,57
+2018,serious,5.6,132,total,TOTAL,SCCL,207,,208
+2018,serious,5.6,132,total,TOTAL,IISCO,1,,1
+2018,serious,5.6,132,total,TOTAL,NLC,0,,0
+2018,serious,5.6,132,total,TOTAL,TISCO,0,,0
+2018,serious,5.6,132,total,TOTAL,OTHERS,2,,2
+2018,serious,5.6,132,total,TOTAL,TOTAL,265,,268
+2019,fatal,6.5,170,cause,Fall of Roof,BCCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Roof,CCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Roof,ECL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Roof,MCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Roof,NCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Roof,NEC,0,0,0
+2019,fatal,6.5,170,cause,Fall of Roof,SECL,1,2,0
+2019,fatal,6.5,170,cause,Fall of Roof,WCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Roof,CIL,1,2,0
+2019,fatal,6.5,170,cause,Fall of Roof,SCCL,1,1,0
+2019,fatal,6.5,170,cause,Fall of Roof,IISCO,0,0,0
+2019,fatal,6.5,170,cause,Fall of Roof,NLC,0,0,0
+2019,fatal,6.5,170,cause,Fall of Roof,TISCO,0,0,0
+2019,fatal,6.5,170,cause,Fall of Roof,OTHERS,0,0,0
+2019,fatal,6.5,170,cause,Fall of Roof,TOTAL,2,3,0
+2019,fatal,6.5,170,cause,Fall of Sides,BCCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Sides,CCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Sides,ECL,1,1,0
+2019,fatal,6.5,170,cause,Fall of Sides,MCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Sides,NCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Sides,NEC,0,0,0
+2019,fatal,6.5,170,cause,Fall of Sides,SECL,1,1,0
+2019,fatal,6.5,170,cause,Fall of Sides,WCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Sides,CIL,2,2,0
+2019,fatal,6.5,170,cause,Fall of Sides,SCCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Sides,IISCO,1,1,0
+2019,fatal,6.5,170,cause,Fall of Sides,NLC,0,0,0
+2019,fatal,6.5,170,cause,Fall of Sides,TISCO,1,1,1
+2019,fatal,6.5,170,cause,Fall of Sides,OTHERS,0,0,0
+2019,fatal,6.5,170,cause,Fall of Sides,TOTAL,4,4,1
+2019,fatal,6.5,170,cause,Rope Haulage,BCCL,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,CCL,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,ECL,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,MCL,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,NCL,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,NEC,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,SECL,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,WCL,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,CIL,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,SCCL,1,1,0
+2019,fatal,6.5,170,cause,Rope Haulage,IISCO,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,NLC,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,TISCO,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,OTHERS,0,0,0
+2019,fatal,6.5,170,cause,Rope Haulage,TOTAL,1,1,0
+2019,fatal,6.5,170,cause,Dumpers,BCCL,2,2,0
+2019,fatal,6.5,170,cause,Dumpers,CCL,0,0,0
+2019,fatal,6.5,170,cause,Dumpers,ECL,0,0,0
+2019,fatal,6.5,170,cause,Dumpers,MCL,0,0,0
+2019,fatal,6.5,170,cause,Dumpers,NCL,1,1,0
+2019,fatal,6.5,170,cause,Dumpers,NEC,0,0,0
+2019,fatal,6.5,170,cause,Dumpers,SECL,0,0,0
+2019,fatal,6.5,170,cause,Dumpers,WCL,0,0,0
+2019,fatal,6.5,170,cause,Dumpers,CIL,3,3,0
+2019,fatal,6.5,170,cause,Dumpers,SCCL,1,1,0
+2019,fatal,6.5,170,cause,Dumpers,IISCO,0,0,0
+2019,fatal,6.5,170,cause,Dumpers,NLC,1,1,0
+2019,fatal,6.5,170,cause,Dumpers,TISCO,0,0,0
+2019,fatal,6.5,170,cause,Dumpers,OTHERS,1,1,0
+2019,fatal,6.5,170,cause,Dumpers,TOTAL,6,6,0
+2019,fatal,6.5,170,cause,Trucks,BCCL,0,0,0
+2019,fatal,6.5,170,cause,Trucks,CCL,0,0,0
+2019,fatal,6.5,170,cause,Trucks,ECL,0,0,0
+2019,fatal,6.5,170,cause,Trucks,MCL,2,2,0
+2019,fatal,6.5,170,cause,Trucks,NCL,1,1,0
+2019,fatal,6.5,170,cause,Trucks,NEC,0,0,0
+2019,fatal,6.5,170,cause,Trucks,SECL,2,2,0
+2019,fatal,6.5,170,cause,Trucks,WCL,0,0,0
+2019,fatal,6.5,170,cause,Trucks,CIL,5,5,0
+2019,fatal,6.5,170,cause,Trucks,SCCL,1,1,0
+2019,fatal,6.5,170,cause,Trucks,IISCO,0,0,0
+2019,fatal,6.5,170,cause,Trucks,NLC,0,0,0
+2019,fatal,6.5,170,cause,Trucks,TISCO,0,0,0
+2019,fatal,6.5,170,cause,Trucks,OTHERS,0,0,0
+2019,fatal,6.5,170,cause,Trucks,TOTAL,6,6,0
+2019,fatal,6.5,170,cause,Other Machinery,BCCL,4,4,1
+2019,fatal,6.5,170,cause,Other Machinery,CCL,1,1,0
+2019,fatal,6.5,170,cause,Other Machinery,ECL,2,2,0
+2019,fatal,6.5,170,cause,Other Machinery,MCL,2,2,0
+2019,fatal,6.5,170,cause,Other Machinery,NCL,0,0,0
+2019,fatal,6.5,170,cause,Other Machinery,NEC,0,0,0
+2019,fatal,6.5,170,cause,Other Machinery,SECL,1,1,0
+2019,fatal,6.5,170,cause,Other Machinery,WCL,1,1,0
+2019,fatal,6.5,170,cause,Other Machinery,CIL,11,11,1
+2019,fatal,6.5,170,cause,Other Machinery,SCCL,2,2,0
+2019,fatal,6.5,170,cause,Other Machinery,IISCO,0,0,0
+2019,fatal,6.5,170,cause,Other Machinery,NLC,0,0,0
+2019,fatal,6.5,170,cause,Other Machinery,TISCO,0,0,0
+2019,fatal,6.5,170,cause,Other Machinery,OTHERS,1,1,0
+2019,fatal,6.5,170,cause,Other Machinery,TOTAL,14,14,1
+2019,fatal,6.5,170,cause,Explosives,BCCL,1,1,3
+2019,fatal,6.5,170,cause,Explosives,CCL,0,0,0
+2019,fatal,6.5,170,cause,Explosives,ECL,0,0,0
+2019,fatal,6.5,170,cause,Explosives,MCL,0,0,0
+2019,fatal,6.5,170,cause,Explosives,NCL,0,0,0
+2019,fatal,6.5,170,cause,Explosives,NEC,0,0,0
+2019,fatal,6.5,170,cause,Explosives,SECL,0,0,0
+2019,fatal,6.5,170,cause,Explosives,WCL,0,0,0
+2019,fatal,6.5,170,cause,Explosives,CIL,1,1,3
+2019,fatal,6.5,170,cause,Explosives,SCCL,0,0,0
+2019,fatal,6.5,170,cause,Explosives,IISCO,0,0,0
+2019,fatal,6.5,170,cause,Explosives,NLC,0,0,0
+2019,fatal,6.5,170,cause,Explosives,TISCO,0,0,0
+2019,fatal,6.5,170,cause,Explosives,OTHERS,0,0,0
+2019,fatal,6.5,170,cause,Explosives,TOTAL,1,1,3
+2019,fatal,6.5,170,cause,Fall of Persons,BCCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Persons,CCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Persons,ECL,3,3,0
+2019,fatal,6.5,170,cause,Fall of Persons,MCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Persons,NCL,1,1,1
+2019,fatal,6.5,170,cause,Fall of Persons,NEC,0,0,0
+2019,fatal,6.5,170,cause,Fall of Persons,SECL,1,1,0
+2019,fatal,6.5,170,cause,Fall of Persons,WCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Persons,CIL,5,5,1
+2019,fatal,6.5,170,cause,Fall of Persons,SCCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Persons,IISCO,0,0,0
+2019,fatal,6.5,170,cause,Fall of Persons,NLC,0,0,0
+2019,fatal,6.5,170,cause,Fall of Persons,TISCO,0,0,0
+2019,fatal,6.5,170,cause,Fall of Persons,OTHERS,0,0,0
+2019,fatal,6.5,170,cause,Fall of Persons,TOTAL,5,5,1
+2019,fatal,6.5,170,cause,Fall of Objects,BCCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Objects,CCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Objects,ECL,1,1,0
+2019,fatal,6.5,170,cause,Fall of Objects,MCL,1,1,0
+2019,fatal,6.5,170,cause,Fall of Objects,NCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Objects,NEC,0,0,0
+2019,fatal,6.5,170,cause,Fall of Objects,SECL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Objects,WCL,0,0,0
+2019,fatal,6.5,170,cause,Fall of Objects,CIL,2,2,0
+2019,fatal,6.5,170,cause,Fall of Objects,SCCL,1,1,0
+2019,fatal,6.5,170,cause,Fall of Objects,IISCO,0,0,0
+2019,fatal,6.5,170,cause,Fall of Objects,NLC,0,0,0
+2019,fatal,6.5,170,cause,Fall of Objects,TISCO,0,0,0
+2019,fatal,6.5,170,cause,Fall of Objects,OTHERS,0,0,0
+2019,fatal,6.5,170,cause,Fall of Objects,TOTAL,3,3,0
+2019,fatal,6.5,170,cause,Other causes,BCCL,0,0,0
+2019,fatal,6.5,170,cause,Other causes,CCL,1,1,0
+2019,fatal,6.5,170,cause,Other causes,ECL,1,1,0
+2019,fatal,6.5,170,cause,Other causes,MCL,2,5,0
+2019,fatal,6.5,170,cause,Other causes,NCL,0,0,0
+2019,fatal,6.5,170,cause,Other causes,NEC,0,0,0
+2019,fatal,6.5,170,cause,Other causes,SECL,1,1,0
+2019,fatal,6.5,170,cause,Other causes,WCL,2,3,0
+2019,fatal,6.5,170,cause,Other causes,CIL,7,11,0
+2019,fatal,6.5,170,cause,Other causes,SCCL,1,1,0
+2019,fatal,6.5,170,cause,Other causes,IISCO,0,0,0
+2019,fatal,6.5,170,cause,Other causes,NLC,1,1,0
+2019,fatal,6.5,170,cause,Other causes,TISCO,0,0,0
+2019,fatal,6.5,170,cause,Other causes,OTHERS,0,0,0
+2019,fatal,6.5,170,cause,Other causes,TOTAL,9,13,0
+2019,fatal,6.5,170,place,Belowground,BCCL,2,2,0
+2019,fatal,6.5,170,place,Belowground,CCL,1,1,0
+2019,fatal,6.5,170,place,Belowground,ECL,6,6,0
+2019,fatal,6.5,170,place,Belowground,MCL,0,0,0
+2019,fatal,6.5,170,place,Belowground,NCL,0,0,0
+2019,fatal,6.5,170,place,Belowground,NEC,0,0,0
+2019,fatal,6.5,170,place,Belowground,SECL,2,3,0
+2019,fatal,6.5,170,place,Belowground,WCL,2,3,0
+2019,fatal,6.5,170,place,Belowground,CIL,13,15,0
+2019,fatal,6.5,170,place,Belowground,SCCL,4,4,0
+2019,fatal,6.5,170,place,Belowground,IISCO,1,1,0
+2019,fatal,6.5,170,place,Belowground,NLC,0,0,0
+2019,fatal,6.5,170,place,Belowground,TISCO,1,1,1
+2019,fatal,6.5,170,place,Belowground,OTHERS,0,0,0
+2019,fatal,6.5,170,place,Belowground,TOTAL,19,21,1
+2019,fatal,6.5,170,place,Opencast,BCCL,2,2,3
+2019,fatal,6.5,170,place,Opencast,CCL,1,1,0
+2019,fatal,6.5,170,place,Opencast,ECL,1,1,0
+2019,fatal,6.5,170,place,Opencast,MCL,5,8,0
+2019,fatal,6.5,170,place,Opencast,NCL,2,2,1
+2019,fatal,6.5,170,place,Opencast,NEC,0,0,0
+2019,fatal,6.5,170,place,Opencast,SECL,4,4,0
+2019,fatal,6.5,170,place,Opencast,WCL,1,1,0
+2019,fatal,6.5,170,place,Opencast,CIL,16,19,4
+2019,fatal,6.5,170,place,Opencast,SCCL,2,2,0
+2019,fatal,6.5,170,place,Opencast,IISCO,0,0,0
+2019,fatal,6.5,170,place,Opencast,NLC,2,2,0
+2019,fatal,6.5,170,place,Opencast,TISCO,0,0,0
+2019,fatal,6.5,170,place,Opencast,OTHERS,2,2,0
+2019,fatal,6.5,170,place,Opencast,TOTAL,22,25,4
+2019,fatal,6.5,170,place,Aboveground,BCCL,3,3,1
+2019,fatal,6.5,170,place,Aboveground,CCL,0,0,0
+2019,fatal,6.5,170,place,Aboveground,ECL,1,1,0
+2019,fatal,6.5,170,place,Aboveground,MCL,2,2,0
+2019,fatal,6.5,170,place,Aboveground,NCL,1,1,0
+2019,fatal,6.5,170,place,Aboveground,NEC,0,0,0
+2019,fatal,6.5,170,place,Aboveground,SECL,1,1,0
+2019,fatal,6.5,170,place,Aboveground,WCL,0,0,0
+2019,fatal,6.5,170,place,Aboveground,CIL,8,8,1
+2019,fatal,6.5,170,place,Aboveground,SCCL,2,2,0
+2019,fatal,6.5,170,place,Aboveground,IISCO,0,0,0
+2019,fatal,6.5,170,place,Aboveground,NLC,0,0,0
+2019,fatal,6.5,170,place,Aboveground,TISCO,0,0,0
+2019,fatal,6.5,170,place,Aboveground,OTHERS,0,0,0
+2019,fatal,6.5,170,place,Aboveground,TOTAL,10,10,1
+2019,fatal,6.5,170,total,TOTAL,BCCL,7,7,4
+2019,fatal,6.5,170,total,TOTAL,CCL,2,2,0
+2019,fatal,6.5,170,total,TOTAL,ECL,8,8,0
+2019,fatal,6.5,170,total,TOTAL,MCL,7,10,0
+2019,fatal,6.5,170,total,TOTAL,NCL,3,3,1
+2019,fatal,6.5,170,total,TOTAL,NEC,0,0,0
+2019,fatal,6.5,170,total,TOTAL,SECL,7,8,0
+2019,fatal,6.5,170,total,TOTAL,WCL,3,4,0
+2019,fatal,6.5,170,total,TOTAL,CIL,37,42,5
+2019,fatal,6.5,170,total,TOTAL,SCCL,8,8,0
+2019,fatal,6.5,170,total,TOTAL,IISCO,1,1,0
+2019,fatal,6.5,170,total,TOTAL,NLC,2,2,0
+2019,fatal,6.5,170,total,TOTAL,TISCO,1,1,1
+2019,fatal,6.5,170,total,TOTAL,OTHERS,2,2,0
+2019,fatal,6.5,170,total,TOTAL,TOTAL,51,56,6
+2019,serious,6.6,171,cause,Fall of Roof,BCCL,0,,0
+2019,serious,6.6,171,cause,Fall of Roof,CCL,0,,0
+2019,serious,6.6,171,cause,Fall of Roof,ECL,0,,0
+2019,serious,6.6,171,cause,Fall of Roof,MCL,0,,0
+2019,serious,6.6,171,cause,Fall of Roof,NCL,0,,0
+2019,serious,6.6,171,cause,Fall of Roof,NEC,0,,0
+2019,serious,6.6,171,cause,Fall of Roof,SECL,0,,0
+2019,serious,6.6,171,cause,Fall of Roof,WCL,1,,1
+2019,serious,6.6,171,cause,Fall of Roof,CIL,1,,1
+2019,serious,6.6,171,cause,Fall of Roof,SCCL,4,,4
+2019,serious,6.6,171,cause,Fall of Roof,IISCO,0,,0
+2019,serious,6.6,171,cause,Fall of Roof,NLC,0,,0
+2019,serious,6.6,171,cause,Fall of Roof,TISCO,0,,0
+2019,serious,6.6,171,cause,Fall of Roof,OTHERS,0,,0
+2019,serious,6.6,171,cause,Fall of Roof,TOTAL,5,,5
+2019,serious,6.6,171,cause,Fall of Sides,BCCL,0,,0
+2019,serious,6.6,171,cause,Fall of Sides,CCL,0,,0
+2019,serious,6.6,171,cause,Fall of Sides,ECL,0,,0
+2019,serious,6.6,171,cause,Fall of Sides,MCL,0,,0
+2019,serious,6.6,171,cause,Fall of Sides,NCL,0,,0
+2019,serious,6.6,171,cause,Fall of Sides,NEC,0,,0
+2019,serious,6.6,171,cause,Fall of Sides,SECL,0,,0
+2019,serious,6.6,171,cause,Fall of Sides,WCL,1,,1
+2019,serious,6.6,171,cause,Fall of Sides,CIL,1,,1
+2019,serious,6.6,171,cause,Fall of Sides,SCCL,8,,8
+2019,serious,6.6,171,cause,Fall of Sides,IISCO,0,,0
+2019,serious,6.6,171,cause,Fall of Sides,NLC,0,,0
+2019,serious,6.6,171,cause,Fall of Sides,TISCO,0,,0
+2019,serious,6.6,171,cause,Fall of Sides,OTHERS,0,,0
+2019,serious,6.6,171,cause,Fall of Sides,TOTAL,9,,9
+2019,serious,6.6,171,cause,Rope Haulage,BCCL,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,CCL,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,ECL,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,MCL,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,NCL,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,NEC,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,SECL,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,WCL,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,CIL,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,SCCL,18,,18
+2019,serious,6.6,171,cause,Rope Haulage,IISCO,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,NLC,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,TISCO,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,OTHERS,0,,0
+2019,serious,6.6,171,cause,Rope Haulage,TOTAL,18,,18
+2019,serious,6.6,171,cause,Dumpers,BCCL,0,,0
+2019,serious,6.6,171,cause,Dumpers,CCL,0,,0
+2019,serious,6.6,171,cause,Dumpers,ECL,0,,0
+2019,serious,6.6,171,cause,Dumpers,MCL,0,,0
+2019,serious,6.6,171,cause,Dumpers,NCL,0,,0
+2019,serious,6.6,171,cause,Dumpers,NEC,0,,0
+2019,serious,6.6,171,cause,Dumpers,SECL,0,,0
+2019,serious,6.6,171,cause,Dumpers,WCL,2,,3
+2019,serious,6.6,171,cause,Dumpers,CIL,2,,3
+2019,serious,6.6,171,cause,Dumpers,SCCL,1,,1
+2019,serious,6.6,171,cause,Dumpers,IISCO,0,,0
+2019,serious,6.6,171,cause,Dumpers,NLC,0,,0
+2019,serious,6.6,171,cause,Dumpers,TISCO,0,,0
+2019,serious,6.6,171,cause,Dumpers,OTHERS,0,,0
+2019,serious,6.6,171,cause,Dumpers,TOTAL,3,,4
+2019,serious,6.6,171,cause,Trucks,BCCL,0,,0
+2019,serious,6.6,171,cause,Trucks,CCL,0,,0
+2019,serious,6.6,171,cause,Trucks,ECL,0,,0
+2019,serious,6.6,171,cause,Trucks,MCL,0,,0
+2019,serious,6.6,171,cause,Trucks,NCL,0,,0
+2019,serious,6.6,171,cause,Trucks,NEC,0,,0
+2019,serious,6.6,171,cause,Trucks,SECL,0,,0
+2019,serious,6.6,171,cause,Trucks,WCL,0,,0
+2019,serious,6.6,171,cause,Trucks,CIL,0,,0
+2019,serious,6.6,171,cause,Trucks,SCCL,3,,3
+2019,serious,6.6,171,cause,Trucks,IISCO,0,,0
+2019,serious,6.6,171,cause,Trucks,NLC,0,,0
+2019,serious,6.6,171,cause,Trucks,TISCO,0,,0
+2019,serious,6.6,171,cause,Trucks,OTHERS,0,,0
+2019,serious,6.6,171,cause,Trucks,TOTAL,3,,3
+2019,serious,6.6,171,cause,Other Machinery,BCCL,1,,1
+2019,serious,6.6,171,cause,Other Machinery,CCL,0,,0
+2019,serious,6.6,171,cause,Other Machinery,ECL,3,,3
+2019,serious,6.6,171,cause,Other Machinery,MCL,1,,1
+2019,serious,6.6,171,cause,Other Machinery,NCL,0,,0
+2019,serious,6.6,171,cause,Other Machinery,NEC,0,,0
+2019,serious,6.6,171,cause,Other Machinery,SECL,6,,6
+2019,serious,6.6,171,cause,Other Machinery,WCL,2,,2
+2019,serious,6.6,171,cause,Other Machinery,CIL,13,,13
+2019,serious,6.6,171,cause,Other Machinery,SCCL,21,,21
+2019,serious,6.6,171,cause,Other Machinery,IISCO,0,,0
+2019,serious,6.6,171,cause,Other Machinery,NLC,0,,0
+2019,serious,6.6,171,cause,Other Machinery,TISCO,1,,1
+2019,serious,6.6,171,cause,Other Machinery,OTHERS,0,,0
+2019,serious,6.6,171,cause,Other Machinery,TOTAL,35,,35
+2019,serious,6.6,171,cause,Explosives,BCCL,0,,0
+2019,serious,6.6,171,cause,Explosives,CCL,0,,0
+2019,serious,6.6,171,cause,Explosives,ECL,0,,0
+2019,serious,6.6,171,cause,Explosives,MCL,0,,0
+2019,serious,6.6,171,cause,Explosives,NCL,0,,0
+2019,serious,6.6,171,cause,Explosives,NEC,0,,0
+2019,serious,6.6,171,cause,Explosives,SECL,1,,1
+2019,serious,6.6,171,cause,Explosives,WCL,1,,1
+2019,serious,6.6,171,cause,Explosives,CIL,2,,2
+2019,serious,6.6,171,cause,Explosives,SCCL,0,,0
+2019,serious,6.6,171,cause,Explosives,IISCO,0,,0
+2019,serious,6.6,171,cause,Explosives,NLC,0,,0
+2019,serious,6.6,171,cause,Explosives,TISCO,0,,0
+2019,serious,6.6,171,cause,Explosives,OTHERS,0,,0
+2019,serious,6.6,171,cause,Explosives,TOTAL,2,,2
+2019,serious,6.6,171,cause,Fall of Persons,BCCL,2,,2
+2019,serious,6.6,171,cause,Fall of Persons,CCL,0,,0
+2019,serious,6.6,171,cause,Fall of Persons,ECL,5,,5
+2019,serious,6.6,171,cause,Fall of Persons,MCL,0,,0
+2019,serious,6.6,171,cause,Fall of Persons,NCL,0,,0
+2019,serious,6.6,171,cause,Fall of Persons,NEC,0,,0
+2019,serious,6.6,171,cause,Fall of Persons,SECL,3,,3
+2019,serious,6.6,171,cause,Fall of Persons,WCL,3,,3
+2019,serious,6.6,171,cause,Fall of Persons,CIL,13,,13
+2019,serious,6.6,171,cause,Fall of Persons,SCCL,38,,38
+2019,serious,6.6,171,cause,Fall of Persons,IISCO,0,,0
+2019,serious,6.6,171,cause,Fall of Persons,NLC,0,,0
+2019,serious,6.6,171,cause,Fall of Persons,TISCO,1,,1
+2019,serious,6.6,171,cause,Fall of Persons,OTHERS,0,,0
+2019,serious,6.6,171,cause,Fall of Persons,TOTAL,52,,52
+2019,serious,6.6,171,cause,Fall of Objects,BCCL,0,,0
+2019,serious,6.6,171,cause,Fall of Objects,CCL,1,,1
+2019,serious,6.6,171,cause,Fall of Objects,ECL,1,,1
+2019,serious,6.6,171,cause,Fall of Objects,MCL,0,,0
+2019,serious,6.6,171,cause,Fall of Objects,NCL,1,,1
+2019,serious,6.6,171,cause,Fall of Objects,NEC,0,,0
+2019,serious,6.6,171,cause,Fall of Objects,SECL,1,,1
+2019,serious,6.6,171,cause,Fall of Objects,WCL,1,,1
+2019,serious,6.6,171,cause,Fall of Objects,CIL,5,,5
+2019,serious,6.6,171,cause,Fall of Objects,SCCL,22,,22
+2019,serious,6.6,171,cause,Fall of Objects,IISCO,0,,0
+2019,serious,6.6,171,cause,Fall of Objects,NLC,0,,0
+2019,serious,6.6,171,cause,Fall of Objects,TISCO,0,,0
+2019,serious,6.6,171,cause,Fall of Objects,OTHERS,0,,0
+2019,serious,6.6,171,cause,Fall of Objects,TOTAL,27,,27
+2019,serious,6.6,171,cause,Other causes,BCCL,1,,1
+2019,serious,6.6,171,cause,Other causes,CCL,0,,0
+2019,serious,6.6,171,cause,Other causes,ECL,2,,6
+2019,serious,6.6,171,cause,Other causes,MCL,1,,1
+2019,serious,6.6,171,cause,Other causes,NCL,1,,1
+2019,serious,6.6,171,cause,Other causes,NEC,0,,0
+2019,serious,6.6,171,cause,Other causes,SECL,3,,3
+2019,serious,6.6,171,cause,Other causes,WCL,3,,3
+2019,serious,6.6,171,cause,Other causes,CIL,11,,15
+2019,serious,6.6,171,cause,Other causes,SCCL,28,,28
+2019,serious,6.6,171,cause,Other causes,IISCO,0,,0
+2019,serious,6.6,171,cause,Other causes,NLC,0,,0
+2019,serious,6.6,171,cause,Other causes,TISCO,0,,0
+2019,serious,6.6,171,cause,Other causes,OTHERS,0,,0
+2019,serious,6.6,171,cause,Other causes,TOTAL,39,,43
+2019,serious,6.6,171,place,Belowground,BCCL,4,,4
+2019,serious,6.6,171,place,Belowground,CCL,1,,1
+2019,serious,6.6,171,place,Belowground,ECL,8,,8
+2019,serious,6.6,171,place,Belowground,MCL,0,,0
+2019,serious,6.6,171,place,Belowground,NCL,0,,0
+2019,serious,6.6,171,place,Belowground,NEC,0,,0
+2019,serious,6.6,171,place,Belowground,SECL,8,,8
+2019,serious,6.6,171,place,Belowground,WCL,4,,5
+2019,serious,6.6,171,place,Belowground,CIL,25,,26
+2019,serious,6.6,171,place,Belowground,SCCL,100,,100
+2019,serious,6.6,171,place,Belowground,IISCO,0,,0
+2019,serious,6.6,171,place,Belowground,NLC,0,,0
+2019,serious,6.6,171,place,Belowground,TISCO,2,,2
+2019,serious,6.6,171,place,Belowground,OTHERS,0,,0
+2019,serious,6.6,171,place,Belowground,TOTAL,127,,128
+2019,serious,6.6,171,place,Opencast,BCCL,0,,0
+2019,serious,6.6,171,place,Opencast,CCL,0,,0
+2019,serious,6.6,171,place,Opencast,ECL,0,,0
+2019,serious,6.6,171,place,Opencast,MCL,2,,2
+2019,serious,6.6,171,place,Opencast,NCL,2,,2
+2019,serious,6.6,171,place,Opencast,NEC,0,,0
+2019,serious,6.6,171,place,Opencast,SECL,4,,4
+2019,serious,6.6,171,place,Opencast,WCL,5,,5
+2019,serious,6.6,171,place,Opencast,CIL,13,,13
+2019,serious,6.6,171,place,Opencast,SCCL,17,,17
+2019,serious,6.6,171,place,Opencast,IISCO,0,,0
+2019,serious,6.6,171,place,Opencast,NLC,0,,0
+2019,serious,6.6,171,place,Opencast,TISCO,0,,0
+2019,serious,6.6,171,place,Opencast,OTHERS,0,,0
+2019,serious,6.6,171,place,Opencast,TOTAL,30,,30
+2019,serious,6.6,171,place,Aboveground,BCCL,0,,0
+2019,serious,6.6,171,place,Aboveground,CCL,0,,0
+2019,serious,6.6,171,place,Aboveground,ECL,3,,7
+2019,serious,6.6,171,place,Aboveground,MCL,0,,0
+2019,serious,6.6,171,place,Aboveground,NCL,0,,0
+2019,serious,6.6,171,place,Aboveground,NEC,0,,0
+2019,serious,6.6,171,place,Aboveground,SECL,2,,2
+2019,serious,6.6,171,place,Aboveground,WCL,5,,5
+2019,serious,6.6,171,place,Aboveground,CIL,10,,14
+2019,serious,6.6,171,place,Aboveground,SCCL,26,,26
+2019,serious,6.6,171,place,Aboveground,IISCO,0,,0
+2019,serious,6.6,171,place,Aboveground,NLC,0,,0
+2019,serious,6.6,171,place,Aboveground,TISCO,0,,0
+2019,serious,6.6,171,place,Aboveground,OTHERS,0,,0
+2019,serious,6.6,171,place,Aboveground,TOTAL,36,,40
+2019,serious,6.6,171,total,TOTAL,BCCL,4,,4
+2019,serious,6.6,171,total,TOTAL,CCL,1,,1
+2019,serious,6.6,171,total,TOTAL,ECL,11,,15
+2019,serious,6.6,171,total,TOTAL,MCL,2,,2
+2019,serious,6.6,171,total,TOTAL,NCL,2,,2
+2019,serious,6.6,171,total,TOTAL,NEC,0,,0
+2019,serious,6.6,171,total,TOTAL,SECL,14,,14
+2019,serious,6.6,171,total,TOTAL,WCL,14,,15
+2019,serious,6.6,171,total,TOTAL,CIL,48,,53
+2019,serious,6.6,171,total,TOTAL,SCCL,143,,143
+2019,serious,6.6,171,total,TOTAL,IISCO,0,,0
+2019,serious,6.6,171,total,TOTAL,NLC,0,,0
+2019,serious,6.6,171,total,TOTAL,TISCO,2,,2
+2019,serious,6.6,171,total,TOTAL,OTHERS,0,,0
+2019,serious,6.6,171,total,TOTAL,TOTAL,193,,198
+2020,fatal,7.5,207,cause,Fall of Roof,BCCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Roof,CCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Roof,ECL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Roof,MCL,1,1,0
+2020,fatal,7.5,207,cause,Fall of Roof,NCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Roof,NEC,0,0,0
+2020,fatal,7.5,207,cause,Fall of Roof,SECL,1,1,0
+2020,fatal,7.5,207,cause,Fall of Roof,WCL,1,1,0
+2020,fatal,7.5,207,cause,Fall of Roof,CIL,3,3,0
+2020,fatal,7.5,207,cause,Fall of Roof,SCCL,1,1,0
+2020,fatal,7.5,207,cause,Fall of Roof,IISCO,0,0,0
+2020,fatal,7.5,207,cause,Fall of Roof,NLC,0,0,0
+2020,fatal,7.5,207,cause,Fall of Roof,TISCO,0,0,0
+2020,fatal,7.5,207,cause,Fall of Roof,OTHERS,0,0,0
+2020,fatal,7.5,207,cause,Fall of Roof,TOTAL,4,4,0
+2020,fatal,7.5,207,cause,Fall of Sides,BCCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Sides,CCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Sides,ECL,3,3,3
+2020,fatal,7.5,207,cause,Fall of Sides,MCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Sides,NCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Sides,NEC,0,0,0
+2020,fatal,7.5,207,cause,Fall of Sides,SECL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Sides,WCL,1,1,0
+2020,fatal,7.5,207,cause,Fall of Sides,CIL,4,4,3
+2020,fatal,7.5,207,cause,Fall of Sides,SCCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Sides,IISCO,0,0,0
+2020,fatal,7.5,207,cause,Fall of Sides,NLC,0,0,0
+2020,fatal,7.5,207,cause,Fall of Sides,TISCO,0,0,0
+2020,fatal,7.5,207,cause,Fall of Sides,OTHERS,0,0,0
+2020,fatal,7.5,207,cause,Fall of Sides,TOTAL,4,4,3
+2020,fatal,7.5,207,cause,Rope Haulage,BCCL,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,CCL,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,ECL,1,1,0
+2020,fatal,7.5,207,cause,Rope Haulage,MCL,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,NCL,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,NEC,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,SECL,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,WCL,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,CIL,1,1,0
+2020,fatal,7.5,207,cause,Rope Haulage,SCCL,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,IISCO,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,NLC,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,TISCO,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,OTHERS,0,0,0
+2020,fatal,7.5,207,cause,Rope Haulage,TOTAL,1,1,0
+2020,fatal,7.5,207,cause,Dumpers,BCCL,2,2,1
+2020,fatal,7.5,207,cause,Dumpers,CCL,0,0,0
+2020,fatal,7.5,207,cause,Dumpers,ECL,0,0,0
+2020,fatal,7.5,207,cause,Dumpers,MCL,1,1,0
+2020,fatal,7.5,207,cause,Dumpers,NCL,2,2,1
+2020,fatal,7.5,207,cause,Dumpers,NEC,0,0,0
+2020,fatal,7.5,207,cause,Dumpers,SECL,0,0,0
+2020,fatal,7.5,207,cause,Dumpers,WCL,0,0,0
+2020,fatal,7.5,207,cause,Dumpers,CIL,5,5,2
+2020,fatal,7.5,207,cause,Dumpers,SCCL,1,1,0
+2020,fatal,7.5,207,cause,Dumpers,IISCO,0,0,0
+2020,fatal,7.5,207,cause,Dumpers,NLC,0,0,0
+2020,fatal,7.5,207,cause,Dumpers,TISCO,0,0,0
+2020,fatal,7.5,207,cause,Dumpers,OTHERS,1,2,0
+2020,fatal,7.5,207,cause,Dumpers,TOTAL,7,8,2
+2020,fatal,7.5,207,cause,Trucks,BCCL,1,1,4
+2020,fatal,7.5,207,cause,Trucks,CCL,0,0,0
+2020,fatal,7.5,207,cause,Trucks,ECL,1,1,3
+2020,fatal,7.5,207,cause,Trucks,MCL,1,1,0
+2020,fatal,7.5,207,cause,Trucks,NCL,0,0,0
+2020,fatal,7.5,207,cause,Trucks,NEC,0,0,0
+2020,fatal,7.5,207,cause,Trucks,SECL,3,3,0
+2020,fatal,7.5,207,cause,Trucks,WCL,1,1,0
+2020,fatal,7.5,207,cause,Trucks,CIL,7,7,7
+2020,fatal,7.5,207,cause,Trucks,SCCL,1,1,0
+2020,fatal,7.5,207,cause,Trucks,IISCO,0,0,0
+2020,fatal,7.5,207,cause,Trucks,NLC,0,0,0
+2020,fatal,7.5,207,cause,Trucks,TISCO,0,0,0
+2020,fatal,7.5,207,cause,Trucks,OTHERS,0,0,0
+2020,fatal,7.5,207,cause,Trucks,TOTAL,8,8,7
+2020,fatal,7.5,207,cause,Other Machinery,BCCL,0,0,0
+2020,fatal,7.5,207,cause,Other Machinery,CCL,1,1,0
+2020,fatal,7.5,207,cause,Other Machinery,ECL,0,0,0
+2020,fatal,7.5,207,cause,Other Machinery,MCL,1,1,0
+2020,fatal,7.5,207,cause,Other Machinery,NCL,0,0,0
+2020,fatal,7.5,207,cause,Other Machinery,NEC,0,0,0
+2020,fatal,7.5,207,cause,Other Machinery,SECL,5,5,0
+2020,fatal,7.5,207,cause,Other Machinery,WCL,1,1,0
+2020,fatal,7.5,207,cause,Other Machinery,CIL,8,8,0
+2020,fatal,7.5,207,cause,Other Machinery,SCCL,0,0,0
+2020,fatal,7.5,207,cause,Other Machinery,IISCO,0,0,0
+2020,fatal,7.5,207,cause,Other Machinery,NLC,0,0,0
+2020,fatal,7.5,207,cause,Other Machinery,TISCO,0,0,0
+2020,fatal,7.5,207,cause,Other Machinery,OTHERS,0,0,0
+2020,fatal,7.5,207,cause,Other Machinery,TOTAL,8,8,0
+2020,fatal,7.5,207,cause,Explosives,BCCL,0,0,0
+2020,fatal,7.5,207,cause,Explosives,CCL,0,0,0
+2020,fatal,7.5,207,cause,Explosives,ECL,0,0,0
+2020,fatal,7.5,207,cause,Explosives,MCL,0,0,0
+2020,fatal,7.5,207,cause,Explosives,NCL,0,0,0
+2020,fatal,7.5,207,cause,Explosives,NEC,0,0,0
+2020,fatal,7.5,207,cause,Explosives,SECL,1,1,0
+2020,fatal,7.5,207,cause,Explosives,WCL,0,0,0
+2020,fatal,7.5,207,cause,Explosives,CIL,1,1,0
+2020,fatal,7.5,207,cause,Explosives,SCCL,2,5,6
+2020,fatal,7.5,207,cause,Explosives,IISCO,0,0,0
+2020,fatal,7.5,207,cause,Explosives,NLC,0,0,0
+2020,fatal,7.5,207,cause,Explosives,TISCO,0,0,0
+2020,fatal,7.5,207,cause,Explosives,OTHERS,0,0,0
+2020,fatal,7.5,207,cause,Explosives,TOTAL,3,6,6
+2020,fatal,7.5,207,cause,Fall of Persons,BCCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Persons,CCL,1,1,0
+2020,fatal,7.5,207,cause,Fall of Persons,ECL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Persons,MCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Persons,NCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Persons,NEC,0,0,0
+2020,fatal,7.5,207,cause,Fall of Persons,SECL,1,1,0
+2020,fatal,7.5,207,cause,Fall of Persons,WCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Persons,CIL,2,2,0
+2020,fatal,7.5,207,cause,Fall of Persons,SCCL,2,2,0
+2020,fatal,7.5,207,cause,Fall of Persons,IISCO,1,1,0
+2020,fatal,7.5,207,cause,Fall of Persons,NLC,0,0,0
+2020,fatal,7.5,207,cause,Fall of Persons,TISCO,0,0,0
+2020,fatal,7.5,207,cause,Fall of Persons,OTHERS,0,0,0
+2020,fatal,7.5,207,cause,Fall of Persons,TOTAL,5,5,0
+2020,fatal,7.5,207,cause,Fall of Objects,BCCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,CCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,ECL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,MCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,NCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,NEC,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,SECL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,WCL,1,1,0
+2020,fatal,7.5,207,cause,Fall of Objects,CIL,1,1,0
+2020,fatal,7.5,207,cause,Fall of Objects,SCCL,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,IISCO,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,NLC,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,TISCO,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,OTHERS,0,0,0
+2020,fatal,7.5,207,cause,Fall of Objects,TOTAL,1,1,0
+2020,fatal,7.5,207,cause,Other causes,BCCL,1,1,0
+2020,fatal,7.5,207,cause,Other causes,CCL,0,0,0
+2020,fatal,7.5,207,cause,Other causes,ECL,2,3,0
+2020,fatal,7.5,207,cause,Other causes,MCL,1,1,0
+2020,fatal,7.5,207,cause,Other causes,NCL,0,0,0
+2020,fatal,7.5,207,cause,Other causes,NEC,0,0,0
+2020,fatal,7.5,207,cause,Other causes,SECL,1,1,0
+2020,fatal,7.5,207,cause,Other causes,WCL,0,0,0
+2020,fatal,7.5,207,cause,Other causes,CIL,5,6,0
+2020,fatal,7.5,207,cause,Other causes,SCCL,2,2,0
+2020,fatal,7.5,207,cause,Other causes,IISCO,0,0,0
+2020,fatal,7.5,207,cause,Other causes,NLC,0,0,0
+2020,fatal,7.5,207,cause,Other causes,TISCO,0,0,0
+2020,fatal,7.5,207,cause,Other causes,OTHERS,0,0,0
+2020,fatal,7.5,207,cause,Other causes,TOTAL,7,8,0
+2020,fatal,7.5,207,place,Belowground,BCCL,0,0,0
+2020,fatal,7.5,207,place,Belowground,CCL,0,0,0
+2020,fatal,7.5,207,place,Belowground,ECL,5,6,3
+2020,fatal,7.5,207,place,Belowground,MCL,1,1,0
+2020,fatal,7.5,207,place,Belowground,NCL,0,0,0
+2020,fatal,7.5,207,place,Belowground,NEC,0,0,0
+2020,fatal,7.5,207,place,Belowground,SECL,3,3,0
+2020,fatal,7.5,207,place,Belowground,WCL,2,2,0
+2020,fatal,7.5,207,place,Belowground,CIL,11,12,3
+2020,fatal,7.5,207,place,Belowground,SCCL,3,3,3
+2020,fatal,7.5,207,place,Belowground,IISCO,1,1,0
+2020,fatal,7.5,207,place,Belowground,NLC,0,0,0
+2020,fatal,7.5,207,place,Belowground,TISCO,0,0,0
+2020,fatal,7.5,207,place,Belowground,OTHERS,0,0,0
+2020,fatal,7.5,207,place,Belowground,TOTAL,15,16,6
+2020,fatal,7.5,207,place,Opencast,BCCL,3,3,5
+2020,fatal,7.5,207,place,Opencast,CCL,2,2,0
+2020,fatal,7.5,207,place,Opencast,ECL,1,1,3
+2020,fatal,7.5,207,place,Opencast,MCL,3,3,0
+2020,fatal,7.5,207,place,Opencast,NCL,2,2,1
+2020,fatal,7.5,207,place,Opencast,NEC,0,0,0
+2020,fatal,7.5,207,place,Opencast,SECL,6,6,0
+2020,fatal,7.5,207,place,Opencast,WCL,2,2,0
+2020,fatal,7.5,207,place,Opencast,CIL,19,19,9
+2020,fatal,7.5,207,place,Opencast,SCCL,4,7,3
+2020,fatal,7.5,207,place,Opencast,IISCO,0,0,0
+2020,fatal,7.5,207,place,Opencast,NLC,0,0,0
+2020,fatal,7.5,207,place,Opencast,TISCO,0,0,0
+2020,fatal,7.5,207,place,Opencast,OTHERS,1,2,0
+2020,fatal,7.5,207,place,Opencast,TOTAL,24,28,12
+2020,fatal,7.5,207,place,Aboveground,BCCL,1,1,0
+2020,fatal,7.5,207,place,Aboveground,CCL,0,0,0
+2020,fatal,7.5,207,place,Aboveground,ECL,1,1,0
+2020,fatal,7.5,207,place,Aboveground,MCL,1,1,0
+2020,fatal,7.5,207,place,Aboveground,NCL,0,0,0
+2020,fatal,7.5,207,place,Aboveground,NEC,0,0,0
+2020,fatal,7.5,207,place,Aboveground,SECL,3,3,0
+2020,fatal,7.5,207,place,Aboveground,WCL,1,1,0
+2020,fatal,7.5,207,place,Aboveground,CIL,7,7,0
+2020,fatal,7.5,207,place,Aboveground,SCCL,2,2,0
+2020,fatal,7.5,207,place,Aboveground,IISCO,0,0,0
+2020,fatal,7.5,207,place,Aboveground,NLC,0,0,0
+2020,fatal,7.5,207,place,Aboveground,TISCO,0,0,0
+2020,fatal,7.5,207,place,Aboveground,OTHERS,0,0,0
+2020,fatal,7.5,207,place,Aboveground,TOTAL,9,9,0
+2020,fatal,7.5,207,total,TOTAL,BCCL,4,4,5
+2020,fatal,7.5,207,total,TOTAL,CCL,2,2,0
+2020,fatal,7.5,207,total,TOTAL,ECL,7,8,6
+2020,fatal,7.5,207,total,TOTAL,MCL,5,5,0
+2020,fatal,7.5,207,total,TOTAL,NCL,2,2,1
+2020,fatal,7.5,207,total,TOTAL,NEC,0,0,0
+2020,fatal,7.5,207,total,TOTAL,SECL,12,12,0
+2020,fatal,7.5,207,total,TOTAL,WCL,5,5,0
+2020,fatal,7.5,207,total,TOTAL,CIL,37,38,12
+2020,fatal,7.5,207,total,TOTAL,SCCL,9,12,6
+2020,fatal,7.5,207,total,TOTAL,IISCO,1,1,0
+2020,fatal,7.5,207,total,TOTAL,NLC,0,0,0
+2020,fatal,7.5,207,total,TOTAL,TISCO,0,0,0
+2020,fatal,7.5,207,total,TOTAL,OTHERS,1,2,0
+2020,fatal,7.5,207,total,TOTAL,TOTAL,48,53,18
+2020,serious,7.6,208,cause,Fall of Roof,BCCL,1,,1
+2020,serious,7.6,208,cause,Fall of Roof,CCL,0,,0
+2020,serious,7.6,208,cause,Fall of Roof,ECL,1,,1
+2020,serious,7.6,208,cause,Fall of Roof,MCL,0,,0
+2020,serious,7.6,208,cause,Fall of Roof,NCL,0,,0
+2020,serious,7.6,208,cause,Fall of Roof,NEC,0,,0
+2020,serious,7.6,208,cause,Fall of Roof,SECL,1,,1
+2020,serious,7.6,208,cause,Fall of Roof,WCL,0,,0
+2020,serious,7.6,208,cause,Fall of Roof,CIL,3,,3
+2020,serious,7.6,208,cause,Fall of Roof,SCCL,2,,3
+2020,serious,7.6,208,cause,Fall of Roof,IISCO,0,,0
+2020,serious,7.6,208,cause,Fall of Roof,NLC,0,,0
+2020,serious,7.6,208,cause,Fall of Roof,TISCO,0,,0
+2020,serious,7.6,208,cause,Fall of Roof,OTHERS,0,,0
+2020,serious,7.6,208,cause,Fall of Roof,TOTAL,5,,6
+2020,serious,7.6,208,cause,Fall of Sides,BCCL,0,,0
+2020,serious,7.6,208,cause,Fall of Sides,CCL,0,,0
+2020,serious,7.6,208,cause,Fall of Sides,ECL,0,,0
+2020,serious,7.6,208,cause,Fall of Sides,MCL,0,,0
+2020,serious,7.6,208,cause,Fall of Sides,NCL,0,,0
+2020,serious,7.6,208,cause,Fall of Sides,NEC,0,,0
+2020,serious,7.6,208,cause,Fall of Sides,SECL,1,,1
+2020,serious,7.6,208,cause,Fall of Sides,WCL,0,,0
+2020,serious,7.6,208,cause,Fall of Sides,CIL,1,,1
+2020,serious,7.6,208,cause,Fall of Sides,SCCL,1,,1
+2020,serious,7.6,208,cause,Fall of Sides,IISCO,0,,0
+2020,serious,7.6,208,cause,Fall of Sides,NLC,0,,0
+2020,serious,7.6,208,cause,Fall of Sides,TISCO,0,,0
+2020,serious,7.6,208,cause,Fall of Sides,OTHERS,0,,0
+2020,serious,7.6,208,cause,Fall of Sides,TOTAL,2,,2
+2020,serious,7.6,208,cause,Rope Haulage,BCCL,0,,0
+2020,serious,7.6,208,cause,Rope Haulage,CCL,0,,0
+2020,serious,7.6,208,cause,Rope Haulage,ECL,1,,1
+2020,serious,7.6,208,cause,Rope Haulage,MCL,0,,0
+2020,serious,7.6,208,cause,Rope Haulage,NCL,0,,0
+2020,serious,7.6,208,cause,Rope Haulage,NEC,0,,0
+2020,serious,7.6,208,cause,Rope Haulage,SECL,0,,0
+2020,serious,7.6,208,cause,Rope Haulage,WCL,1,,1
+2020,serious,7.6,208,cause,Rope Haulage,CIL,2,,2
+2020,serious,7.6,208,cause,Rope Haulage,SCCL,12,,12
+2020,serious,7.6,208,cause,Rope Haulage,IISCO,0,,0
+2020,serious,7.6,208,cause,Rope Haulage,NLC,0,,0
+2020,serious,7.6,208,cause,Rope Haulage,TISCO,0,,0
+2020,serious,7.6,208,cause,Rope Haulage,OTHERS,0,,0
+2020,serious,7.6,208,cause,Rope Haulage,TOTAL,14,,14
+2020,serious,7.6,208,cause,Dumpers,BCCL,0,,0
+2020,serious,7.6,208,cause,Dumpers,CCL,0,,0
+2020,serious,7.6,208,cause,Dumpers,ECL,0,,0
+2020,serious,7.6,208,cause,Dumpers,MCL,1,,1
+2020,serious,7.6,208,cause,Dumpers,NCL,2,,2
+2020,serious,7.6,208,cause,Dumpers,NEC,0,,0
+2020,serious,7.6,208,cause,Dumpers,SECL,0,,0
+2020,serious,7.6,208,cause,Dumpers,WCL,0,,0
+2020,serious,7.6,208,cause,Dumpers,CIL,3,,3
+2020,serious,7.6,208,cause,Dumpers,SCCL,1,,1
+2020,serious,7.6,208,cause,Dumpers,IISCO,0,,0
+2020,serious,7.6,208,cause,Dumpers,NLC,0,,0
+2020,serious,7.6,208,cause,Dumpers,TISCO,0,,0
+2020,serious,7.6,208,cause,Dumpers,OTHERS,0,,0
+2020,serious,7.6,208,cause,Dumpers,TOTAL,4,,4
+2020,serious,7.6,208,cause,Trucks,BCCL,0,,0
+2020,serious,7.6,208,cause,Trucks,CCL,0,,0
+2020,serious,7.6,208,cause,Trucks,ECL,0,,0
+2020,serious,7.6,208,cause,Trucks,MCL,0,,0
+2020,serious,7.6,208,cause,Trucks,NCL,0,,0
+2020,serious,7.6,208,cause,Trucks,NEC,0,,0
+2020,serious,7.6,208,cause,Trucks,SECL,1,,1
+2020,serious,7.6,208,cause,Trucks,WCL,0,,0
+2020,serious,7.6,208,cause,Trucks,CIL,1,,1
+2020,serious,7.6,208,cause,Trucks,SCCL,0,,0
+2020,serious,7.6,208,cause,Trucks,IISCO,0,,0
+2020,serious,7.6,208,cause,Trucks,NLC,0,,0
+2020,serious,7.6,208,cause,Trucks,TISCO,0,,0
+2020,serious,7.6,208,cause,Trucks,OTHERS,1,,1
+2020,serious,7.6,208,cause,Trucks,TOTAL,2,,2
+2020,serious,7.6,208,cause,Other Machinery,BCCL,1,,1
+2020,serious,7.6,208,cause,Other Machinery,CCL,0,,0
+2020,serious,7.6,208,cause,Other Machinery,ECL,0,,0
+2020,serious,7.6,208,cause,Other Machinery,MCL,0,,0
+2020,serious,7.6,208,cause,Other Machinery,NCL,0,,0
+2020,serious,7.6,208,cause,Other Machinery,NEC,0,,0
+2020,serious,7.6,208,cause,Other Machinery,SECL,0,,0
+2020,serious,7.6,208,cause,Other Machinery,WCL,2,,2
+2020,serious,7.6,208,cause,Other Machinery,CIL,3,,3
+2020,serious,7.6,208,cause,Other Machinery,SCCL,8,,8
+2020,serious,7.6,208,cause,Other Machinery,IISCO,0,,0
+2020,serious,7.6,208,cause,Other Machinery,NLC,0,,0
+2020,serious,7.6,208,cause,Other Machinery,TISCO,1,,1
+2020,serious,7.6,208,cause,Other Machinery,OTHERS,0,,0
+2020,serious,7.6,208,cause,Other Machinery,TOTAL,12,,12
+2020,serious,7.6,208,cause,Explosives,BCCL,0,,0
+2020,serious,7.6,208,cause,Explosives,CCL,0,,0
+2020,serious,7.6,208,cause,Explosives,ECL,0,,0
+2020,serious,7.6,208,cause,Explosives,MCL,1,,1
+2020,serious,7.6,208,cause,Explosives,NCL,0,,0
+2020,serious,7.6,208,cause,Explosives,NEC,0,,0
+2020,serious,7.6,208,cause,Explosives,SECL,0,,0
+2020,serious,7.6,208,cause,Explosives,WCL,0,,0
+2020,serious,7.6,208,cause,Explosives,CIL,1,,1
+2020,serious,7.6,208,cause,Explosives,SCCL,0,,0
+2020,serious,7.6,208,cause,Explosives,IISCO,0,,0
+2020,serious,7.6,208,cause,Explosives,NLC,0,,0
+2020,serious,7.6,208,cause,Explosives,TISCO,0,,0
+2020,serious,7.6,208,cause,Explosives,OTHERS,0,,0
+2020,serious,7.6,208,cause,Explosives,TOTAL,1,,1
+2020,serious,7.6,208,cause,Fall of Persons,BCCL,2,,2
+2020,serious,7.6,208,cause,Fall of Persons,CCL,1,,1
+2020,serious,7.6,208,cause,Fall of Persons,ECL,3,,3
+2020,serious,7.6,208,cause,Fall of Persons,MCL,0,,0
+2020,serious,7.6,208,cause,Fall of Persons,NCL,1,,2
+2020,serious,7.6,208,cause,Fall of Persons,NEC,0,,0
+2020,serious,7.6,208,cause,Fall of Persons,SECL,2,,2
+2020,serious,7.6,208,cause,Fall of Persons,WCL,1,,1
+2020,serious,7.6,208,cause,Fall of Persons,CIL,10,,11
+2020,serious,7.6,208,cause,Fall of Persons,SCCL,30,,30
+2020,serious,7.6,208,cause,Fall of Persons,IISCO,0,,0
+2020,serious,7.6,208,cause,Fall of Persons,NLC,0,,0
+2020,serious,7.6,208,cause,Fall of Persons,TISCO,2,,2
+2020,serious,7.6,208,cause,Fall of Persons,OTHERS,0,,0
+2020,serious,7.6,208,cause,Fall of Persons,TOTAL,42,,43
+2020,serious,7.6,208,cause,Fall of Objects,BCCL,0,,0
+2020,serious,7.6,208,cause,Fall of Objects,CCL,0,,0
+2020,serious,7.6,208,cause,Fall of Objects,ECL,0,,0
+2020,serious,7.6,208,cause,Fall of Objects,MCL,0,,0
+2020,serious,7.6,208,cause,Fall of Objects,NCL,1,,1
+2020,serious,7.6,208,cause,Fall of Objects,NEC,0,,0
+2020,serious,7.6,208,cause,Fall of Objects,SECL,0,,0
+2020,serious,7.6,208,cause,Fall of Objects,WCL,0,,0
+2020,serious,7.6,208,cause,Fall of Objects,CIL,1,,1
+2020,serious,7.6,208,cause,Fall of Objects,SCCL,11,,11
+2020,serious,7.6,208,cause,Fall of Objects,IISCO,0,,0
+2020,serious,7.6,208,cause,Fall of Objects,NLC,0,,0
+2020,serious,7.6,208,cause,Fall of Objects,TISCO,1,,1
+2020,serious,7.6,208,cause,Fall of Objects,OTHERS,0,,0
+2020,serious,7.6,208,cause,Fall of Objects,TOTAL,13,,13
+2020,serious,7.6,208,cause,Other causes,BCCL,1,,1
+2020,serious,7.6,208,cause,Other causes,CCL,0,,0
+2020,serious,7.6,208,cause,Other causes,ECL,3,,3
+2020,serious,7.6,208,cause,Other causes,MCL,0,,0
+2020,serious,7.6,208,cause,Other causes,NCL,1,,2
+2020,serious,7.6,208,cause,Other causes,NEC,0,,0
+2020,serious,7.6,208,cause,Other causes,SECL,2,,2
+2020,serious,7.6,208,cause,Other causes,WCL,0,,0
+2020,serious,7.6,208,cause,Other causes,CIL,7,,8
+2020,serious,7.6,208,cause,Other causes,SCCL,14,,14
+2020,serious,7.6,208,cause,Other causes,IISCO,1,,1
+2020,serious,7.6,208,cause,Other causes,NLC,0,,0
+2020,serious,7.6,208,cause,Other causes,TISCO,0,,0
+2020,serious,7.6,208,cause,Other causes,OTHERS,0,,0
+2020,serious,7.6,208,cause,Other causes,TOTAL,22,,23
+2020,serious,7.6,208,place,Belowground,BCCL,1,,1
+2020,serious,7.6,208,place,Belowground,CCL,0,,0
+2020,serious,7.6,208,place,Belowground,ECL,6,,6
+2020,serious,7.6,208,place,Belowground,MCL,1,,1
+2020,serious,7.6,208,place,Belowground,NCL,0,,0
+2020,serious,7.6,208,place,Belowground,NEC,0,,0
+2020,serious,7.6,208,place,Belowground,SECL,2,,2
+2020,serious,7.6,208,place,Belowground,WCL,0,,0
+2020,serious,7.6,208,place,Belowground,CIL,10,,10
+2020,serious,7.6,208,place,Belowground,SCCL,53,,54
+2020,serious,7.6,208,place,Belowground,IISCO,1,,1
+2020,serious,7.6,208,place,Belowground,NLC,0,,0
+2020,serious,7.6,208,place,Belowground,TISCO,4,,4
+2020,serious,7.6,208,place,Belowground,OTHERS,0,,0
+2020,serious,7.6,208,place,Belowground,TOTAL,68,,69
+2020,serious,7.6,208,place,Opencast,BCCL,1,,1
+2020,serious,7.6,208,place,Opencast,CCL,1,,1
+2020,serious,7.6,208,place,Opencast,ECL,1,,1
+2020,serious,7.6,208,place,Opencast,MCL,1,,1
+2020,serious,7.6,208,place,Opencast,NCL,4,,5
+2020,serious,7.6,208,place,Opencast,NEC,0,,0
+2020,serious,7.6,208,place,Opencast,SECL,3,,3
+2020,serious,7.6,208,place,Opencast,WCL,1,,1
+2020,serious,7.6,208,place,Opencast,CIL,12,,13
+2020,serious,7.6,208,place,Opencast,SCCL,8,,8
+2020,serious,7.6,208,place,Opencast,IISCO,0,,0
+2020,serious,7.6,208,place,Opencast,NLC,0,,0
+2020,serious,7.6,208,place,Opencast,TISCO,0,,0
+2020,serious,7.6,208,place,Opencast,OTHERS,1,,1
+2020,serious,7.6,208,place,Opencast,TOTAL,21,,22
+2020,serious,7.6,208,place,Aboveground,BCCL,3,,3
+2020,serious,7.6,208,place,Aboveground,CCL,0,,0
+2020,serious,7.6,208,place,Aboveground,ECL,1,,1
+2020,serious,7.6,208,place,Aboveground,MCL,0,,0
+2020,serious,7.6,208,place,Aboveground,NCL,1,,2
+2020,serious,7.6,208,place,Aboveground,NEC,0,,0
+2020,serious,7.6,208,place,Aboveground,SECL,2,,2
+2020,serious,7.6,208,place,Aboveground,WCL,3,,3
+2020,serious,7.6,208,place,Aboveground,CIL,10,,11
+2020,serious,7.6,208,place,Aboveground,SCCL,18,,18
+2020,serious,7.6,208,place,Aboveground,IISCO,0,,0
+2020,serious,7.6,208,place,Aboveground,NLC,0,,0
+2020,serious,7.6,208,place,Aboveground,TISCO,0,,0
+2020,serious,7.6,208,place,Aboveground,OTHERS,0,,0
+2020,serious,7.6,208,place,Aboveground,TOTAL,28,,29
+2020,serious,7.6,208,total,TOTAL,BCCL,5,,5
+2020,serious,7.6,208,total,TOTAL,CCL,1,,1
+2020,serious,7.6,208,total,TOTAL,ECL,8,,8
+2020,serious,7.6,208,total,TOTAL,MCL,2,,2
+2020,serious,7.6,208,total,TOTAL,NCL,5,,7
+2020,serious,7.6,208,total,TOTAL,NEC,0,,0
+2020,serious,7.6,208,total,TOTAL,SECL,7,,7
+2020,serious,7.6,208,total,TOTAL,WCL,4,,4
+2020,serious,7.6,208,total,TOTAL,CIL,32,,34
+2020,serious,7.6,208,total,TOTAL,SCCL,79,,80
+2020,serious,7.6,208,total,TOTAL,IISCO,1,,1
+2020,serious,7.6,208,total,TOTAL,NLC,0,,0
+2020,serious,7.6,208,total,TOTAL,TISCO,4,,4
+2020,serious,7.6,208,total,TOTAL,OTHERS,1,,1
+2020,serious,7.6,208,total,TOTAL,TOTAL,117,,120
+2021,fatal,8.5,244,cause,Fall of Roof,BCCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Roof,CCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Roof,ECL,2,2,0
+2021,fatal,8.5,244,cause,Fall of Roof,MCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Roof,NCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Roof,NEC,0,0,0
+2021,fatal,8.5,244,cause,Fall of Roof,SECL,1,1,0
+2021,fatal,8.5,244,cause,Fall of Roof,WCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Roof,CIL,3,3,0
+2021,fatal,8.5,244,cause,Fall of Roof,SCCL,2,6,1
+2021,fatal,8.5,244,cause,Fall of Roof,IISCO,0,0,0
+2021,fatal,8.5,244,cause,Fall of Roof,NLC,0,0,0
+2021,fatal,8.5,244,cause,Fall of Roof,TISCO,0,0,0
+2021,fatal,8.5,244,cause,Fall of Roof,OTHERS,1,1,0
+2021,fatal,8.5,244,cause,Fall of Roof,TOTAL,6,10,1
+2021,fatal,8.5,244,cause,Fall of Sides,BCCL,2,3,1
+2021,fatal,8.5,244,cause,Fall of Sides,CCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Sides,ECL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Sides,MCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Sides,NCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Sides,NEC,0,0,0
+2021,fatal,8.5,244,cause,Fall of Sides,SECL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Sides,WCL,1,1,0
+2021,fatal,8.5,244,cause,Fall of Sides,CIL,3,4,1
+2021,fatal,8.5,244,cause,Fall of Sides,SCCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Sides,IISCO,0,0,0
+2021,fatal,8.5,244,cause,Fall of Sides,NLC,0,0,0
+2021,fatal,8.5,244,cause,Fall of Sides,TISCO,0,0,0
+2021,fatal,8.5,244,cause,Fall of Sides,OTHERS,0,0,0
+2021,fatal,8.5,244,cause,Fall of Sides,TOTAL,3,4,1
+2021,fatal,8.5,244,cause,Rope Haulage,BCCL,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,CCL,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,ECL,1,1,0
+2021,fatal,8.5,244,cause,Rope Haulage,MCL,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,NCL,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,NEC,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,SECL,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,WCL,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,CIL,1,1,0
+2021,fatal,8.5,244,cause,Rope Haulage,SCCL,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,IISCO,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,NLC,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,TISCO,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,OTHERS,0,0,0
+2021,fatal,8.5,244,cause,Rope Haulage,TOTAL,1,1,0
+2021,fatal,8.5,244,cause,Dumpers,BCCL,0,0,0
+2021,fatal,8.5,244,cause,Dumpers,CCL,0,0,0
+2021,fatal,8.5,244,cause,Dumpers,ECL,1,2,0
+2021,fatal,8.5,244,cause,Dumpers,MCL,0,0,0
+2021,fatal,8.5,244,cause,Dumpers,NCL,1,1,0
+2021,fatal,8.5,244,cause,Dumpers,NEC,0,0,0
+2021,fatal,8.5,244,cause,Dumpers,SECL,0,0,0
+2021,fatal,8.5,244,cause,Dumpers,WCL,1,1,0
+2021,fatal,8.5,244,cause,Dumpers,CIL,3,4,0
+2021,fatal,8.5,244,cause,Dumpers,SCCL,0,0,0
+2021,fatal,8.5,244,cause,Dumpers,IISCO,0,0,0
+2021,fatal,8.5,244,cause,Dumpers,NLC,0,0,0
+2021,fatal,8.5,244,cause,Dumpers,TISCO,0,0,0
+2021,fatal,8.5,244,cause,Dumpers,OTHERS,1,1,0
+2021,fatal,8.5,244,cause,Dumpers,TOTAL,4,5,0
+2021,fatal,8.5,244,cause,Trucks,BCCL,1,1,0
+2021,fatal,8.5,244,cause,Trucks,CCL,0,0,0
+2021,fatal,8.5,244,cause,Trucks,ECL,2,2,0
+2021,fatal,8.5,244,cause,Trucks,MCL,0,0,0
+2021,fatal,8.5,244,cause,Trucks,NCL,2,2,0
+2021,fatal,8.5,244,cause,Trucks,NEC,0,0,0
+2021,fatal,8.5,244,cause,Trucks,SECL,0,0,0
+2021,fatal,8.5,244,cause,Trucks,WCL,0,0,0
+2021,fatal,8.5,244,cause,Trucks,CIL,5,5,0
+2021,fatal,8.5,244,cause,Trucks,SCCL,2,4,0
+2021,fatal,8.5,244,cause,Trucks,IISCO,0,0,0
+2021,fatal,8.5,244,cause,Trucks,NLC,0,0,0
+2021,fatal,8.5,244,cause,Trucks,TISCO,0,0,0
+2021,fatal,8.5,244,cause,Trucks,OTHERS,0,0,0
+2021,fatal,8.5,244,cause,Trucks,TOTAL,7,9,0
+2021,fatal,8.5,244,cause,Other Machinery,BCCL,0,0,0
+2021,fatal,8.5,244,cause,Other Machinery,CCL,0,0,0
+2021,fatal,8.5,244,cause,Other Machinery,ECL,0,0,0
+2021,fatal,8.5,244,cause,Other Machinery,MCL,1,1,0
+2021,fatal,8.5,244,cause,Other Machinery,NCL,0,0,0
+2021,fatal,8.5,244,cause,Other Machinery,NEC,0,0,0
+2021,fatal,8.5,244,cause,Other Machinery,SECL,1,1,0
+2021,fatal,8.5,244,cause,Other Machinery,WCL,2,2,0
+2021,fatal,8.5,244,cause,Other Machinery,CIL,4,4,0
+2021,fatal,8.5,244,cause,Other Machinery,SCCL,0,0,0
+2021,fatal,8.5,244,cause,Other Machinery,IISCO,0,0,0
+2021,fatal,8.5,244,cause,Other Machinery,NLC,0,0,0
+2021,fatal,8.5,244,cause,Other Machinery,TISCO,1,1,0
+2021,fatal,8.5,244,cause,Other Machinery,OTHERS,1,1,0
+2021,fatal,8.5,244,cause,Other Machinery,TOTAL,6,6,0
+2021,fatal,8.5,244,cause,Explosives,BCCL,0,0,0
+2021,fatal,8.5,244,cause,Explosives,CCL,1,1,0
+2021,fatal,8.5,244,cause,Explosives,ECL,0,0,0
+2021,fatal,8.5,244,cause,Explosives,MCL,0,0,0
+2021,fatal,8.5,244,cause,Explosives,NCL,0,0,0
+2021,fatal,8.5,244,cause,Explosives,NEC,0,0,0
+2021,fatal,8.5,244,cause,Explosives,SECL,1,1,0
+2021,fatal,8.5,244,cause,Explosives,WCL,0,0,0
+2021,fatal,8.5,244,cause,Explosives,CIL,2,2,0
+2021,fatal,8.5,244,cause,Explosives,SCCL,0,0,0
+2021,fatal,8.5,244,cause,Explosives,IISCO,0,0,0
+2021,fatal,8.5,244,cause,Explosives,NLC,0,0,0
+2021,fatal,8.5,244,cause,Explosives,TISCO,0,0,0
+2021,fatal,8.5,244,cause,Explosives,OTHERS,0,0,0
+2021,fatal,8.5,244,cause,Explosives,TOTAL,2,2,0
+2021,fatal,8.5,244,cause,Fall of Persons,BCCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Persons,CCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Persons,ECL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Persons,MCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Persons,NCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Persons,NEC,0,0,0
+2021,fatal,8.5,244,cause,Fall of Persons,SECL,3,3,0
+2021,fatal,8.5,244,cause,Fall of Persons,WCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Persons,CIL,3,3,0
+2021,fatal,8.5,244,cause,Fall of Persons,SCCL,1,1,0
+2021,fatal,8.5,244,cause,Fall of Persons,IISCO,0,0,0
+2021,fatal,8.5,244,cause,Fall of Persons,NLC,0,0,0
+2021,fatal,8.5,244,cause,Fall of Persons,TISCO,0,0,0
+2021,fatal,8.5,244,cause,Fall of Persons,OTHERS,0,0,0
+2021,fatal,8.5,244,cause,Fall of Persons,TOTAL,4,4,0
+2021,fatal,8.5,244,cause,Fall of Objects,BCCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Objects,CCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Objects,ECL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Objects,MCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Objects,NCL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Objects,NEC,0,0,0
+2021,fatal,8.5,244,cause,Fall of Objects,SECL,0,0,0
+2021,fatal,8.5,244,cause,Fall of Objects,WCL,1,1,0
+2021,fatal,8.5,244,cause,Fall of Objects,CIL,1,1,0
+2021,fatal,8.5,244,cause,Fall of Objects,SCCL,1,1,0
+2021,fatal,8.5,244,cause,Fall of Objects,IISCO,0,0,0
+2021,fatal,8.5,244,cause,Fall of Objects,NLC,0,0,0
+2021,fatal,8.5,244,cause,Fall of Objects,TISCO,0,0,0
+2021,fatal,8.5,244,cause,Fall of Objects,OTHERS,0,0,0
+2021,fatal,8.5,244,cause,Fall of Objects,TOTAL,2,2,0
+2021,fatal,8.5,244,cause,Other causes,BCCL,0,0,0
+2021,fatal,8.5,244,cause,Other causes,CCL,1,1,0
+2021,fatal,8.5,244,cause,Other causes,ECL,3,3,0
+2021,fatal,8.5,244,cause,Other causes,MCL,1,1,0
+2021,fatal,8.5,244,cause,Other causes,NCL,0,0,0
+2021,fatal,8.5,244,cause,Other causes,NEC,0,0,0
+2021,fatal,8.5,244,cause,Other causes,SECL,1,1,0
+2021,fatal,8.5,244,cause,Other causes,WCL,1,1,0
+2021,fatal,8.5,244,cause,Other causes,CIL,7,7,0
+2021,fatal,8.5,244,cause,Other causes,SCCL,1,1,0
+2021,fatal,8.5,244,cause,Other causes,IISCO,0,0,0
+2021,fatal,8.5,244,cause,Other causes,NLC,0,0,0
+2021,fatal,8.5,244,cause,Other causes,TISCO,0,0,0
+2021,fatal,8.5,244,cause,Other causes,OTHERS,0,0,0
+2021,fatal,8.5,244,cause,Other causes,TOTAL,8,8,0
+2021,fatal,8.5,244,place,Belowground,BCCL,1,2,0
+2021,fatal,8.5,244,place,Belowground,CCL,0,0,0
+2021,fatal,8.5,244,place,Belowground,ECL,6,6,0
+2021,fatal,8.5,244,place,Belowground,MCL,0,0,0
+2021,fatal,8.5,244,place,Belowground,NCL,0,0,0
+2021,fatal,8.5,244,place,Belowground,NEC,0,0,0
+2021,fatal,8.5,244,place,Belowground,SECL,5,5,0
+2021,fatal,8.5,244,place,Belowground,WCL,1,1,0
+2021,fatal,8.5,244,place,Belowground,CIL,13,14,0
+2021,fatal,8.5,244,place,Belowground,SCCL,2,6,1
+2021,fatal,8.5,244,place,Belowground,IISCO,0,0,0
+2021,fatal,8.5,244,place,Belowground,NLC,0,0,0
+2021,fatal,8.5,244,place,Belowground,TISCO,0,0,0
+2021,fatal,8.5,244,place,Belowground,OTHERS,1,1,0
+2021,fatal,8.5,244,place,Belowground,TOTAL,16,21,1
+2021,fatal,8.5,244,place,Opencast,BCCL,2,2,1
+2021,fatal,8.5,244,place,Opencast,CCL,1,1,0
+2021,fatal,8.5,244,place,Opencast,ECL,2,2,0
+2021,fatal,8.5,244,place,Opencast,MCL,1,1,0
+2021,fatal,8.5,244,place,Opencast,NCL,3,3,0
+2021,fatal,8.5,244,place,Opencast,NEC,0,0,0
+2021,fatal,8.5,244,place,Opencast,SECL,2,2,0
+2021,fatal,8.5,244,place,Opencast,WCL,4,4,0
+2021,fatal,8.5,244,place,Opencast,CIL,15,15,1
+2021,fatal,8.5,244,place,Opencast,SCCL,4,6,0
+2021,fatal,8.5,244,place,Opencast,IISCO,0,0,0
+2021,fatal,8.5,244,place,Opencast,NLC,0,0,0
+2021,fatal,8.5,244,place,Opencast,TISCO,0,0,0
+2021,fatal,8.5,244,place,Opencast,OTHERS,2,2,0
+2021,fatal,8.5,244,place,Opencast,TOTAL,21,23,1
+2021,fatal,8.5,244,place,Aboveground,BCCL,0,0,0
+2021,fatal,8.5,244,place,Aboveground,CCL,1,1,0
+2021,fatal,8.5,244,place,Aboveground,ECL,1,2,0
+2021,fatal,8.5,244,place,Aboveground,MCL,1,1,0
+2021,fatal,8.5,244,place,Aboveground,NCL,0,0,0
+2021,fatal,8.5,244,place,Aboveground,NEC,0,0,0
+2021,fatal,8.5,244,place,Aboveground,SECL,0,0,0
+2021,fatal,8.5,244,place,Aboveground,WCL,1,1,0
+2021,fatal,8.5,244,place,Aboveground,CIL,4,5,0
+2021,fatal,8.5,244,place,Aboveground,SCCL,1,1,0
+2021,fatal,8.5,244,place,Aboveground,IISCO,0,0,0
+2021,fatal,8.5,244,place,Aboveground,NLC,0,0,0
+2021,fatal,8.5,244,place,Aboveground,TISCO,1,1,0
+2021,fatal,8.5,244,place,Aboveground,OTHERS,0,0,0
+2021,fatal,8.5,244,place,Aboveground,TOTAL,6,7,0
+2021,fatal,8.5,244,total,TOTAL,BCCL,3,4,1
+2021,fatal,8.5,244,total,TOTAL,CCL,2,2,0
+2021,fatal,8.5,244,total,TOTAL,ECL,9,10,0
+2021,fatal,8.5,244,total,TOTAL,MCL,2,2,0
+2021,fatal,8.5,244,total,TOTAL,NCL,3,3,0
+2021,fatal,8.5,244,total,TOTAL,NEC,0,0,0
+2021,fatal,8.5,244,total,TOTAL,SECL,7,7,0
+2021,fatal,8.5,244,total,TOTAL,WCL,6,6,0
+2021,fatal,8.5,244,total,TOTAL,CIL,32,34,1
+2021,fatal,8.5,244,total,TOTAL,SCCL,7,13,1
+2021,fatal,8.5,244,total,TOTAL,IISCO,0,0,0
+2021,fatal,8.5,244,total,TOTAL,NLC,0,0,0
+2021,fatal,8.5,244,total,TOTAL,TISCO,1,1,0
+2021,fatal,8.5,244,total,TOTAL,OTHERS,3,3,0
+2021,fatal,8.5,244,total,TOTAL,TOTAL,43,51,2
+2021,serious,8.6,245,cause,Fall of Roof,BCCL,0,,0
+2021,serious,8.6,245,cause,Fall of Roof,CCL,0,,0
+2021,serious,8.6,245,cause,Fall of Roof,ECL,0,,0
+2021,serious,8.6,245,cause,Fall of Roof,MCL,0,,0
+2021,serious,8.6,245,cause,Fall of Roof,NCL,0,,0
+2021,serious,8.6,245,cause,Fall of Roof,NEC,0,,0
+2021,serious,8.6,245,cause,Fall of Roof,SECL,1,,1
+2021,serious,8.6,245,cause,Fall of Roof,WCL,0,,0
+2021,serious,8.6,245,cause,Fall of Roof,CIL,1,,1
+2021,serious,8.6,245,cause,Fall of Roof,SCCL,1,,1
+2021,serious,8.6,245,cause,Fall of Roof,IISCO,0,,0
+2021,serious,8.6,245,cause,Fall of Roof,NLC,0,,0
+2021,serious,8.6,245,cause,Fall of Roof,TISCO,0,,0
+2021,serious,8.6,245,cause,Fall of Roof,OTHERS,0,,0
+2021,serious,8.6,245,cause,Fall of Roof,TOTAL,2,,2
+2021,serious,8.6,245,cause,Fall of Sides,BCCL,1,,1
+2021,serious,8.6,245,cause,Fall of Sides,CCL,0,,0
+2021,serious,8.6,245,cause,Fall of Sides,ECL,0,,0
+2021,serious,8.6,245,cause,Fall of Sides,MCL,0,,0
+2021,serious,8.6,245,cause,Fall of Sides,NCL,0,,0
+2021,serious,8.6,245,cause,Fall of Sides,NEC,0,,0
+2021,serious,8.6,245,cause,Fall of Sides,SECL,1,,1
+2021,serious,8.6,245,cause,Fall of Sides,WCL,0,,0
+2021,serious,8.6,245,cause,Fall of Sides,CIL,2,,2
+2021,serious,8.6,245,cause,Fall of Sides,SCCL,5,,5
+2021,serious,8.6,245,cause,Fall of Sides,IISCO,0,,0
+2021,serious,8.6,245,cause,Fall of Sides,NLC,0,,0
+2021,serious,8.6,245,cause,Fall of Sides,TISCO,0,,0
+2021,serious,8.6,245,cause,Fall of Sides,OTHERS,0,,0
+2021,serious,8.6,245,cause,Fall of Sides,TOTAL,7,,7
+2021,serious,8.6,245,cause,Rope Haulage,BCCL,0,,0
+2021,serious,8.6,245,cause,Rope Haulage,CCL,0,,0
+2021,serious,8.6,245,cause,Rope Haulage,ECL,1,,1
+2021,serious,8.6,245,cause,Rope Haulage,MCL,0,,0
+2021,serious,8.6,245,cause,Rope Haulage,NCL,0,,0
+2021,serious,8.6,245,cause,Rope Haulage,NEC,0,,0
+2021,serious,8.6,245,cause,Rope Haulage,SECL,0,,0
+2021,serious,8.6,245,cause,Rope Haulage,WCL,0,,0
+2021,serious,8.6,245,cause,Rope Haulage,CIL,1,,1
+2021,serious,8.6,245,cause,Rope Haulage,SCCL,16,,16
+2021,serious,8.6,245,cause,Rope Haulage,IISCO,0,,0
+2021,serious,8.6,245,cause,Rope Haulage,NLC,0,,0
+2021,serious,8.6,245,cause,Rope Haulage,TISCO,0,,0
+2021,serious,8.6,245,cause,Rope Haulage,OTHERS,0,,0
+2021,serious,8.6,245,cause,Rope Haulage,TOTAL,17,,17
+2021,serious,8.6,245,cause,Dumpers,BCCL,1,,1
+2021,serious,8.6,245,cause,Dumpers,CCL,0,,0
+2021,serious,8.6,245,cause,Dumpers,ECL,0,,0
+2021,serious,8.6,245,cause,Dumpers,MCL,0,,0
+2021,serious,8.6,245,cause,Dumpers,NCL,0,,0
+2021,serious,8.6,245,cause,Dumpers,NEC,0,,0
+2021,serious,8.6,245,cause,Dumpers,SECL,0,,0
+2021,serious,8.6,245,cause,Dumpers,WCL,1,,2
+2021,serious,8.6,245,cause,Dumpers,CIL,2,,3
+2021,serious,8.6,245,cause,Dumpers,SCCL,4,,4
+2021,serious,8.6,245,cause,Dumpers,IISCO,0,,0
+2021,serious,8.6,245,cause,Dumpers,NLC,0,,0
+2021,serious,8.6,245,cause,Dumpers,TISCO,0,,0
+2021,serious,8.6,245,cause,Dumpers,OTHERS,0,,0
+2021,serious,8.6,245,cause,Dumpers,TOTAL,6,,7
+2021,serious,8.6,245,cause,Trucks,BCCL,0,,0
+2021,serious,8.6,245,cause,Trucks,CCL,0,,0
+2021,serious,8.6,245,cause,Trucks,ECL,0,,0
+2021,serious,8.6,245,cause,Trucks,MCL,0,,0
+2021,serious,8.6,245,cause,Trucks,NCL,0,,0
+2021,serious,8.6,245,cause,Trucks,NEC,0,,0
+2021,serious,8.6,245,cause,Trucks,SECL,1,,1
+2021,serious,8.6,245,cause,Trucks,WCL,0,,0
+2021,serious,8.6,245,cause,Trucks,CIL,1,,1
+2021,serious,8.6,245,cause,Trucks,SCCL,2,,2
+2021,serious,8.6,245,cause,Trucks,IISCO,0,,0
+2021,serious,8.6,245,cause,Trucks,NLC,0,,0
+2021,serious,8.6,245,cause,Trucks,TISCO,0,,0
+2021,serious,8.6,245,cause,Trucks,OTHERS,0,,0
+2021,serious,8.6,245,cause,Trucks,TOTAL,3,,3
+2021,serious,8.6,245,cause,Other Machinery,BCCL,3,,4
+2021,serious,8.6,245,cause,Other Machinery,CCL,0,,0
+2021,serious,8.6,245,cause,Other Machinery,ECL,3,,3
+2021,serious,8.6,245,cause,Other Machinery,MCL,1,,1
+2021,serious,8.6,245,cause,Other Machinery,NCL,2,,2
+2021,serious,8.6,245,cause,Other Machinery,NEC,0,,0
+2021,serious,8.6,245,cause,Other Machinery,SECL,3,,3
+2021,serious,8.6,245,cause,Other Machinery,WCL,1,,1
+2021,serious,8.6,245,cause,Other Machinery,CIL,13,,14
+2021,serious,8.6,245,cause,Other Machinery,SCCL,10,,10
+2021,serious,8.6,245,cause,Other Machinery,IISCO,0,,0
+2021,serious,8.6,245,cause,Other Machinery,NLC,1,,1
+2021,serious,8.6,245,cause,Other Machinery,TISCO,1,,1
+2021,serious,8.6,245,cause,Other Machinery,OTHERS,0,,0
+2021,serious,8.6,245,cause,Other Machinery,TOTAL,25,,26
+2021,serious,8.6,245,cause,Explosives,BCCL,0,,0
+2021,serious,8.6,245,cause,Explosives,CCL,0,,0
+2021,serious,8.6,245,cause,Explosives,ECL,0,,0
+2021,serious,8.6,245,cause,Explosives,MCL,0,,0
+2021,serious,8.6,245,cause,Explosives,NCL,0,,0
+2021,serious,8.6,245,cause,Explosives,NEC,0,,0
+2021,serious,8.6,245,cause,Explosives,SECL,0,,0
+2021,serious,8.6,245,cause,Explosives,WCL,0,,0
+2021,serious,8.6,245,cause,Explosives,CIL,0,,0
+2021,serious,8.6,245,cause,Explosives,SCCL,1,,1
+2021,serious,8.6,245,cause,Explosives,IISCO,0,,0
+2021,serious,8.6,245,cause,Explosives,NLC,0,,0
+2021,serious,8.6,245,cause,Explosives,TISCO,0,,0
+2021,serious,8.6,245,cause,Explosives,OTHERS,0,,0
+2021,serious,8.6,245,cause,Explosives,TOTAL,1,,1
+2021,serious,8.6,245,cause,Fall of Persons,BCCL,2,,2
+2021,serious,8.6,245,cause,Fall of Persons,CCL,1,,1
+2021,serious,8.6,245,cause,Fall of Persons,ECL,4,,4
+2021,serious,8.6,245,cause,Fall of Persons,MCL,1,,1
+2021,serious,8.6,245,cause,Fall of Persons,NCL,4,,4
+2021,serious,8.6,245,cause,Fall of Persons,NEC,0,,0
+2021,serious,8.6,245,cause,Fall of Persons,SECL,10,,10
+2021,serious,8.6,245,cause,Fall of Persons,WCL,3,,3
+2021,serious,8.6,245,cause,Fall of Persons,CIL,25,,25
+2021,serious,8.6,245,cause,Fall of Persons,SCCL,36,,36
+2021,serious,8.6,245,cause,Fall of Persons,IISCO,0,,0
+2021,serious,8.6,245,cause,Fall of Persons,NLC,0,,0
+2021,serious,8.6,245,cause,Fall of Persons,TISCO,0,,0
+2021,serious,8.6,245,cause,Fall of Persons,OTHERS,0,,0
+2021,serious,8.6,245,cause,Fall of Persons,TOTAL,61,,61
+2021,serious,8.6,245,cause,Fall of Objects,BCCL,0,,0
+2021,serious,8.6,245,cause,Fall of Objects,CCL,0,,0
+2021,serious,8.6,245,cause,Fall of Objects,ECL,1,,2
+2021,serious,8.6,245,cause,Fall of Objects,MCL,0,,0
+2021,serious,8.6,245,cause,Fall of Objects,NCL,0,,0
+2021,serious,8.6,245,cause,Fall of Objects,NEC,0,,0
+2021,serious,8.6,245,cause,Fall of Objects,SECL,3,,3
+2021,serious,8.6,245,cause,Fall of Objects,WCL,0,,0
+2021,serious,8.6,245,cause,Fall of Objects,CIL,4,,5
+2021,serious,8.6,245,cause,Fall of Objects,SCCL,15,,15
+2021,serious,8.6,245,cause,Fall of Objects,IISCO,0,,0
+2021,serious,8.6,245,cause,Fall of Objects,NLC,0,,0
+2021,serious,8.6,245,cause,Fall of Objects,TISCO,3,,3
+2021,serious,8.6,245,cause,Fall of Objects,OTHERS,0,,0
+2021,serious,8.6,245,cause,Fall of Objects,TOTAL,22,,23
+2021,serious,8.6,245,cause,Other causes,BCCL,0,,0
+2021,serious,8.6,245,cause,Other causes,CCL,1,,1
+2021,serious,8.6,245,cause,Other causes,ECL,1,,1
+2021,serious,8.6,245,cause,Other causes,MCL,1,,1
+2021,serious,8.6,245,cause,Other causes,NCL,1,,1
+2021,serious,8.6,245,cause,Other causes,NEC,0,,0
+2021,serious,8.6,245,cause,Other causes,SECL,0,,0
+2021,serious,8.6,245,cause,Other causes,WCL,0,,0
+2021,serious,8.6,245,cause,Other causes,CIL,4,,4
+2021,serious,8.6,245,cause,Other causes,SCCL,36,,37
+2021,serious,8.6,245,cause,Other causes,IISCO,1,,2
+2021,serious,8.6,245,cause,Other causes,NLC,0,,0
+2021,serious,8.6,245,cause,Other causes,TISCO,1,,1
+2021,serious,8.6,245,cause,Other causes,OTHERS,0,,0
+2021,serious,8.6,245,cause,Other causes,TOTAL,42,,44
+2021,serious,8.6,245,place,Belowground,BCCL,2,,2
+2021,serious,8.6,245,place,Belowground,CCL,0,,0
+2021,serious,8.6,245,place,Belowground,ECL,7,,8
+2021,serious,8.6,245,place,Belowground,MCL,0,,0
+2021,serious,8.6,245,place,Belowground,NCL,1,,1
+2021,serious,8.6,245,place,Belowground,NEC,0,,0
+2021,serious,8.6,245,place,Belowground,SECL,11,,11
+2021,serious,8.6,245,place,Belowground,WCL,0,,0
+2021,serious,8.6,245,place,Belowground,CIL,21,,22
+2021,serious,8.6,245,place,Belowground,SCCL,84,,85
+2021,serious,8.6,245,place,Belowground,IISCO,0,,0
+2021,serious,8.6,245,place,Belowground,NLC,0,,0
+2021,serious,8.6,245,place,Belowground,TISCO,3,,3
+2021,serious,8.6,245,place,Belowground,OTHERS,0,,0
+2021,serious,8.6,245,place,Belowground,TOTAL,108,,110
+2021,serious,8.6,245,place,Opencast,BCCL,3,,4
+2021,serious,8.6,245,place,Opencast,CCL,1,,1
+2021,serious,8.6,245,place,Opencast,ECL,0,,0
+2021,serious,8.6,245,place,Opencast,MCL,0,,0
+2021,serious,8.6,245,place,Opencast,NCL,6,,6
+2021,serious,8.6,245,place,Opencast,NEC,0,,0
+2021,serious,8.6,245,place,Opencast,SECL,3,,3
+2021,serious,8.6,245,place,Opencast,WCL,2,,2
+2021,serious,8.6,245,place,Opencast,CIL,15,,16
+2021,serious,8.6,245,place,Opencast,SCCL,15,,15
+2021,serious,8.6,245,place,Opencast,IISCO,0,,0
+2021,serious,8.6,245,place,Opencast,NLC,1,,1
+2021,serious,8.6,245,place,Opencast,TISCO,1,,1
+2021,serious,8.6,245,place,Opencast,OTHERS,0,,0
+2021,serious,8.6,245,place,Opencast,TOTAL,32,,33
+2021,serious,8.6,245,place,Aboveground,BCCL,2,,2
+2021,serious,8.6,245,place,Aboveground,CCL,1,,1
+2021,serious,8.6,245,place,Aboveground,ECL,3,,3
+2021,serious,8.6,245,place,Aboveground,MCL,3,,3
+2021,serious,8.6,245,place,Aboveground,NCL,0,,0
+2021,serious,8.6,245,place,Aboveground,NEC,0,,0
+2021,serious,8.6,245,place,Aboveground,SECL,5,,5
+2021,serious,8.6,245,place,Aboveground,WCL,3,,4
+2021,serious,8.6,245,place,Aboveground,CIL,17,,18
+2021,serious,8.6,245,place,Aboveground,SCCL,27,,27
+2021,serious,8.6,245,place,Aboveground,IISCO,1,,2
+2021,serious,8.6,245,place,Aboveground,NLC,0,,0
+2021,serious,8.6,245,place,Aboveground,TISCO,1,,1
+2021,serious,8.6,245,place,Aboveground,OTHERS,0,,0
+2021,serious,8.6,245,place,Aboveground,TOTAL,46,,48
+2021,serious,8.6,245,total,TOTAL,BCCL,7,,8
+2021,serious,8.6,245,total,TOTAL,CCL,2,,2
+2021,serious,8.6,245,total,TOTAL,ECL,10,,11
+2021,serious,8.6,245,total,TOTAL,MCL,3,,3
+2021,serious,8.6,245,total,TOTAL,NCL,7,,7
+2021,serious,8.6,245,total,TOTAL,NEC,0,,0
+2021,serious,8.6,245,total,TOTAL,SECL,19,,19
+2021,serious,8.6,245,total,TOTAL,WCL,5,,6
+2021,serious,8.6,245,total,TOTAL,CIL,53,,56
+2021,serious,8.6,245,total,TOTAL,SCCL,126,,127
+2021,serious,8.6,245,total,TOTAL,IISCO,1,,2
+2021,serious,8.6,245,total,TOTAL,NLC,1,,1
+2021,serious,8.6,245,total,TOTAL,TISCO,5,,5
+2021,serious,8.6,245,total,TOTAL,OTHERS,0,,0
+2021,serious,8.6,245,total,TOTAL,TOTAL,186,,191
+2022,fatal,9.5,281,cause,Fall of Roof,BCCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Roof,CCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Roof,ECL,2,2,0
+2022,fatal,9.5,281,cause,Fall of Roof,MCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Roof,NCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Roof,NEC,0,0,0
+2022,fatal,9.5,281,cause,Fall of Roof,SECL,1,1,0
+2022,fatal,9.5,281,cause,Fall of Roof,WCL,1,2,0
+2022,fatal,9.5,281,cause,Fall of Roof,CIL,4,5,0
+2022,fatal,9.5,281,cause,Fall of Roof,SCCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Roof,IISCO,0,0,0
+2022,fatal,9.5,281,cause,Fall of Roof,NLC,0,0,0
+2022,fatal,9.5,281,cause,Fall of Roof,TISCO,0,0,0
+2022,fatal,9.5,281,cause,Fall of Roof,OTHERS,0,0,0
+2022,fatal,9.5,281,cause,Fall of Roof,TOTAL,4,5,0
+2022,fatal,9.5,281,cause,Fall of Sides,BCCL,2,3,0
+2022,fatal,9.5,281,cause,Fall of Sides,CCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Sides,ECL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Sides,MCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Sides,NCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Sides,NEC,0,0,0
+2022,fatal,9.5,281,cause,Fall of Sides,SECL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Sides,WCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Sides,CIL,2,3,0
+2022,fatal,9.5,281,cause,Fall of Sides,SCCL,1,3,2
+2022,fatal,9.5,281,cause,Fall of Sides,IISCO,0,0,0
+2022,fatal,9.5,281,cause,Fall of Sides,NLC,0,0,0
+2022,fatal,9.5,281,cause,Fall of Sides,TISCO,0,0,0
+2022,fatal,9.5,281,cause,Fall of Sides,OTHERS,0,0,0
+2022,fatal,9.5,281,cause,Fall of Sides,TOTAL,3,6,2
+2022,fatal,9.5,281,cause,Rope Haulage,BCCL,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,CCL,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,ECL,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,MCL,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,NCL,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,NEC,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,SECL,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,WCL,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,CIL,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,SCCL,1,1,0
+2022,fatal,9.5,281,cause,Rope Haulage,IISCO,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,NLC,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,TISCO,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,OTHERS,0,0,0
+2022,fatal,9.5,281,cause,Rope Haulage,TOTAL,1,1,0
+2022,fatal,9.5,281,cause,Dumpers,BCCL,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,CCL,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,ECL,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,MCL,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,NCL,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,NEC,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,SECL,1,1,0
+2022,fatal,9.5,281,cause,Dumpers,WCL,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,CIL,1,1,0
+2022,fatal,9.5,281,cause,Dumpers,SCCL,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,IISCO,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,NLC,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,TISCO,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,OTHERS,0,0,0
+2022,fatal,9.5,281,cause,Dumpers,TOTAL,1,1,0
+2022,fatal,9.5,281,cause,Trucks,BCCL,1,1,0
+2022,fatal,9.5,281,cause,Trucks,CCL,2,2,0
+2022,fatal,9.5,281,cause,Trucks,ECL,0,0,0
+2022,fatal,9.5,281,cause,Trucks,MCL,0,0,0
+2022,fatal,9.5,281,cause,Trucks,NCL,0,0,0
+2022,fatal,9.5,281,cause,Trucks,NEC,0,0,0
+2022,fatal,9.5,281,cause,Trucks,SECL,0,0,0
+2022,fatal,9.5,281,cause,Trucks,WCL,0,0,0
+2022,fatal,9.5,281,cause,Trucks,CIL,3,3,0
+2022,fatal,9.5,281,cause,Trucks,SCCL,0,0,0
+2022,fatal,9.5,281,cause,Trucks,IISCO,0,0,0
+2022,fatal,9.5,281,cause,Trucks,NLC,0,0,0
+2022,fatal,9.5,281,cause,Trucks,TISCO,0,0,0
+2022,fatal,9.5,281,cause,Trucks,OTHERS,0,0,0
+2022,fatal,9.5,281,cause,Trucks,TOTAL,3,3,0
+2022,fatal,9.5,281,cause,Other Machinery,BCCL,0,0,0
+2022,fatal,9.5,281,cause,Other Machinery,CCL,0,0,0
+2022,fatal,9.5,281,cause,Other Machinery,ECL,0,0,0
+2022,fatal,9.5,281,cause,Other Machinery,MCL,0,0,0
+2022,fatal,9.5,281,cause,Other Machinery,NCL,0,0,0
+2022,fatal,9.5,281,cause,Other Machinery,NEC,0,0,0
+2022,fatal,9.5,281,cause,Other Machinery,SECL,2,2,0
+2022,fatal,9.5,281,cause,Other Machinery,WCL,0,0,0
+2022,fatal,9.5,281,cause,Other Machinery,CIL,2,2,0
+2022,fatal,9.5,281,cause,Other Machinery,SCCL,1,1,0
+2022,fatal,9.5,281,cause,Other Machinery,IISCO,0,0,0
+2022,fatal,9.5,281,cause,Other Machinery,NLC,0,0,0
+2022,fatal,9.5,281,cause,Other Machinery,TISCO,0,0,0
+2022,fatal,9.5,281,cause,Other Machinery,OTHERS,0,0,0
+2022,fatal,9.5,281,cause,Other Machinery,TOTAL,3,3,0
+2022,fatal,9.5,281,cause,Explosives,BCCL,0,0,0
+2022,fatal,9.5,281,cause,Explosives,CCL,0,0,0
+2022,fatal,9.5,281,cause,Explosives,ECL,0,0,0
+2022,fatal,9.5,281,cause,Explosives,MCL,0,0,0
+2022,fatal,9.5,281,cause,Explosives,NCL,0,0,0
+2022,fatal,9.5,281,cause,Explosives,NEC,0,0,0
+2022,fatal,9.5,281,cause,Explosives,SECL,0,0,0
+2022,fatal,9.5,281,cause,Explosives,WCL,0,0,0
+2022,fatal,9.5,281,cause,Explosives,CIL,0,0,0
+2022,fatal,9.5,281,cause,Explosives,SCCL,0,0,0
+2022,fatal,9.5,281,cause,Explosives,IISCO,0,0,0
+2022,fatal,9.5,281,cause,Explosives,NLC,0,0,0
+2022,fatal,9.5,281,cause,Explosives,TISCO,0,0,0
+2022,fatal,9.5,281,cause,Explosives,OTHERS,0,0,0
+2022,fatal,9.5,281,cause,Explosives,TOTAL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Persons,BCCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Persons,CCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Persons,ECL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Persons,MCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Persons,NCL,1,1,0
+2022,fatal,9.5,281,cause,Fall of Persons,NEC,0,0,0
+2022,fatal,9.5,281,cause,Fall of Persons,SECL,1,1,0
+2022,fatal,9.5,281,cause,Fall of Persons,WCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Persons,CIL,2,2,0
+2022,fatal,9.5,281,cause,Fall of Persons,SCCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Persons,IISCO,0,0,0
+2022,fatal,9.5,281,cause,Fall of Persons,NLC,0,0,0
+2022,fatal,9.5,281,cause,Fall of Persons,TISCO,0,0,0
+2022,fatal,9.5,281,cause,Fall of Persons,OTHERS,1,1,0
+2022,fatal,9.5,281,cause,Fall of Persons,TOTAL,3,3,0
+2022,fatal,9.5,281,cause,Fall of Objects,BCCL,1,1,1
+2022,fatal,9.5,281,cause,Fall of Objects,CCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Objects,ECL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Objects,MCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Objects,NCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Objects,NEC,0,0,0
+2022,fatal,9.5,281,cause,Fall of Objects,SECL,1,1,0
+2022,fatal,9.5,281,cause,Fall of Objects,WCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Objects,CIL,2,2,1
+2022,fatal,9.5,281,cause,Fall of Objects,SCCL,0,0,0
+2022,fatal,9.5,281,cause,Fall of Objects,IISCO,0,0,0
+2022,fatal,9.5,281,cause,Fall of Objects,NLC,0,0,0
+2022,fatal,9.5,281,cause,Fall of Objects,TISCO,0,0,0
+2022,fatal,9.5,281,cause,Fall of Objects,OTHERS,0,0,0
+2022,fatal,9.5,281,cause,Fall of Objects,TOTAL,2,2,1
+2022,fatal,9.5,281,cause,Other causes,BCCL,0,0,0
+2022,fatal,9.5,281,cause,Other causes,CCL,1,1,0
+2022,fatal,9.5,281,cause,Other causes,ECL,0,0,0
+2022,fatal,9.5,281,cause,Other causes,MCL,0,0,0
+2022,fatal,9.5,281,cause,Other causes,NCL,0,0,0
+2022,fatal,9.5,281,cause,Other causes,NEC,0,0,0
+2022,fatal,9.5,281,cause,Other causes,SECL,2,2,0
+2022,fatal,9.5,281,cause,Other causes,WCL,0,0,0
+2022,fatal,9.5,281,cause,Other causes,CIL,3,3,0
+2022,fatal,9.5,281,cause,Other causes,SCCL,1,1,0
+2022,fatal,9.5,281,cause,Other causes,IISCO,0,0,0
+2022,fatal,9.5,281,cause,Other causes,NLC,0,0,0
+2022,fatal,9.5,281,cause,Other causes,TISCO,0,0,0
+2022,fatal,9.5,281,cause,Other causes,OTHERS,0,0,0
+2022,fatal,9.5,281,cause,Other causes,TOTAL,4,4,0
+2022,fatal,9.5,281,place,Belowground,BCCL,0,0,0
+2022,fatal,9.5,281,place,Belowground,CCL,2,2,0
+2022,fatal,9.5,281,place,Belowground,ECL,2,2,0
+2022,fatal,9.5,281,place,Belowground,MCL,0,0,0
+2022,fatal,9.5,281,place,Belowground,NCL,0,0,0
+2022,fatal,9.5,281,place,Belowground,NEC,0,0,0
+2022,fatal,9.5,281,place,Belowground,SECL,2,2,0
+2022,fatal,9.5,281,place,Belowground,WCL,1,2,0
+2022,fatal,9.5,281,place,Belowground,CIL,7,8,0
+2022,fatal,9.5,281,place,Belowground,SCCL,2,4,2
+2022,fatal,9.5,281,place,Belowground,IISCO,0,0,0
+2022,fatal,9.5,281,place,Belowground,NLC,0,0,0
+2022,fatal,9.5,281,place,Belowground,TISCO,0,0,0
+2022,fatal,9.5,281,place,Belowground,OTHERS,0,0,0
+2022,fatal,9.5,281,place,Belowground,TOTAL,9,12,2
+2022,fatal,9.5,281,place,Opencast,BCCL,4,5,1
+2022,fatal,9.5,281,place,Opencast,CCL,1,1,0
+2022,fatal,9.5,281,place,Opencast,ECL,0,0,0
+2022,fatal,9.5,281,place,Opencast,MCL,0,0,0
+2022,fatal,9.5,281,place,Opencast,NCL,0,0,0
+2022,fatal,9.5,281,place,Opencast,NEC,0,0,0
+2022,fatal,9.5,281,place,Opencast,SECL,4,4,0
+2022,fatal,9.5,281,place,Opencast,WCL,0,0,0
+2022,fatal,9.5,281,place,Opencast,CIL,9,10,1
+2022,fatal,9.5,281,place,Opencast,SCCL,1,1,0
+2022,fatal,9.5,281,place,Opencast,IISCO,0,0,0
+2022,fatal,9.5,281,place,Opencast,NLC,0,0,0
+2022,fatal,9.5,281,place,Opencast,TISCO,0,0,0
+2022,fatal,9.5,281,place,Opencast,OTHERS,1,1,0
+2022,fatal,9.5,281,place,Opencast,TOTAL,11,12,1
+2022,fatal,9.5,281,place,Aboveground,BCCL,0,0,0
+2022,fatal,9.5,281,place,Aboveground,CCL,0,0,0
+2022,fatal,9.5,281,place,Aboveground,ECL,0,0,0
+2022,fatal,9.5,281,place,Aboveground,MCL,0,0,0
+2022,fatal,9.5,281,place,Aboveground,NCL,1,1,0
+2022,fatal,9.5,281,place,Aboveground,NEC,0,0,0
+2022,fatal,9.5,281,place,Aboveground,SECL,2,2,0
+2022,fatal,9.5,281,place,Aboveground,WCL,0,0,0
+2022,fatal,9.5,281,place,Aboveground,CIL,3,3,0
+2022,fatal,9.5,281,place,Aboveground,SCCL,1,1,0
+2022,fatal,9.5,281,place,Aboveground,IISCO,0,0,0
+2022,fatal,9.5,281,place,Aboveground,NLC,0,0,0
+2022,fatal,9.5,281,place,Aboveground,TISCO,0,0,0
+2022,fatal,9.5,281,place,Aboveground,OTHERS,0,0,0
+2022,fatal,9.5,281,place,Aboveground,TOTAL,4,4,0
+2022,fatal,9.5,281,total,TOTAL,BCCL,4,5,1
+2022,fatal,9.5,281,total,TOTAL,CCL,3,3,0
+2022,fatal,9.5,281,total,TOTAL,ECL,2,2,0
+2022,fatal,9.5,281,total,TOTAL,MCL,0,0,0
+2022,fatal,9.5,281,total,TOTAL,NCL,1,1,0
+2022,fatal,9.5,281,total,TOTAL,NEC,0,0,0
+2022,fatal,9.5,281,total,TOTAL,SECL,8,8,0
+2022,fatal,9.5,281,total,TOTAL,WCL,1,2,0
+2022,fatal,9.5,281,total,TOTAL,CIL,19,21,1
+2022,fatal,9.5,281,total,TOTAL,SCCL,4,6,2
+2022,fatal,9.5,281,total,TOTAL,IISCO,0,0,0
+2022,fatal,9.5,281,total,TOTAL,NLC,0,0,0
+2022,fatal,9.5,281,total,TOTAL,TISCO,0,0,0
+2022,fatal,9.5,281,total,TOTAL,OTHERS,1,1,0
+2022,fatal,9.5,281,total,TOTAL,TOTAL,24,28,3
+2022,serious,9.6,282,cause,Fall of Roof,BCCL,0,,0
+2022,serious,9.6,282,cause,Fall of Roof,CCL,0,,0
+2022,serious,9.6,282,cause,Fall of Roof,ECL,0,,0
+2022,serious,9.6,282,cause,Fall of Roof,MCL,0,,0
+2022,serious,9.6,282,cause,Fall of Roof,NCL,0,,0
+2022,serious,9.6,282,cause,Fall of Roof,NEC,0,,0
+2022,serious,9.6,282,cause,Fall of Roof,SECL,1,,1
+2022,serious,9.6,282,cause,Fall of Roof,WCL,0,,0
+2022,serious,9.6,282,cause,Fall of Roof,CIL,1,,1
+2022,serious,9.6,282,cause,Fall of Roof,SCCL,1,,2
+2022,serious,9.6,282,cause,Fall of Roof,IISCO,0,,0
+2022,serious,9.6,282,cause,Fall of Roof,NLC,0,,0
+2022,serious,9.6,282,cause,Fall of Roof,TISCO,0,,0
+2022,serious,9.6,282,cause,Fall of Roof,OTHERS,1,,1
+2022,serious,9.6,282,cause,Fall of Roof,TOTAL,3,,4
+2022,serious,9.6,282,cause,Fall of Sides,BCCL,0,,0
+2022,serious,9.6,282,cause,Fall of Sides,CCL,0,,0
+2022,serious,9.6,282,cause,Fall of Sides,ECL,0,,0
+2022,serious,9.6,282,cause,Fall of Sides,MCL,0,,0
+2022,serious,9.6,282,cause,Fall of Sides,NCL,0,,0
+2022,serious,9.6,282,cause,Fall of Sides,NEC,0,,0
+2022,serious,9.6,282,cause,Fall of Sides,SECL,2,,2
+2022,serious,9.6,282,cause,Fall of Sides,WCL,0,,0
+2022,serious,9.6,282,cause,Fall of Sides,CIL,2,,2
+2022,serious,9.6,282,cause,Fall of Sides,SCCL,4,,4
+2022,serious,9.6,282,cause,Fall of Sides,IISCO,0,,0
+2022,serious,9.6,282,cause,Fall of Sides,NLC,0,,0
+2022,serious,9.6,282,cause,Fall of Sides,TISCO,0,,0
+2022,serious,9.6,282,cause,Fall of Sides,OTHERS,0,,0
+2022,serious,9.6,282,cause,Fall of Sides,TOTAL,6,,6
+2022,serious,9.6,282,cause,Rope Haulage,BCCL,0,,0
+2022,serious,9.6,282,cause,Rope Haulage,CCL,0,,0
+2022,serious,9.6,282,cause,Rope Haulage,ECL,1,,1
+2022,serious,9.6,282,cause,Rope Haulage,MCL,0,,0
+2022,serious,9.6,282,cause,Rope Haulage,NCL,0,,0
+2022,serious,9.6,282,cause,Rope Haulage,NEC,0,,0
+2022,serious,9.6,282,cause,Rope Haulage,SECL,1,,1
+2022,serious,9.6,282,cause,Rope Haulage,WCL,0,,0
+2022,serious,9.6,282,cause,Rope Haulage,CIL,2,,2
+2022,serious,9.6,282,cause,Rope Haulage,SCCL,10,,10
+2022,serious,9.6,282,cause,Rope Haulage,IISCO,0,,0
+2022,serious,9.6,282,cause,Rope Haulage,NLC,0,,0
+2022,serious,9.6,282,cause,Rope Haulage,TISCO,0,,0
+2022,serious,9.6,282,cause,Rope Haulage,OTHERS,0,,0
+2022,serious,9.6,282,cause,Rope Haulage,TOTAL,12,,12
+2022,serious,9.6,282,cause,Dumpers,BCCL,1,,1
+2022,serious,9.6,282,cause,Dumpers,CCL,1,,1
+2022,serious,9.6,282,cause,Dumpers,ECL,0,,0
+2022,serious,9.6,282,cause,Dumpers,MCL,1,,1
+2022,serious,9.6,282,cause,Dumpers,NCL,0,,0
+2022,serious,9.6,282,cause,Dumpers,NEC,0,,0
+2022,serious,9.6,282,cause,Dumpers,SECL,0,,0
+2022,serious,9.6,282,cause,Dumpers,WCL,1,,1
+2022,serious,9.6,282,cause,Dumpers,CIL,4,,4
+2022,serious,9.6,282,cause,Dumpers,SCCL,2,,2
+2022,serious,9.6,282,cause,Dumpers,IISCO,0,,0
+2022,serious,9.6,282,cause,Dumpers,NLC,0,,0
+2022,serious,9.6,282,cause,Dumpers,TISCO,0,,0
+2022,serious,9.6,282,cause,Dumpers,OTHERS,1,,1
+2022,serious,9.6,282,cause,Dumpers,TOTAL,7,,7
+2022,serious,9.6,282,cause,Trucks,BCCL,0,,0
+2022,serious,9.6,282,cause,Trucks,CCL,0,,0
+2022,serious,9.6,282,cause,Trucks,ECL,0,,0
+2022,serious,9.6,282,cause,Trucks,MCL,1,,1
+2022,serious,9.6,282,cause,Trucks,NCL,0,,0
+2022,serious,9.6,282,cause,Trucks,NEC,0,,0
+2022,serious,9.6,282,cause,Trucks,SECL,0,,0
+2022,serious,9.6,282,cause,Trucks,WCL,2,,4
+2022,serious,9.6,282,cause,Trucks,CIL,3,,5
+2022,serious,9.6,282,cause,Trucks,SCCL,2,,2
+2022,serious,9.6,282,cause,Trucks,IISCO,0,,0
+2022,serious,9.6,282,cause,Trucks,NLC,1,,1
+2022,serious,9.6,282,cause,Trucks,TISCO,0,,0
+2022,serious,9.6,282,cause,Trucks,OTHERS,0,,0
+2022,serious,9.6,282,cause,Trucks,TOTAL,6,,8
+2022,serious,9.6,282,cause,Other Machinery,BCCL,1,,1
+2022,serious,9.6,282,cause,Other Machinery,CCL,1,,1
+2022,serious,9.6,282,cause,Other Machinery,ECL,2,,2
+2022,serious,9.6,282,cause,Other Machinery,MCL,1,,1
+2022,serious,9.6,282,cause,Other Machinery,NCL,4,,4
+2022,serious,9.6,282,cause,Other Machinery,NEC,0,,0
+2022,serious,9.6,282,cause,Other Machinery,SECL,5,,5
+2022,serious,9.6,282,cause,Other Machinery,WCL,2,,2
+2022,serious,9.6,282,cause,Other Machinery,CIL,16,,16
+2022,serious,9.6,282,cause,Other Machinery,SCCL,9,,9
+2022,serious,9.6,282,cause,Other Machinery,IISCO,0,,0
+2022,serious,9.6,282,cause,Other Machinery,NLC,0,,0
+2022,serious,9.6,282,cause,Other Machinery,TISCO,1,,1
+2022,serious,9.6,282,cause,Other Machinery,OTHERS,0,,0
+2022,serious,9.6,282,cause,Other Machinery,TOTAL,26,,26
+2022,serious,9.6,282,cause,Explosives,BCCL,0,,0
+2022,serious,9.6,282,cause,Explosives,CCL,0,,0
+2022,serious,9.6,282,cause,Explosives,ECL,0,,0
+2022,serious,9.6,282,cause,Explosives,MCL,0,,0
+2022,serious,9.6,282,cause,Explosives,NCL,1,,1
+2022,serious,9.6,282,cause,Explosives,NEC,0,,0
+2022,serious,9.6,282,cause,Explosives,SECL,0,,0
+2022,serious,9.6,282,cause,Explosives,WCL,0,,0
+2022,serious,9.6,282,cause,Explosives,CIL,1,,1
+2022,serious,9.6,282,cause,Explosives,SCCL,1,,3
+2022,serious,9.6,282,cause,Explosives,IISCO,0,,0
+2022,serious,9.6,282,cause,Explosives,NLC,0,,0
+2022,serious,9.6,282,cause,Explosives,TISCO,0,,0
+2022,serious,9.6,282,cause,Explosives,OTHERS,0,,0
+2022,serious,9.6,282,cause,Explosives,TOTAL,2,,4
+2022,serious,9.6,282,cause,Fall of Persons,BCCL,1,,1
+2022,serious,9.6,282,cause,Fall of Persons,CCL,1,,1
+2022,serious,9.6,282,cause,Fall of Persons,ECL,4,,4
+2022,serious,9.6,282,cause,Fall of Persons,MCL,1,,1
+2022,serious,9.6,282,cause,Fall of Persons,NCL,0,,0
+2022,serious,9.6,282,cause,Fall of Persons,NEC,0,,0
+2022,serious,9.6,282,cause,Fall of Persons,SECL,11,,12
+2022,serious,9.6,282,cause,Fall of Persons,WCL,2,,2
+2022,serious,9.6,282,cause,Fall of Persons,CIL,20,,21
+2022,serious,9.6,282,cause,Fall of Persons,SCCL,32,,32
+2022,serious,9.6,282,cause,Fall of Persons,IISCO,0,,0
+2022,serious,9.6,282,cause,Fall of Persons,NLC,0,,0
+2022,serious,9.6,282,cause,Fall of Persons,TISCO,0,,0
+2022,serious,9.6,282,cause,Fall of Persons,OTHERS,1,,1
+2022,serious,9.6,282,cause,Fall of Persons,TOTAL,53,,54
+2022,serious,9.6,282,cause,Fall of Objects,BCCL,0,,0
+2022,serious,9.6,282,cause,Fall of Objects,CCL,0,,0
+2022,serious,9.6,282,cause,Fall of Objects,ECL,0,,0
+2022,serious,9.6,282,cause,Fall of Objects,MCL,0,,0
+2022,serious,9.6,282,cause,Fall of Objects,NCL,1,,1
+2022,serious,9.6,282,cause,Fall of Objects,NEC,0,,0
+2022,serious,9.6,282,cause,Fall of Objects,SECL,1,,1
+2022,serious,9.6,282,cause,Fall of Objects,WCL,0,,0
+2022,serious,9.6,282,cause,Fall of Objects,CIL,2,,2
+2022,serious,9.6,282,cause,Fall of Objects,SCCL,13,,13
+2022,serious,9.6,282,cause,Fall of Objects,IISCO,0,,0
+2022,serious,9.6,282,cause,Fall of Objects,NLC,0,,0
+2022,serious,9.6,282,cause,Fall of Objects,TISCO,3,,3
+2022,serious,9.6,282,cause,Fall of Objects,OTHERS,0,,0
+2022,serious,9.6,282,cause,Fall of Objects,TOTAL,18,,18
+2022,serious,9.6,282,cause,Other causes,BCCL,2,,2
+2022,serious,9.6,282,cause,Other causes,CCL,0,,0
+2022,serious,9.6,282,cause,Other causes,ECL,2,,2
+2022,serious,9.6,282,cause,Other causes,MCL,0,,0
+2022,serious,9.6,282,cause,Other causes,NCL,2,,2
+2022,serious,9.6,282,cause,Other causes,NEC,0,,0
+2022,serious,9.6,282,cause,Other causes,SECL,6,,6
+2022,serious,9.6,282,cause,Other causes,WCL,3,,3
+2022,serious,9.6,282,cause,Other causes,CIL,15,,15
+2022,serious,9.6,282,cause,Other causes,SCCL,28,,28
+2022,serious,9.6,282,cause,Other causes,IISCO,0,,0
+2022,serious,9.6,282,cause,Other causes,NLC,0,,0
+2022,serious,9.6,282,cause,Other causes,TISCO,4,,4
+2022,serious,9.6,282,cause,Other causes,OTHERS,1,,1
+2022,serious,9.6,282,cause,Other causes,TOTAL,48,,48
+2022,serious,9.6,282,place,Belowground,BCCL,1,,1
+2022,serious,9.6,282,place,Belowground,CCL,0,,0
+2022,serious,9.6,282,place,Belowground,ECL,6,,6
+2022,serious,9.6,282,place,Belowground,MCL,0,,0
+2022,serious,9.6,282,place,Belowground,NCL,0,,0
+2022,serious,9.6,282,place,Belowground,NEC,0,,0
+2022,serious,9.6,282,place,Belowground,SECL,16,,17
+2022,serious,9.6,282,place,Belowground,WCL,2,,2
+2022,serious,9.6,282,place,Belowground,CIL,25,,26
+2022,serious,9.6,282,place,Belowground,SCCL,62,,65
+2022,serious,9.6,282,place,Belowground,IISCO,0,,0
+2022,serious,9.6,282,place,Belowground,NLC,0,,0
+2022,serious,9.6,282,place,Belowground,TISCO,6,,6
+2022,serious,9.6,282,place,Belowground,OTHERS,1,,1
+2022,serious,9.6,282,place,Belowground,TOTAL,94,,98
+2022,serious,9.6,282,place,Opencast,BCCL,2,,2
+2022,serious,9.6,282,place,Opencast,CCL,2,,2
+2022,serious,9.6,282,place,Opencast,ECL,2,,2
+2022,serious,9.6,282,place,Opencast,MCL,2,,2
+2022,serious,9.6,282,place,Opencast,NCL,7,,7
+2022,serious,9.6,282,place,Opencast,NEC,0,,0
+2022,serious,9.6,282,place,Opencast,SECL,4,,4
+2022,serious,9.6,282,place,Opencast,WCL,5,,7
+2022,serious,9.6,282,place,Opencast,CIL,24,,26
+2022,serious,9.6,282,place,Opencast,SCCL,17,,17
+2022,serious,9.6,282,place,Opencast,IISCO,0,,0
+2022,serious,9.6,282,place,Opencast,NLC,1,,1
+2022,serious,9.6,282,place,Opencast,TISCO,1,,1
+2022,serious,9.6,282,place,Opencast,OTHERS,1,,1
+2022,serious,9.6,282,place,Opencast,TOTAL,44,,46
+2022,serious,9.6,282,place,Aboveground,BCCL,2,,2
+2022,serious,9.6,282,place,Aboveground,CCL,1,,1
+2022,serious,9.6,282,place,Aboveground,ECL,1,,1
+2022,serious,9.6,282,place,Aboveground,MCL,2,,2
+2022,serious,9.6,282,place,Aboveground,NCL,1,,1
+2022,serious,9.6,282,place,Aboveground,NEC,0,,0
+2022,serious,9.6,282,place,Aboveground,SECL,7,,7
+2022,serious,9.6,282,place,Aboveground,WCL,3,,3
+2022,serious,9.6,282,place,Aboveground,CIL,17,,17
+2022,serious,9.6,282,place,Aboveground,SCCL,23,,23
+2022,serious,9.6,282,place,Aboveground,IISCO,0,,0
+2022,serious,9.6,282,place,Aboveground,NLC,0,,0
+2022,serious,9.6,282,place,Aboveground,TISCO,1,,1
+2022,serious,9.6,282,place,Aboveground,OTHERS,2,,2
+2022,serious,9.6,282,place,Aboveground,TOTAL,43,,43
+2022,serious,9.6,282,total,TOTAL,BCCL,5,,5
+2022,serious,9.6,282,total,TOTAL,CCL,3,,3
+2022,serious,9.6,282,total,TOTAL,ECL,9,,9
+2022,serious,9.6,282,total,TOTAL,MCL,4,,4
+2022,serious,9.6,282,total,TOTAL,NCL,8,,8
+2022,serious,9.6,282,total,TOTAL,NEC,0,,0
+2022,serious,9.6,282,total,TOTAL,SECL,27,,28
+2022,serious,9.6,282,total,TOTAL,WCL,10,,12
+2022,serious,9.6,282,total,TOTAL,CIL,66,,69
+2022,serious,9.6,282,total,TOTAL,SCCL,102,,105
+2022,serious,9.6,282,total,TOTAL,IISCO,0,,0
+2022,serious,9.6,282,total,TOTAL,NLC,1,,1
+2022,serious,9.6,282,total,TOTAL,TISCO,8,,8
+2022,serious,9.6,282,total,TOTAL,OTHERS,4,,4
+2022,serious,9.6,282,total,TOTAL,TOTAL,181,,187

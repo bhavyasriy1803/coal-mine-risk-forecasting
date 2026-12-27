@@ -1,0 +1,9 @@
+model,n_test,test_years,mae,mae_minus_persistence,ci95_low,ci95_high
+GLM offset: subsidiary effects,31,2013-2016,1.591,-0.409,-0.618,-0.126
+GLM offset: subsidiary + lag FA rate + lag SA rate,31,2013-2016,1.608,-0.392,-0.628,0.048
+GLM offset: lag FA rate + lag SA rate + BG share,31,2013-2016,1.722,-0.278,-0.628,0.142
+GLM offset: pooled rate,31,2013-2016,1.749,-0.251,-0.625,0.154
+Rolling 3-year mean,31,2013-2016,1.774,-0.226,-0.4,-0.022
+Exposure-scaled 3-year rate,31,2013-2016,1.797,-0.203,-0.468,0.045
+Rolling 5-year mean,31,2013-2016,1.845,-0.155,-0.45,0.213
+Persistence (prior year),31,2013-2016,2.0,0.0,0.0,0.0

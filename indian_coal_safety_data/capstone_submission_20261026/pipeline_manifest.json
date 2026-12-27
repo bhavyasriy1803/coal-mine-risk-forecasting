@@ -1,0 +1,38 @@
+{
+  "task": "next-calendar-year fatal-accident count per CIL subsidiary",
+  "features": [
+    "subsidiary identity",
+    "previous calendar year's fatal_accidents"
+  ],
+  "target": "fatal_accidents_next_year",
+  "train_candidate_years": "2000-2016 targets (features from 1999-2015)",
+  "test_candidate_years": "2017-2023 targets (features from 2016-2022)",
+  "held_out_candidate_years": "2024-2025 (not scored; 2025 source is through November)",
+  "training_observations": 136,
+  "testing_observations": 56,
+  "independent_subsidiaries": 8,
+  "cil_aggregate_included": false,
+  "model_type": "sklearn PoissonRegressor with one-hot subsidiary and standardized lag-1 count",
+  "preprocessing_fit_on_training_only": true,
+  "source_policy": "Use source panel value from cited official table; for 2017-2023 use inspected direct Ministry of Coal source value, including the later 2021 vintage and corrected 2022 table values. Preserve alternatives in source_vintage_exceptions.csv. This policy does not resolve DGMS/MoC disagreements.",
+  "metrics": [
+    {
+      "model": "Persistence baseline (last year's count)",
+      "n_test_observations": 56,
+      "mae": 1.964285714392857,
+      "rmse": 2.783882181376524,
+      "mean_poisson_deviance": 6.281456047723443
+    },
+    {
+      "model": "Pooled Poisson regression (subsidiary + lag-1 count)",
+      "n_test_observations": 56,
+      "mae": 2.585919946904135,
+      "rmse": 2.9962974532076623,
+      "mean_poisson_deviance": 2.5420054869425566
+    }
+  ],
+  "source_panel_sha256": "1e26d9d663df75cc0ef4a5c496e943a34aed50e7a16783b65a0430e75190eaa2",
+  "mine_level_source_sha256": "a202b7765c9de211a238b52ff92bf398f2b637cfa04ebab9e805936740fbdc6c",
+  "indian_csv_inventory_file_count": 711,
+  "status": "limited source-vintage-conditional demonstration; not a mine-level or exposure-adjusted risk model"
+}

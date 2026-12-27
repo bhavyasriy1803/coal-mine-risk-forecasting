@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+*.egg
+
+# Data (raw files too large for git); legacy MSHA data now lives in the archive
+archive/phase2_msha_us_data/data/raw/*.txt
+archive/phase2_msha_us_data/data/raw/*.csv
+archive/phase2_msha_us_data/data/raw/*.zip
+archive/phase2_msha_us_data/data/processed/*.csv
+archive/phase2_msha_us_data/data/processed/*.pkl
+
+# Models
+archive/phase2_msha_us_data/models/*.pkl
+archive/phase2_msha_us_data/models/*.joblib
+
+# Environment
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS & Office
+.DS_Store
+Thumbs.db
+~$*
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database
+*.db
+*.sqlite3
+
+# Source PDFs and research papers (large, third-party, re-obtainable).
+# Kept on disk; every file's path, size and SHA-256 is recorded in source_pdf_manifest.csv.
+indian_coal_safety_data/**/*.pdf
+indian_coal_safety_data/*.pdf
+research papers/
+
+# Local sign-in accounts and token secret (backend/india_auth.py)
+config/users.json
+config/auth_secret.key

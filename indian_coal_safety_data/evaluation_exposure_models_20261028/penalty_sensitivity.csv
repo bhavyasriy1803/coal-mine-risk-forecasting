@@ -1,0 +1,5 @@
+alpha,GLM offset: subsidiary effects,GLM offset: subsidiary + lag FA rate + lag SA rate,GLM offset: lag FA rate + lag SA rate + BG share,rolling_3yr
+0.01,1.563,1.592,1.678,1.716
+0.1,1.522,1.495,1.679,1.716
+1.0,1.573,1.558,1.704,1.716
+10.0,1.762,1.756,1.783,1.716

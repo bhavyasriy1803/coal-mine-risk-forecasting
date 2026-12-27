@@ -1,0 +1,1024 @@
+relative_path,category,folder_role,format,size_bytes,data_rows_excluding_header,columns
+DGMS_SANKET_2024.pdf,Root-level data archive,"Source document, extracted table, script, or report",pdf,2345453,,
+Data 2015.pdf,Root-level data archive,"Source document, extracted table, script, or report",pdf,9263505,,
+MoC_AR_2022-23_chap8AnnualReport2023en.pdf,Root-level data archive,"Source document, extracted table, script, or report",pdf,566195,,
+MoC_AR_2022-23_chap9AnnualReport2023en.pdf,Root-level data archive,"Source document, extracted table, script, or report",pdf,158665,,
+MoC_AR_2023-24_chap8AnnualReport2024en2.pdf,Root-level data archive,"Source document, extracted table, script, or report",pdf,513293,,
+MoC_AR_2023-24_chap9AnnualReport2024en2.pdf,Root-level data archive,"Source document, extracted table, script, or report",pdf,192338,,
+MoC_AR_2024-25_Chapter10.pdf,Root-level data archive,"Source document, extracted table, script, or report",pdf,176205,,
+MoC_AR_2024-25_Chapter8.pdf,Root-level data archive,"Source document, extracted table, script, or report",pdf,1347128,,
+MoC_AR_2024-25_Chapter9.pdf,Root-level data archive,"Source document, extracted table, script, or report",pdf,170384,,
+README.md,Navigation,Workspace index and data-grain guidance,md,4890,,
+capstone_submission_20261026/annual_subsidiary_summary.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,2757,25,6
+capstone_submission_20261026/company_year_model_samples.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,84805,192,16
+capstone_submission_20261026/company_year_selected_source.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,99618,200,15
+capstone_submission_20261026/dataset_documentation.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,6291,,
+capstone_submission_20261026/demonstration_checklist.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,2037,,
+capstone_submission_20261026/explainable_ai_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,1799,,
+capstone_submission_20261026/feature_contributions.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,611,8,3
+capstone_submission_20261026/final_report_draft.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,9952,,
+capstone_submission_20261026/india_company_fatal_accident_poisson.joblib,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",joblib,3641,,
+capstone_submission_20261026/indian_csv_inventory.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,181341,711,8
+capstone_submission_20261026/indian_data_source_register.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,4777,11,10
+capstone_submission_20261026/limitations_future_scope.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,2565,,
+capstone_submission_20261026/live_smoke_test.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,1218,,
+capstone_submission_20261026/methodology_model_selection.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,4119,,
+capstone_submission_20261026/model_coefficients.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,444,9,2
+capstone_submission_20261026/model_comparison.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,267,2,5
+capstone_submission_20261026/model_evaluation_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,2870,,
+capstone_submission_20261026/next_year_forecast_demo.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,343,8,5
+capstone_submission_20261026/out_of_time_predictions.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,29329,56,20
+capstone_submission_20261026/pipeline_manifest.json,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",json,1850,,
+capstone_submission_20261026/preprocessing_eda_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,3847,,
+capstone_submission_20261026/presentation_outline.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,1858,,
+capstone_submission_20261026/source_vintage_exceptions.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,15485,16,17
+capstone_submission_20261026/submission_readiness_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,4071,,
+capstone_submission_20261026/subsidiary_fatal_accident_trends.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,292534,,
+capstone_submission_20261026/subsidiary_summary.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,272,8,7
+capstone_submission_policy_target_v1_20261027/eligible_fatal_accident_target.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,360216,110,25
+capstone_submission_policy_target_v1_20261027/exact_lag_samples.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,98249,87,20
+capstone_submission_policy_target_v1_20261027/hindcast_feature_contributions.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,26960,184,7
+capstone_submission_policy_target_v1_20261027/hindcast_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,3790,,
+capstone_submission_policy_target_v1_20261027/model_coefficients.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,695,8,3
+capstone_submission_policy_target_v1_20261027/model_comparison.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,341,3,5
+capstone_submission_policy_target_v1_20261027/out_of_time_predictions.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,29336,23,25
+capstone_submission_policy_target_v1_20261027/pipeline_manifest.json,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",json,852,,
+capstone_submission_policy_target_v1_20261027/poisson_hindcast_model.joblib,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",joblib,3641,,
+capstone_submission_policy_target_v1_20261027/presentation_outline_v1_20261027.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,3145,,
+capstone_submission_policy_target_v1_20261027/system_implementation_status_20261027.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,6572,,
+capstone_submission_policy_target_v1_20261027/thesis_report_draft_v1_20261027.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,15651,,
+data_quality_report.md,Root-level data archive,"Source document, extracted table, script, or report",md,9569,,
+dgms_2015_source_assessment_20261027/dgms_2015_accident_source_comparison.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,26131,40,23
+dgms_2015_source_assessment_20261027/dgms_2015_exposure_candidate_values.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,10952,18,14
+dgms_2015_source_assessment_20261027/dgms_2015_source_use_assessment.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,5006,,
+dgms_pdf_discovery.json,Root-level data archive,"Source document, extracted table, script, or report",json,42,,
+expanded_collection/coal_production_by_entity_year.csv,Expanded collection,"Candidate dataset, source ledger, or documentation",csv,8588,77,9
+expanded_collection/download_and_extract.py,Expanded collection,"Candidate dataset, source ledger, or documentation",py,15597,,
+expanded_collection/download_log.json,Expanded collection,"Candidate dataset, source ledger, or documentation",json,8488,,
+expanded_collection/downloads/MoC_AR_2009-10_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,1354756,,
+expanded_collection/downloads/MoC_AR_2009-10_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,194585,,
+expanded_collection/downloads/MoC_AR_2009-10_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,1354756,,
+expanded_collection/downloads/MoC_AR_2010-11_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,617423,,
+expanded_collection/downloads/MoC_AR_2010-11_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,54136,,
+expanded_collection/downloads/MoC_AR_2010-11_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,617423,,
+expanded_collection/downloads/MoC_AR_2011-12_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,462340,,
+expanded_collection/downloads/MoC_AR_2011-12_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,654085,,
+expanded_collection/downloads/MoC_AR_2011-12_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,462340,,
+expanded_collection/downloads/MoC_AR_2012-13_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,1317431,,
+expanded_collection/downloads/MoC_AR_2012-13_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,457933,,
+expanded_collection/downloads/MoC_AR_2012-13_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,1317431,,
+expanded_collection/downloads/MoC_AR_2013-14_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,558712,,
+expanded_collection/downloads/MoC_AR_2013-14_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,886895,,
+expanded_collection/downloads/MoC_AR_2013-14_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,558712,,
+expanded_collection/downloads/MoC_AR_2014-15_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,93845,,
+expanded_collection/downloads/MoC_AR_2014-15_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,455733,,
+expanded_collection/downloads/MoC_AR_2014-15_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,611673,,
+expanded_collection/downloads/MoC_AR_2015-16_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,99375,,
+expanded_collection/downloads/MoC_AR_2015-16_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,117893,,
+expanded_collection/downloads/MoC_AR_2015-16_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,125205,,
+expanded_collection/downloads/MoC_AR_2016-17_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,3970389,,
+expanded_collection/downloads/MoC_AR_2016-17_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,3371653,,
+expanded_collection/downloads/MoC_AR_2016-17_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,14605010,,
+expanded_collection/downloads/MoC_AR_2017-18_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,91124,,
+expanded_collection/downloads/MoC_AR_2017-18_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,93343,,
+expanded_collection/downloads/MoC_AR_2017-18_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,1412873,,
+expanded_collection/downloads/MoC_AR_2018-19_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,102626,,
+expanded_collection/downloads/MoC_AR_2018-19_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,93943,,
+expanded_collection/downloads/MoC_AR_2018-19_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,1121742,,
+expanded_collection/downloads/MoC_AR_2019-20_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,113015,,
+expanded_collection/downloads/MoC_AR_2019-20_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,154545,,
+expanded_collection/downloads/MoC_AR_2019-20_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,1450524,,
+expanded_collection/downloads/MoC_AR_2020-21_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,4618967,,
+expanded_collection/downloads/MoC_AR_2020-21_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,1608464,,
+expanded_collection/downloads/MoC_AR_2020-21_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,8549819,,
+expanded_collection/downloads/MoC_AR_2021-22_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,220268,,
+expanded_collection/downloads/MoC_AR_2021-22_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,601969,,
+expanded_collection/downloads/MoC_AR_2021-22_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,661168,,
+expanded_collection/downloads/MoC_AR_2022-23_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,158665,,
+expanded_collection/downloads/MoC_AR_2022-23_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,566195,,
+expanded_collection/downloads/MoC_AR_2022-23_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,759968,,
+expanded_collection/downloads/MoC_AR_2023-24_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,192338,,
+expanded_collection/downloads/MoC_AR_2023-24_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,513293,,
+expanded_collection/downloads/MoC_AR_2023-24_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,924850,,
+expanded_collection/downloads/MoC_AR_2024-25_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,170384,,
+expanded_collection/downloads/MoC_AR_2024-25_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,1347128,,
+expanded_collection/downloads/MoC_AR_2024-25_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,1206608,,
+expanded_collection/downloads/MoC_AR_2025-26_ch9.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,234016,,
+expanded_collection/downloads/MoC_AR_2025-26_safety_ch8_0.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,410052,,
+expanded_collection/downloads/MoC_AR_2025-26_safety_ch8_1.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,1000574,,
+expanded_collection/downloads/StarRating_2018-19.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,650731,,
+expanded_collection/downloads/StarRating_2019-20.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,6254762,,
+expanded_collection/downloads/StarRating_2020-21.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,4975854,,
+expanded_collection/downloads/StarRating_2021-22.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,4864200,,
+expanded_collection/downloads/StarRating_2022-23.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,395497,,
+expanded_collection/downloads/StarRating_2023-24.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,252722,,
+expanded_collection/downloads/StarRating_2024-25.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,265242,,
+expanded_collection/downloads/StarRating_2024-25_overall.pdf,Source downloads,Downloaded original sources; preserve unchanged,pdf,2590510,,
+expanded_collection/expanded_data_quality_report.md,Expanded collection,"Candidate dataset, source ledger, or documentation",md,11451,,
+expanded_collection/expanded_indian_safety_data.csv,Expanded collection,"Candidate dataset, source ledger, or documentation",csv,20989,155,19
+expanded_collection/expanded_indian_safety_data_backup_20261026_134609_IST.csv,Expanded collection,"Candidate dataset, source ledger, or documentation",csv,17263,137,19
+expanded_collection/expanded_source_inventory.csv,Expanded collection,"Candidate dataset, source ledger, or documentation",csv,5627,42,5
+expanded_collection/extract_production.py,Expanded collection,"Candidate dataset, source ledger, or documentation",py,14387,,
+expanded_collection/extract_production_v2.py,Expanded collection,"Candidate dataset, source ledger, or documentation",py,9862,,
+expanded_collection/extracted_tables/ch9_2010-11_p1_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,381,7,4
+expanded_collection/extracted_tables/ch9_2010-11_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1091,13,4
+expanded_collection/extracted_tables/ch9_2010-11_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,586,12,9
+expanded_collection/extracted_tables/ch9_2010-11_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,693,12,17
+expanded_collection/extracted_tables/ch9_2010-11_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,494,4,17
+expanded_collection/extracted_tables/ch9_2011-12_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,648,15,5
+expanded_collection/extracted_tables/ch9_2011-12_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,866,7,4
+expanded_collection/extracted_tables/ch9_2011-12_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,581,12,9
+expanded_collection/extracted_tables/ch9_2011-12_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,689,12,17
+expanded_collection/extracted_tables/ch9_2011-12_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,488,4,17
+expanded_collection/extracted_tables/ch9_2013-14_p11_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,704,5,2
+expanded_collection/extracted_tables/ch9_2013-14_p12_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,689,5,2
+expanded_collection/extracted_tables/ch9_2013-14_p13_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,578,9,5
+expanded_collection/extracted_tables/ch9_2013-14_p13_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,362,11,2
+expanded_collection/extracted_tables/ch9_2013-14_p14_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,578,9,5
+expanded_collection/extracted_tables/ch9_2013-14_p14_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,362,11,2
+expanded_collection/extracted_tables/ch9_2013-14_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,287,6,7
+expanded_collection/extracted_tables/ch9_2013-14_p15_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,565,9,9
+expanded_collection/extracted_tables/ch9_2013-14_p15_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,569,12,9
+expanded_collection/extracted_tables/ch9_2013-14_p15_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,501,10,9
+expanded_collection/extracted_tables/ch9_2013-14_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,287,6,7
+expanded_collection/extracted_tables/ch9_2013-14_p16_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,565,9,9
+expanded_collection/extracted_tables/ch9_2013-14_p16_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,569,12,9
+expanded_collection/extracted_tables/ch9_2013-14_p16_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,509,10,9
+expanded_collection/extracted_tables/ch9_2013-14_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,529,4,17
+expanded_collection/extracted_tables/ch9_2013-14_p17_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,234,12,17
+expanded_collection/extracted_tables/ch9_2013-14_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1438,21,4
+expanded_collection/extracted_tables/ch9_2013-14_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1438,21,4
+expanded_collection/extracted_tables/ch9_2013-14_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,257,7,5
+expanded_collection/extracted_tables/ch9_2013-14_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,224,7,7
+expanded_collection/extracted_tables/ch9_2013-14_p5_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,349,7,8
+expanded_collection/extracted_tables/ch9_2013-14_p5_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,267,10,5
+expanded_collection/extracted_tables/ch9_2013-14_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,257,7,5
+expanded_collection/extracted_tables/ch9_2013-14_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,224,7,7
+expanded_collection/extracted_tables/ch9_2013-14_p6_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,349,7,8
+expanded_collection/extracted_tables/ch9_2013-14_p6_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,267,10,5
+expanded_collection/extracted_tables/ch9_2013-14_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,110,6,2
+expanded_collection/extracted_tables/ch9_2013-14_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,337,9,8
+expanded_collection/extracted_tables/ch9_2013-14_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,110,6,2
+expanded_collection/extracted_tables/ch9_2013-14_p8_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,337,9,8
+expanded_collection/extracted_tables/ch9_2014-15_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,171,3,3
+expanded_collection/extracted_tables/ch9_2014-15_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,118,2,4
+expanded_collection/extracted_tables/ch9_2015-16_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,43,2,1
+expanded_collection/extracted_tables/ch9_2015-16_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,367,5,6
+expanded_collection/extracted_tables/ch9_2015-16_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,258,3,6
+expanded_collection/extracted_tables/ch9_2015-16_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,641,10,7
+expanded_collection/extracted_tables/ch9_2015-16_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,529,11,7
+expanded_collection/extracted_tables/ch9_2015-16_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,596,16,5
+expanded_collection/extracted_tables/ch9_2015-16_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,152,3,5
+expanded_collection/extracted_tables/ch9_2015-16_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,350,8,5
+expanded_collection/extracted_tables/ch9_2015-16_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,462,15,4
+expanded_collection/extracted_tables/ch9_2016-17_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,24,5,1
+expanded_collection/extracted_tables/ch9_2016-17_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,16,3,1
+expanded_collection/extracted_tables/ch9_2016-17_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,52,12,1
+expanded_collection/extracted_tables/ch9_2016-17_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,72,17,1
+expanded_collection/extracted_tables/ch9_2016-17_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,16,3,1
+expanded_collection/extracted_tables/ch9_2016-17_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,36,8,1
+expanded_collection/extracted_tables/ch9_2017-18_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,406,5,7
+expanded_collection/extracted_tables/ch9_2017-18_p2_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,298,3,7
+expanded_collection/extracted_tables/ch9_2017-18_p2_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2017-18_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,611,10,7
+expanded_collection/extracted_tables/ch9_2017-18_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/ch9_2017-18_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,549,12,7
+expanded_collection/extracted_tables/ch9_2017-18_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2017-18_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,664,18,6
+expanded_collection/extracted_tables/ch9_2017-18_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/ch9_2017-18_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,152,3,5
+expanded_collection/extracted_tables/ch9_2017-18_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,322,8,5
+expanded_collection/extracted_tables/ch9_2017-18_p6_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2018-19_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,336,5,7
+expanded_collection/extracted_tables/ch9_2018-19_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,276,4,7
+expanded_collection/extracted_tables/ch9_2018-19_p3_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2018-19_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,562,9,7
+expanded_collection/extracted_tables/ch9_2018-19_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/ch9_2018-19_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,585,13,7
+expanded_collection/extracted_tables/ch9_2018-19_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2018-19_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,655,18,6
+expanded_collection/extracted_tables/ch9_2018-19_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/ch9_2019-20_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,424,5,7
+expanded_collection/extracted_tables/ch9_2019-20_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,369,4,7
+expanded_collection/extracted_tables/ch9_2019-20_p3_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2019-20_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,491,8,6
+expanded_collection/extracted_tables/ch9_2019-20_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2019-20_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,346,9,6
+expanded_collection/extracted_tables/ch9_2019-20_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2019-20_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,504,13,6
+expanded_collection/extracted_tables/ch9_2019-20_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2019-20_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,295,7,6
+expanded_collection/extracted_tables/ch9_2019-20_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,153,3,5
+expanded_collection/extracted_tables/ch9_2019-20_p7_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,296,7,5
+expanded_collection/extracted_tables/ch9_2019-20_p7_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2019-20_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,566,8,6
+expanded_collection/extracted_tables/ch9_2019-20_p8_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2019-20_p9_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,395,8,6
+expanded_collection/extracted_tables/ch9_2019-20_p9_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,168,3,4
+expanded_collection/extracted_tables/ch9_2019-20_p9_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/ch9_2020-21_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,30,9,2
+expanded_collection/extracted_tables/ch9_2020-21_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,21,6,2
+expanded_collection/extracted_tables/ch9_2020-21_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,36,11,2
+expanded_collection/extracted_tables/ch9_2020-21_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,20,4,1
+expanded_collection/extracted_tables/ch9_2020-21_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,20,4,1
+expanded_collection/extracted_tables/ch9_2020-21_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,24,5,1
+expanded_collection/extracted_tables/ch9_2020-21_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,5,2
+expanded_collection/extracted_tables/ch9_2021-22_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,630,13,4
+expanded_collection/extracted_tables/ch9_2021-22_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,459,7,3
+expanded_collection/extracted_tables/ch9_2021-22_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,660,13,3
+expanded_collection/extracted_tables/ch9_2021-22_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,160,6,1
+expanded_collection/extracted_tables/ch9_2021-22_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,298,8,2
+expanded_collection/extracted_tables/ch9_2021-22_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,275,8,3
+expanded_collection/extracted_tables/ch9_2021-22_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,271,8,2
+expanded_collection/extracted_tables/ch9_2021-22_p7_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,93,2,3
+expanded_collection/extracted_tables/ch9_2021-22_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,164,2,3
+expanded_collection/extracted_tables/ch9_2021-22_p8_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,156,2,3
+expanded_collection/extracted_tables/ch9_2021-22_p8_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,260,7,1
+expanded_collection/extracted_tables/ch9_2022-23_p10_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,205,5,1
+expanded_collection/extracted_tables/ch9_2022-23_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,622,13,4
+expanded_collection/extracted_tables/ch9_2022-23_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,512,7,3
+expanded_collection/extracted_tables/ch9_2022-23_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,252,2,3
+expanded_collection/extracted_tables/ch9_2022-23_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,673,11,4
+expanded_collection/extracted_tables/ch9_2022-23_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,359,6,2
+expanded_collection/extracted_tables/ch9_2022-23_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,328,10,2
+expanded_collection/extracted_tables/ch9_2022-23_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,273,4,3
+expanded_collection/extracted_tables/ch9_2022-23_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,186,2,3
+expanded_collection/extracted_tables/ch9_2022-23_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,507,12,2
+expanded_collection/extracted_tables/ch9_2022-23_p7_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,134,2,2
+expanded_collection/extracted_tables/ch9_2022-23_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,198,4,2
+expanded_collection/extracted_tables/ch9_2022-23_p8_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,299,8,2
+expanded_collection/extracted_tables/ch9_2022-23_p8_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,299,9,3
+expanded_collection/extracted_tables/ch9_2022-23_p9_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,94,2,3
+expanded_collection/extracted_tables/ch9_2022-23_p9_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,91,2,3
+expanded_collection/extracted_tables/ch9_2022-23_p9_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,308,4,1
+expanded_collection/extracted_tables/ch9_2023-24_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,610,9,8
+expanded_collection/extracted_tables/ch9_2023-24_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,466,6,9
+expanded_collection/extracted_tables/ch9_2023-24_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,812,14,8
+expanded_collection/extracted_tables/ch9_2023-24_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,287,8,4
+expanded_collection/extracted_tables/ch9_2023-24_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,279,10,4
+expanded_collection/extracted_tables/ch9_2023-24_p5_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,191,5,4
+expanded_collection/extracted_tables/ch9_2023-24_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,220,6,4
+expanded_collection/extracted_tables/ch9_2023-24_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,446,6,8
+expanded_collection/extracted_tables/ch9_2023-24_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,369,5,5
+expanded_collection/extracted_tables/ch9_2023-24_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,391,8,7
+expanded_collection/extracted_tables/ch9_2023-24_p7_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,293,5,8
+expanded_collection/extracted_tables/ch9_2023-24_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,763,10,2
+expanded_collection/extracted_tables/ch9_2024-25_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,604,9,8
+expanded_collection/extracted_tables/ch9_2024-25_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,555,6,10
+expanded_collection/extracted_tables/ch9_2024-25_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,948,14,9
+expanded_collection/extracted_tables/ch9_2024-25_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,283,10,4
+expanded_collection/extracted_tables/ch9_2024-25_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,326,10,4
+expanded_collection/extracted_tables/ch9_2024-25_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,628,9,8
+expanded_collection/extracted_tables/ch9_2024-25_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,433,6,5
+expanded_collection/extracted_tables/ch9_2024-25_p6_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,168,3,7
+expanded_collection/extracted_tables/ch9_2024-25_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,366,7,7
+expanded_collection/extracted_tables/ch9_2024-25_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,386,5,8
+expanded_collection/extracted_tables/ch9_2024-25_p7_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,259,3,2
+expanded_collection/extracted_tables/ch9_2024-25_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,339,4,2
+expanded_collection/extracted_tables/ch9_2025-26_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,316,7,5
+expanded_collection/extracted_tables/ch9_2025-26_p3_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,532,6,12
+expanded_collection/extracted_tables/ch9_2025-26_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,181,4,4
+expanded_collection/extracted_tables/ch9_2025-26_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,499,13,6
+expanded_collection/extracted_tables/ch9_2025-26_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,468,10,5
+expanded_collection/extracted_tables/ch9_2025-26_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,175,9,3
+expanded_collection/extracted_tables/ch9_2025-26_p5_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,175,9,3
+expanded_collection/extracted_tables/ch9_2025-26_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,447,9,6
+expanded_collection/extracted_tables/ch9_2025-26_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,301,10,5
+expanded_collection/extracted_tables/ch9_2025-26_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,246,5,6
+expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_0_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,409,5,6
+expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_1_p1_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,381,7,4
+expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_1_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1091,13,4
+expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_1_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,586,12,9
+expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_1_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,693,12,17
+expanded_collection/extracted_tables/moc_MoC_AR_2010-11_safety_ch8_1_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,494,4,17
+expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_0_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,343,4,6
+expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,648,15,5
+expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,866,7,4
+expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,581,12,9
+expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,689,12,17
+expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,488,4,17
+expanded_collection/extracted_tables/moc_MoC_AR_2011-12_safety_ch8_1_p5_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_0_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,347,4,6
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_0_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,347,4,6
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p11_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,704,5,2
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p12_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,689,5,2
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p13_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,578,9,5
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p13_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,362,11,2
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p14_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,578,9,5
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p14_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,362,11,2
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,287,6,7
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p15_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,565,9,9
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p15_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,569,12,9
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p15_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,501,10,9
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,287,6,7
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p16_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,565,9,9
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p16_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,569,12,9
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p16_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,509,10,9
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,529,4,17
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p17_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,234,12,17
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1438,21,4
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1438,21,4
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,257,7,5
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,224,7,7
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p5_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,349,7,8
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p5_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,267,10,5
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,257,7,5
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,224,7,7
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p6_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,349,7,8
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p6_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,267,10,5
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,110,6,2
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,337,9,8
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,110,6,2
+expanded_collection/extracted_tables/moc_MoC_AR_2013-14_safety_ch8_1_p8_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,337,9,8
+expanded_collection/extracted_tables/moc_MoC_AR_2014-15_safety_ch8_1_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,714,5,2
+expanded_collection/extracted_tables/moc_MoC_AR_2014-15_safety_ch8_1_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,119,5,3
+expanded_collection/extracted_tables/moc_MoC_AR_2014-15_safety_ch8_1_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,119,5,3
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_0_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,43,2,1
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_0_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,262,4,3
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_0_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,131,2,5
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_0_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,132,2,5
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p10_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,146,6,3
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p10_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,225,2,9
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,44,2,1
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,616,10,9
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,539,8,6
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,686,5,2
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,554,14,2
+expanded_collection/extracted_tables/moc_MoC_AR_2015-16_safety_ch8_1_p9_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,119,5,3
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_0_p1_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_0_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,12,2,1
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_0_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,2,5
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p11_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,48,11,1
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p11_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,24,5,1
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p12_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,36,11,2
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p12_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,3
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p12_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,3
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p12_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,3
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p14_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,24,5,1
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,6,1,2
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p15_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,9,2,2
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p15_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,9,2,2
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,5,2
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,40,9,3
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p5_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,63,8,6
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,40,9,1
+expanded_collection/extracted_tables/moc_MoC_AR_2016-17_safety_ch8_1_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,52,12,1
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,444,4,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p2_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,131,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,155,2,5
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p3_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,112,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p3_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,156,2,5
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_0_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p10_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,553,9,4
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p10_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p11_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,441,9,2
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p11_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,578,5,2
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p11_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,168,4,2
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p11_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p12_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,546,11,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p12_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,125,5,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p12_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,102,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p12_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,200,2,7
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p12_t4.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p13_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,82,1,5
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p13_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,79,1,6
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p13_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p14_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,197,6,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p14_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,141,6,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p14_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,228,2,9
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p15_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,247,2,20
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p15_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,343,2,20
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p15_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,15,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,15,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p18_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,620,10,9
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p2_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,60,5,9
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p4_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,556,8,6
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p4_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,512,10,9
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p4_t4.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,760,12,13
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,12,2,1
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2017-18_safety_ch8_1_p9_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,288,4,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,195,4,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,102,2,4
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p4_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,154,2,7
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_0_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p10_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p11_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p12_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,15,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p13_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p14_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,15,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,579,10,6
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p15_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,604,14,2
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p16_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,609,5,2
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p16_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,15,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,116,6,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p17_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p18_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,520,11,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p18_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,93,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p18_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,15,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p19_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,254,2,8
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p19_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,84,1,6
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p19_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,165,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p19_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p20_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,388,6,9
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p20_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,408,7,9
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p20_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,15,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p21_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p22_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,551,4,2
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p22_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,15,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,55,4,4
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,620,10,9
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p5_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,100,9,9
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p5_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,582,8,6
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p5_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,495,10,9
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p5_t4.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1220,20,13
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,14,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2018-19_safety_ch8_1_p9_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,364,4,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,216,2,7
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p3_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,308,4,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,85,2,4
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p4_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_0_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p10_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,447,10,13
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p10_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,834,10,13
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p10_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p11_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p12_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p13_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p14_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p18_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p19_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p20_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,549,9,4
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p20_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,129,6,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p20_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p21_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,529,11,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p21_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,101,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p21_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,252,2,8
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p21_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,92,1,6
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p21_t4.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p22_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,161,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p22_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p23_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,448,7,9
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p23_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,412,7,9
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p23_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p24_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p25_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,57,4,4
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,541,12,2
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p3_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,69,2,2
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p3_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,619,10,9
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p7_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p8_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p9_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,523,8,6
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p9_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,506,10,9
+expanded_collection/extracted_tables/moc_MoC_AR_2019-20_safety_ch8_1_p9_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,6,1,2
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,42,13,2
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,80,15,4
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,55,10,4
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,154,13,10
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,24,7,2
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,80,9,7
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,33,2,10
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_0_p8_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,24,7,2
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p10_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,27,8,2
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p12_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,63,8,6
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p13_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,77,10,6
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p13_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,77,10,6
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p14_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,77,10,6
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p14_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,21,6,2
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,60,14,1
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,32,7,3
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,3
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,36,8,1
+expanded_collection/extracted_tables/moc_MoC_AR_2020-21_safety_ch8_1_p9_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,36,8,1
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,390,7,3
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,12,2,1
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p16_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,24,7,2
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,68,2,2
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p17_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,136,7,1
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p18_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,151,5,1
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p18_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,109,4,2
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p18_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,46,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p19_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,374,7,3
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p19_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,112,3,2
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p21_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,82,1,2
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p21_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,349,14,2
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p22_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1062,30,3
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,246,12,2
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_0_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,18,3,1
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,373,9,2
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,84,6,1
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p18_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,241,7,1
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p20_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,337,8,3
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p20_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,337,8,3
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,253,3,5
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,420,10,3
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,245,8,3
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,378,10,3
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,296,10,4
+expanded_collection/extracted_tables/moc_MoC_AR_2021-22_safety_ch8_1_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,547,10,4
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p13_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,393,7,3
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p14_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,12,2,1
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p14_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,6,1,2
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p15_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,80,2,2
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p15_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,141,6,1
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,60,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p16_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,60,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p16_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,377,7,3
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p16_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,81,3,2
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p19_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,112,7,2
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p20_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,151,6,2
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p20_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,193,7,3
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p20_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,498,15,2
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p21_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,401,11,3
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_0_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,239,12,2
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p13_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,376,9,2
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p14_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,528,13,3
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,207,8,2
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p16_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,378,10,3
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,334,10,6
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p17_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,650,10,5
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p18_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,64,4,2
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p18_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,377,9,3
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p19_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,308,8,3
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p20_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,40,6,1
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p22_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,242,7,1
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p22_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,68,3,1
+expanded_collection/extracted_tables/moc_MoC_AR_2022-23_safety_ch8_1_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,25,4,1
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,425,6,6
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p15_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,139,2,2
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p15_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,279,8,4
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,12,2,3
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p16_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,3
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,3
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p17_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,105,2,4
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p17_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,179,6,3
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p18_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,129,2,6
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p18_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,129,2,6
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p18_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,249,6,4
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p18_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,104,3,4
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p21_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,207,7,4
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p21_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,286,5,4
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p22_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,286,6,9
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p22_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,255,5,6
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p22_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,285,5,6
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p22_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,274,5,6
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p22_t4.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,87,2,6
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p23_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,488,5,6
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,317,12,4
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,126,3,4
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_0_p7_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,141,2,4
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p14_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,521,8,4
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,639,11,9
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,453,8,5
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,504,10,9
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p17_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,496,10,9
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p18_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,496,10,17
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p18_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1012,10,17
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p19_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,169,4,5
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p19_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,562,11,9
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p21_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,59,6,2
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,335,8,2
+expanded_collection/extracted_tables/moc_MoC_AR_2023-24_safety_ch8_1_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,350,6,2
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,479,5,7
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p15_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,173,1,7
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p15_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,119,2,2
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,750,10,7
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p16_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,15,2,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p16_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,10,1,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,10,1,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p17_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,139,3,5
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p17_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,249,7,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p18_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,12,2,1
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p18_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,151,2,6
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p18_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,151,2,6
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p18_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,278,8,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p19_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,118,3,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,460,12,5
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,151,3,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_0_p6_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,162,2,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,647,11,9
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p18_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,405,8,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p18_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,330,5,9
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p19_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,369,6,9
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p19_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,502,10,17
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p19_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,671,6,17
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p20_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,586,5,17
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p20_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,151,4,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p20_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,332,5,9
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p21_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,398,7,9
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p32_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1027,11,3
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p32_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1210,10,3
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p33_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,118,6,3
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p34_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,577,10,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p35_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,174,2,2
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p35_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,63,1,4
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,177,3,2
+expanded_collection/extracted_tables/moc_MoC_AR_2024-25_safety_ch8_1_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,362,9,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p16_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,102,1,5
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p17_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,472,10,5
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p19_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,69,3,3
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p19_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,104,7,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,6,1,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p20_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,81,1,4
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p20_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,81,1,4
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p20_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,126,8,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p20_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,19,1,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p20_t4.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,6,1,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,562,12,5
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p4_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,12,2,1
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,57,3,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_0_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,45,2,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p18_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,262,7,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p19_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,358,8,7
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,6,1,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p20_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,373,5,8
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p20_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,10,1,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p21_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,343,8,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p21_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,362,10,7
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p21_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,300,7,15
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p22_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,212,4,15
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p22_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,870,10,15
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p22_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,121,4,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p22_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,54,4,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p22_t4.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,52,2,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p25_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,383,8,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p26_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,69,2,1
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p26_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,37,1,3
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p27_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,73,2,4
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p27_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,105,2,4
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p28_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,32,7,1
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p28_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,997,9,1
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p28_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,12,2,1
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p29_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,344,1,1
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,6,1,2
+expanded_collection/extracted_tables/moc_MoC_AR_2025-26_safety_ch8_1_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,495,11,1
+expanded_collection/extracted_tables/nlcil_safety_statistics.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1753,6,17
+expanded_collection/extracted_tables/sanket_deep_p19_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,232,10,4
+expanded_collection/extracted_tables/sanket_deep_p20_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,270,10,4
+expanded_collection/extracted_tables/sanket_deep_p21_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,85,9,1
+expanded_collection/extracted_tables/sanket_deep_p21_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/sanket_deep_p21_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,105,9,1
+expanded_collection/extracted_tables/sanket_deep_p21_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/sanket_deep_p21_t4.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/sanket_deep_p21_t5.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/sanket_deep_p22_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,100,3,3
+expanded_collection/extracted_tables/sanket_deep_p22_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,108,8,1
+expanded_collection/extracted_tables/sanket_deep_p22_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/sanket_deep_p22_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,8,1,1
+expanded_collection/extracted_tables/sanket_deep_p23_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,984,23,40
+expanded_collection/extracted_tables/sanket_deep_p25_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,102,3,3
+expanded_collection/extracted_tables/sanket_deep_p25_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,115,7,1
+expanded_collection/extracted_tables/sanket_deep_p26_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,720,17,39
+expanded_collection/extracted_tables/sanket_deep_p27_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,6,1,2
+expanded_collection/extracted_tables/sanket_deep_p28_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,747,24,4
+expanded_collection/extracted_tables/sanket_deep_p30_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1346,19,12
+expanded_collection/extracted_tables/star_StarRating_2018-19_p1_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,303,12,6
+expanded_collection/extracted_tables/star_StarRating_2018-19_p1_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,355,8,14
+expanded_collection/extracted_tables/star_StarRating_2018-19_p1_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,339,8,14
+expanded_collection/extracted_tables/star_StarRating_2018-19_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,356,8,14
+expanded_collection/extracted_tables/star_StarRating_2018-19_p2_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,293,8,10
+expanded_collection/extracted_tables/star_StarRating_2019-20_p10_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,168,23,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p11_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,168,23,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p12_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,168,23,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p13_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,175,24,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p14_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,147,20,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p15_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,133,18,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,210,29,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,217,30,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,238,33,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,231,32,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,196,27,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,217,30,6
+expanded_collection/extracted_tables/star_StarRating_2019-20_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,120,19,5
+expanded_collection/extracted_tables/star_StarRating_2019-20_p9_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,168,23,6
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,137,7,5
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,137,7,5
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t10.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,139,7,5
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t11.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,261,8,15
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,140,7,5
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,134,7,5
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t4.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,134,7,5
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t5.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,132,7,5
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t6.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,142,7,5
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t7.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,140,7,5
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t8.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,139,7,5
+expanded_collection/extracted_tables/star_StarRating_2022-23_p2_t9.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,134,7,5
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,140,7,5
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,137,7,5
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t10.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,143,7,5
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t11.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,261,8,15
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,141,7,5
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,135,7,5
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t4.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,135,7,5
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t5.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,133,7,5
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t6.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,142,7,5
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t7.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,139,7,5
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t8.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,141,7,5
+expanded_collection/extracted_tables/star_StarRating_2023-24_p2_t9.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,135,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p10_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1715,48,2
+expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,2812,54,7
+expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p3_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,3011,57,7
+expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p4_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,1479,26,7
+expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p5_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,4745,86,7
+expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p6_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,4540,86,7
+expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p7_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,2290,40,7
+expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p8_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,700,11,7
+expanded_collection/extracted_tables/star_StarRating_2024-25_overall_p9_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,2614,39,7
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t0.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,138,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t1.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,139,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t10.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,144,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t11.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,169,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t2.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,140,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t3.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,135,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t4.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,135,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t5.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,133,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t6.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,141,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t7.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,140,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t8.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,139,7,5
+expanded_collection/extracted_tables/star_StarRating_2024-25_p2_t9.csv,Extracted tables,Machine-extracted table candidates; verify against source,csv,135,7,5
+expanded_collection/missing_safety_years_report.md,Expanded collection,"Candidate dataset, source ledger, or documentation",md,4569,,
+expanded_collection/parse_structured_data.py,Expanded collection,"Candidate dataset, source ledger, or documentation",py,16313,,
+expanded_collection/production_extraction_report.md,Expanded collection,"Candidate dataset, source ledger, or documentation",md,3922,,
+expanded_collection/production_validation_report.md,Expanded collection,"Candidate dataset, source ledger, or documentation",md,9058,,
+expanded_collection/safety_data_update_report.md,Expanded collection,"Candidate dataset, source ledger, or documentation",md,2957,,
+expanded_collection/sanket_causes_by_year.csv,Expanded collection,"Candidate dataset, source ledger, or documentation",csv,13237,180,4
+expanded_collection/star_rating_mine_level.csv,Expanded collection,"Candidate dataset, source ledger, or documentation",csv,71997,1099,4
+extract_and_compile.py,Root-level data archive,"Source document, extracted table, script, or report",py,8188,,
+fatal_accident_exclusion_review_20261027/chronological_validation_feasibility.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,9218,,
+fatal_accident_exclusion_review_20261027/fatal_accident_coverage_by_subsidiary.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,1262,8,13
+fatal_accident_exclusion_review_20261027/fatal_accident_coverage_by_year.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,1553,27,12
+fatal_accident_exclusion_review_20261027/fatal_accident_exclusion_review.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,339854,72,26
+fatal_accident_source_reconstruction_2021_2022_20261027/fatal_accident_source_reconstruction.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,131651,80,38
+fatal_accident_source_reconstruction_2021_2022_20261027/reconstruction_validation_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,3974,,
+fatal_accident_source_reconstruction_2021_2022_20261027/source_agreement_and_conflict_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,6121,,
+fatal_accident_target_table_v1_20261027/fatal_accident_target_table.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,360327,110,25
+fatal_accident_target_table_v1_20261027/target_table_build_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,4619,,
+fatal_accident_target_table_v1_20261027/target_table_coverage_by_subsidiary.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,1223,8,13
+fatal_accident_target_table_v1_20261027/target_table_coverage_by_year.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,2080,27,13
+full_historical_coverage_research_report.md,Root-level data archive,"Source document, extracted table, script, or report",md,27977,,
+historical_company_safety/expansion_1999_2025/annual_coverage_summary_1999_2025.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,5964,27,10
+historical_company_safety/expansion_1999_2025/annual_coverage_summary_1999_2025_v2.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,5964,27,10
+historical_company_safety/expansion_1999_2025/historical_company_safety_expansion_validation_report.md,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",md,5891,,
+historical_company_safety/expansion_1999_2025/historical_company_safety_expansion_validation_report_v2.md,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",md,6287,,
+historical_company_safety/expansion_1999_2025/historical_company_safety_reconciled_1999_2025.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,93703,243,12
+historical_company_safety/expansion_1999_2025/historical_company_safety_reconciled_1999_2025_v2.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,93703,243,12
+historical_company_safety/expansion_1999_2025/historical_company_safety_source_observations.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,135761,252,25
+historical_company_safety/expansion_1999_2025/historical_company_safety_source_observations_v2.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,135761,252,25
+historical_company_safety/expansion_1999_2025/source_coverage_matrix_1999_2025.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,157803,252,24
+historical_company_safety/expansion_1999_2025/source_coverage_matrix_1999_2025_v2.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,157803,252,24
+historical_company_safety/expansion_1999_2025/source_discrepancy_and_revision_ledger.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,2838,8,10
+historical_company_safety/expansion_1999_2025/source_discrepancy_and_revision_ledger_v2.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,2838,8,10
+historical_company_safety/expansion_1999_2025/source_inventory_1999_2025.md,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",md,9476,,
+historical_company_safety/expansion_1999_2025/source_inventory_1999_2025_v2.md,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",md,9476,,
+historical_company_safety/historical_company_safety_2000_2016.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,39797,153,13
+historical_company_safety/historical_company_safety_audit_report.md,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",md,14824,,
+historical_company_safety/historical_company_safety_source_ledger.csv,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",csv,39797,153,13
+historical_company_safety/historical_company_safety_validation_report.md,Company/subsidiary data,"Historical outcomes, source editions, or audit outputs",md,9529,,
+historical_data_source_research_report_20261026.md,Root-level data archive,"Source document, extracted table, script, or report",md,25340,,
+historical_expansion_20261026/A_national_coal_safety_source_observations.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,23193,50,21
+historical_expansion_20261026/B_cil_subsidiary_candidate_1999_2025.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,83668,216,12
+historical_expansion_20261026/B_source_discrepancy_and_revision_ledger.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,2838,8,10
+historical_expansion_20261026/B_subsidiary_source_observations_1999_2025.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,135761,252,25
+historical_expansion_20261026/C_mine_year_accident_candidate_2020_2024.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,35088,502,13
+historical_expansion_20261026/D1_company_fiscal_year_production_candidate_2018_19_2024_25.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,8588,77,9
+historical_expansion_20261026/D2_dgms_national_employment_production_benchmarks.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,5290,11,18
+historical_expansion_20261026/D3_operating_mine_counts_and_production_2024.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,1194,4,15
+historical_expansion_20261026/D4_star_rating_raw_mine_candidate.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,71997,1099,4
+historical_expansion_20261026/build_candidates.py,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,py,22979,,
+historical_expansion_20261026/candidate_dataset_catalog.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,2265,8,8
+historical_expansion_20261026/expansion_research_and_data_audit_report.md,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,md,21617,,
+historical_expansion_20261026/expansion_validation_summary.txt,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,txt,1562,,
+historical_expansion_20261026/historical_expansion_discrepancy_register.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,5140,14,11
+historical_expansion_20261026/official_indian_source_inventory.csv,Historical candidate data,Separate national/subsidiary/mine/exposure candidate tables,csv,31213,35,12
+historical_mine_level_source_verification_20261026.md,Root-level data archive,"Source document, extracted table, script, or report",md,12036,,
+indian_coal_safety_data.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,8257,42,16
+indian_only_data_inventory_v1_20261027/data/exposure_and_features/DGMS_national_employment_production_benchmarks.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,5290,11,18
+indian_only_data_inventory_v1_20261027/data/exposure_and_features/Star_Rating_mine_raw_candidate.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,71997,1099,4
+indian_only_data_inventory_v1_20261027/data/exposure_and_features/coal_production_by_entity_year.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,8588,77,9
+indian_only_data_inventory_v1_20261027/data/exposure_and_features/company_fiscal_year_production_2018_19_2024_25.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,8588,77,9
+indian_only_data_inventory_v1_20261027/data/exposure_and_features/operating_mine_counts_2024.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,1194,4,15
+indian_only_data_inventory_v1_20261027/data/exposure_and_features/star_rating_mine_level.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,71997,1099,4
+indian_only_data_inventory_v1_20261027/data/mine_year/Lok_Sabha_Q181_mine_year_2020_2024.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,35088,502,13
+indian_only_data_inventory_v1_20261027/data/national/DGMS_national_source_observations_1990_2025.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,23193,50,21
+indian_only_data_inventory_v1_20261027/data/source_vintages/national_and_mine_event_candidates.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,8257,42,16
+indian_only_data_inventory_v1_20261027/data/source_vintages/subsidiary_reconciled_candidate_original_v1.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,93703,243,12
+indian_only_data_inventory_v1_20261027/data/source_vintages/subsidiary_source_observations_original_v1.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,135761,252,25
+indian_only_data_inventory_v1_20261027/data/source_vintages/subsidiary_source_vintages_comparison_1999_2025.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,2838,8,10
+indian_only_data_inventory_v1_20261027/data/subsidiary/DGMS_MoC_subsidiary_source_observations_1999_2025_v2.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,135761,252,25
+indian_only_data_inventory_v1_20261027/data/subsidiary/expanded_indian_safety_data_155rows.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,20989,155,19
+indian_only_data_inventory_v1_20261027/data/subsidiary/historical_company_safety_2000_2016.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,39797,153,13
+indian_only_data_inventory_v1_20261027/data/subsidiary/subsidiary_reconciled_candidate_1999_2025_v2.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,93703,243,12
+indian_only_data_inventory_v1_20261027/data/target_views/2021_2022_source_reconstruction.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,131651,80,38
+indian_only_data_inventory_v1_20261027/data/target_views/coverage_by_year_entity_measure_decision_ledger.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,336290,864,18
+indian_only_data_inventory_v1_20261027/data/target_views/fatal_accident_exclusion_review_1999_2025.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,339854,72,26
+indian_only_data_inventory_v1_20261027/data/target_views/fatal_accident_target_table_v1.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,360327,110,25
+indian_only_data_inventory_v1_20261027/data/target_views/row_level_source_decision_evidence_1999_2025.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,3293287,2489,46
+indian_only_data_inventory_v1_20261027/dataset_inventory.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,10893,23,13
+indian_only_data_inventory_v1_20261027/fatal_target_status_by_year_entity.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,128721,216,14
+indian_only_data_inventory_v1_20261027/indian_only_inventory_and_data_status_report.md,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",md,17931,,
+indian_only_data_inventory_v1_20261027/national_source_vintages_2024_2025.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,8593,10,17
+indian_only_data_inventory_v1_20261027/package_manifest.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,6484,21,8
+indian_only_data_inventory_v1_20261027/source_decision_counts.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,515294,2488,10
+indian_only_data_inventory_v1_20261027/sources/dgms_bulletin_2026-01-07.pdf,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",pdf,3957929,,
+indian_only_data_inventory_v1_20261027/sources/lok_sabha_q4211_2026-03-18.pdf,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",pdf,233592,,
+indian_only_data_inventory_v1_20261027/state_source_vintages_q4211_2022_2026.csv,Versioned inventory package,"Snapshot, new transcription, source PDF, manifest, or report",csv,153269,188,18
+mine_level/extraction_test/extraction_test_report_20261026.md,Mine-level data,"Mine-year reported rows, source material, or extraction artifacts",md,3740,,
+mine_level/extraction_test/lok_sabha_q181_sample_20261026.csv,Mine-level data,"Mine-year reported rows, source material, or extraction artifacts",csv,833,13,10
+mine_level/flagged_mine_name_review_20261026.md,Mine-level data,"Mine-year reported rows, source material, or extraction artifacts",md,7478,,
+mine_level/lok_sabha_q181_full_extraction_report_20261026.md,Mine-level data,"Mine-year reported rows, source material, or extraction artifacts",md,4886,,
+mine_level/lok_sabha_q181_mine_accidents_2020_2024.csv,Mine-level data,"Mine-year reported rows, source material, or extraction artifacts",csv,35088,502,13
+mine_level/raw/lok_sabha_q181_coal_mine_accidents_20261026.pdf,Mine-level data,"Mine-year reported rows, source material, or extraction artifacts",pdf,593610,,
+moc_ch8_MoC_AR_2024-25_Chapter8_p15_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,479,5,7
+moc_ch8_MoC_AR_2024-25_Chapter8_p15_t2.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,119,2,2
+moc_ch8_MoC_AR_2024-25_Chapter8_p16_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,750,10,7
+moc_ch8_MoC_AR_2024-25_Chapter8_p16_t1.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,15,2,4
+moc_ch8_MoC_AR_2024-25_Chapter8_p17_t1.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,139,3,5
+moc_ch8_MoC_AR_2024-25_Chapter8_p17_t2.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,249,7,4
+moc_ch8_MoC_AR_2024-25_Chapter8_p18_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,12,2,1
+moc_ch8_MoC_AR_2024-25_Chapter8_p18_t1.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,151,2,6
+moc_ch8_MoC_AR_2024-25_Chapter8_p18_t2.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,151,2,6
+moc_ch8_MoC_AR_2024-25_Chapter8_p18_t3.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,278,8,4
+moc_ch8_MoC_AR_2024-25_Chapter8_p19_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,118,3,4
+moc_ch8_MoC_AR_2024-25_Chapter8_p4_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,460,12,5
+moc_ch8_MoC_AR_2024-25_Chapter8_p6_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,151,3,4
+moc_ch8_MoC_AR_2024-25_Chapter8_p6_t1.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,162,2,4
+model_readiness_review_20261027/source_conflict_decision_register.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,14642,18,12
+model_readiness_review_20261027/source_selection_policy.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,12406,,
+predictor_availability_audit_20261027/forecast_feasibility_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,12904,,
+predictor_availability_audit_20261027/predictor_inventory.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,21554,20,15
+predictor_availability_audit_20261027/predictor_year_coverage.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,96604,273,10
+predictor_source_screening_20261027/extracted_table_screening.csv,Predictor source screening,PDF/CSV screen and candidate predictor audit,csv,288166,798,9
+predictor_source_screening_20261027/machinery_dangerous_occurrence_candidates.csv,Predictor source screening,PDF/CSV screen and candidate predictor audit,csv,26503,30,18
+predictor_source_screening_20261027/mechanized_roof_drilling_inventory_2013_14.csv,Predictor source screening,PDF/CSV screen and candidate predictor audit,csv,48270,77,15
+predictor_source_screening_20261027/pdf_source_screening.csv,Predictor source screening,PDF/CSV screen and candidate predictor audit,csv,190781,102,18
+predictor_source_screening_20261027/predictor_candidate_register.csv,Predictor source screening,PDF/CSV screen and candidate predictor audit,csv,5601,9,10
+predictor_source_screening_20261027/predictor_source_screening_report.md,Predictor source screening,PDF/CSV screen and candidate predictor audit,md,12797,,
+project_audit_20261026/company_level_forecasting_design.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,18620,,
+project_audit_20261026/indian_only_data_inventory.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,16917,24,11
+project_audit_20261026/indian_only_data_inventory.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,15164,,
+project_audit_20261026/indian_only_source_of_truth_plan.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,8668,,
+project_audit_20261026/parliamentary_and_cil_2024_2025_followup.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,5280,,
+project_audit_20261026/prediction_feasibility_assessment.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,14361,,
+project_audit_20261026/project_artifact_inventory.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,190716,951,5
+project_audit_20261026/project_inventory_and_pipeline_audit.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,7919,,
+project_audit_20261026/safety_data_audit_correction_2025_cil.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,2308,,
+project_audit_20261026/standing_committee_2025_cil_table_review.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,4398,,
+project_audit_20261026/targeted_data_discrepancy_register.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,4619,11,10
+project_audit_20261026/targeted_indian_data_audit.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,7545,,
+project_audit_20261026_dgms_discrepancy_investigation/dgms_source_investigation_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,13628,,
+project_audit_20261026_dgms_discrepancy_investigation/historical_source_verification_supplement.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,167591,256,20
+project_audit_20261026_dgms_discrepancy_investigation/unresolved_issues_and_follow_up.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,3983,,
+project_audit_20261026_dgms_discrepancy_investigation/updated_discrepancy_register.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,10345,8,12
+project_audit_20261026_fatal_accident_verification/fatal_accident_discrepancy_register_1999_2025.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,3177,8,7
+project_audit_20261026_fatal_accident_verification/fatal_accident_source_verification_ledger_1999_2025.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,107877,216,18
+project_audit_20261026_fatal_accident_verification/fatal_accident_source_verification_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,7024,,
+project_audit_20261026_fatal_accident_verification/manual_source_inspection_needed.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,2785,,
+project_audit_20261026_integration/data_coverage_aggregation_matrix.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,11668,19,11
+project_audit_20261026_integration/four_dataset_integration_assessment.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,13071,,
+project_audit_20261026_integration/prediction_feasibility_assessment.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,5347,,
+project_audit_20261026_integration/pretraining_resolution_checklist.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,4687,,
+project_audit_20261026_integration/proposed_linked_table_schema.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,4789,,
+project_audit_20261026_integration/source_verification_discrepancy_register.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,14063,21,10
+project_audit_20261026_integration/temporal_validation_readiness.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,4161,,
+row_level_source_decisions_20261027/coverage_by_year_entity_measure.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,336290,864,18
+row_level_source_decisions_20261027/decision_ledger_summary.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,9781,,
+row_level_source_decisions_20261027/row_level_source_decision_ledger.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,3293287,2489,46
+row_level_source_decisions_20261027/source_lineage_and_exclusion_log.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,359140,417,14
+row_level_source_decisions_20261027/unresolved_observations.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,166232,417,18
+sanket_table_p19_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,232,10,4
+sanket_table_p20_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,270,10,4
+sanket_table_p21_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,85,9,1
+sanket_table_p21_t2.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,105,9,1
+sanket_table_p22_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,100,3,3
+sanket_table_p22_t1.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,108,8,1
+sanket_table_p23_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,984,23,40
+sanket_table_p25_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,102,3,3
+sanket_table_p25_t1.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,115,7,1
+sanket_table_p26_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,720,17,39
+sanket_table_p28_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,747,24,4
+sanket_table_p30_t0.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,1346,19,12
+source_inventory.csv,Root-level data archive,"Source document, extracted table, script, or report",csv,2932,9,9
+subsidiary_source_verification_1999_2004_20261027/dgms_ar2006_candidate_comparison_1999_2004.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,123416,192,30
+subsidiary_source_verification_1999_2004_20261027/dgms_ar2006_source_verification_report_1999_2004.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,6142,,
+subsidiary_source_verification_1999_2004_20261027/sources/DGMS_AR_2008.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,5003502,,
+subsidiary_source_verification_2005_2006_dgms_vintage_20261027/dgms_ar2006_ar2012_candidate_comparison_2005_2006.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,47906,64,26
+subsidiary_source_verification_2005_2006_dgms_vintage_20261027/dgms_ar2006_source_vintage_supplement_2005_2006.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,7582,,
+subsidiary_source_verification_2005_2006_dgms_vintage_20261027/sources/DGMS_AR_2006.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,4716745,,
+subsidiary_source_verification_2005_2008_20261026/dgms_ar2012_subsidiary_source_check_2005_2008.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,25163,32,36
+subsidiary_source_verification_2005_2008_20261026/dgms_ar2012_subsidiary_source_check_2005_2008_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,5652,,
+subsidiary_source_verification_2013_2016_20261027/sources/DGMS_Annual_Report_2013.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,10162436,,
+subsidiary_source_verification_2013_2016_20261027/sources/DGMS_Annual_Report_2014.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,4707505,,
+subsidiary_source_verification_2013_2016_20261027/sources/DGMS_Standard_Note_2016-01-01.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,1342881,,
+subsidiary_source_verification_2013_2016_20261027/sources/DGMS_Standard_Note_2019-01-01.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,7427032,,
+subsidiary_source_verification_2013_2016_20261027/sources/DGMS_Statistics_of_Mines_Coal_2015.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,9496892,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2013-14_ch9.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,558712,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2013-14_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,558712,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2014-15_ch9.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,93845,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2014-15_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,611673,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2015-16_ch9.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,99375,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2015-16_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,125205,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2016-17_ch9.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,3970389,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2016-17_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,14605010,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2017-18_ch9.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,91124,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2017-18_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,1412873,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2018-19_ch9.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,102626,,
+subsidiary_source_verification_2013_2016_20261027/sources/MoC_AR_2018-19_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,1121742,,
+subsidiary_source_verification_2013_2016_20261027/subsidiary_2013_2016_source_comparison.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,375393,476,22
+subsidiary_source_verification_2013_2016_20261027/subsidiary_2013_2016_source_verification_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,20601,,
+subsidiary_source_verification_2017_2019_20261027/cil_aggregate_reconciliation.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,14636,40,16
+subsidiary_source_verification_2017_2019_20261027/rendered/dgms_2019-075.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,218519,,
+subsidiary_source_verification_2017_2019_20261027/rendered/dgms_2019-076.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,237753,,
+subsidiary_source_verification_2017_2019_20261027/rendered/dgms_sanket_statement4_2_2017.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,91366,,
+subsidiary_source_verification_2017_2019_20261027/rendered/dgms_sanket_statement5_2_2018.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,91141,,
+subsidiary_source_verification_2017_2019_20261027/rendered/dgms_sanket_statement6_2_2019.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,79971,,
+subsidiary_source_verification_2017_2019_20261027/rendered/moc_2017_18.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,282424,,
+subsidiary_source_verification_2017_2019_20261027/rendered/moc_2017_18_context.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,189362,,
+subsidiary_source_verification_2017_2019_20261027/rendered/moc_2018_19.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,256975,,
+subsidiary_source_verification_2017_2019_20261027/rendered/moc_2018_19_context.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,186780,,
+subsidiary_source_verification_2017_2019_20261027/rendered/moc_2019_20.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,177207,,
+subsidiary_source_verification_2017_2019_20261027/rendered/moc_2019_20_table4.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,159279,,
+subsidiary_source_verification_2017_2019_20261027/source_manifest.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,600,5,3
+subsidiary_source_verification_2017_2019_20261027/sources/DGMS_SANKET_Coal_Accidents_2016-2022.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,2345453,,
+subsidiary_source_verification_2017_2019_20261027/sources/DGMS_Standard_Note_2019-01-01.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,7427032,,
+subsidiary_source_verification_2017_2019_20261027/sources/MoC_AR_2017-18_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,1412873,,
+subsidiary_source_verification_2017_2019_20261027/sources/MoC_AR_2018-19_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,1121742,,
+subsidiary_source_verification_2017_2019_20261027/sources/MoC_AR_2019-20_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,1450524,,
+subsidiary_source_verification_2017_2019_20261027/subsidiary_2017_2019_source_comparison.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,373229,352,27
+subsidiary_source_verification_2017_2019_20261027/subsidiary_2017_2019_source_verification_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,28862,,
+subsidiary_source_verification_2020_2023_20261027/build_2022_trace.py,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",py,10248,,
+subsidiary_source_verification_2020_2023_20261027/build_audit.py,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",py,24203,,
+subsidiary_source_verification_2020_2023_20261027/candidate_2022_lineage_trace.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,20088,36,25
+subsidiary_source_verification_2020_2023_20261027/candidate_2022_lineage_trace_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,6030,,
+subsidiary_source_verification_2020_2023_20261027/cil_aggregate_reconciliation.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,35846,72,18
+subsidiary_source_verification_2020_2023_20261027/rendered/dgms_sanket_p203.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,98139,,
+subsidiary_source_verification_2020_2023_20261027/rendered/dgms_sanket_p240.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,58829,,
+subsidiary_source_verification_2020_2023_20261027/rendered/dgms_sanket_p277.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,80783,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2020_21-03.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,289056,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2020_21-04.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,220972,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2020_21-05.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,330341,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2020_21-06.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,377428,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2020_21-07.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,231173,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2020_21-08.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,269321,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2021_22_p6.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,195828,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2021_22_p7.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,161438,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2022_23_p16.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,180912,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2022_23_p17.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,152746,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2023_24-17.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,212327,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2023_24-18.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,219438,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2024_25_p19.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,241728,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2025_26_p21.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,270573,,
+subsidiary_source_verification_2020_2023_20261027/rendered/moc_2025_26_p22.png,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",png,249633,,
+subsidiary_source_verification_2020_2023_20261027/source_manifest.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,5073,7,13
+subsidiary_source_verification_2020_2023_20261027/sources/DGMS_SANKET_2024.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,2345453,,
+subsidiary_source_verification_2020_2023_20261027/sources/MoC_AR_2020-21_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,8549819,,
+subsidiary_source_verification_2020_2023_20261027/sources/MoC_AR_2021-22_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,661168,,
+subsidiary_source_verification_2020_2023_20261027/sources/MoC_AR_2022-23_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,759968,,
+subsidiary_source_verification_2020_2023_20261027/sources/MoC_AR_2023-24_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,924850,,
+subsidiary_source_verification_2020_2023_20261027/sources/MoC_AR_2024-25_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,1206608,,
+subsidiary_source_verification_2020_2023_20261027/sources/MoC_AR_2025-26_safety_ch8_1.pdf,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",pdf,1000574,,
+subsidiary_source_verification_2020_2023_20261027/subsidiary_2020_2023_source_comparison.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,443580,512,25
+subsidiary_source_verification_2020_2023_20261027/subsidiary_2020_2023_source_verification_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,10095,,
+subsidiary_source_verification_20261026/build_verification_ledger.py,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",py,9982,,
+subsidiary_source_verification_20261026/build_visual_review_supplement.py,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",py,10053,,
+subsidiary_source_verification_20261026/dgms_ar2012_subsidiary_source_check_2009_2012.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,19348,32,23
+subsidiary_source_verification_20261026/dgms_ar2012_subsidiary_source_check_report.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,4152,,
+subsidiary_source_verification_20261026/dgms_ar2012_visual_review_and_source_vintage_supplement.md,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",md,5243,,
+subsidiary_source_verification_20261026/official_source_vintages_2010_2011.csv,Dated audit or decision,"Verification, decision, feasibility, or submission artifact",csv,21326,54,14

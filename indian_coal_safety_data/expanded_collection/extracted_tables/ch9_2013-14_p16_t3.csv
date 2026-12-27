@@ -1,0 +1,18 @@
+Compan y,"Fatal
+Accidents",Fatalities,"Serious
+Accidents","Serious
+Injuries",Fatality Rate,,Serious Injury Rate,
+,,,,,"Per
+MT","Per 3 lac
+manshifts","Per
+MT","Per 3 lac
+manshifts"
+EC L,8,8,61,62,0.23,0.14,1.75,1.10
+BCC L,9,12,18,18,0.37,0.29,0.55,0.43
+CC L,9,9,6,6,0.18,0.27,0.12,0.18
+NC L,6,6,17,17,0.08,0.28,0.24,0.78
+WC L,8,9,31,32,0.23,0.20,0.82,0.70
+SEC L,13,13,32,33,0.11,0.22,0.27,0.56
+MC L,1,1,10,10,0.01,0.06,0.09,0.61
+NEC,0,0,0,0,0.00,0.00,0.00,0.00
+CIL,54,58,175,178,0.13,0.21,0.39,0.65

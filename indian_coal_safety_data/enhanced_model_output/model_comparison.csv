@@ -1,0 +1,5 @@
+model,n_test,mae,rmse,poisson_deviance
+Baseline: Persistence (last year),56,1.964,2.784,6.281
+Model A: Poisson (subsidiary + lag1_FA only),56,2.586,2.996,2.542
+Model B: Enhanced Poisson (+SA +SI +trend),56,2.444,2.805,2.394
+Model C: Gradient Boosting (all features),56,1.494,2.046,1.419

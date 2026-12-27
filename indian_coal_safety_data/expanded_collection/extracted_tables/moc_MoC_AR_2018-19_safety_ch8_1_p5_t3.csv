@@ -1,0 +1,18 @@
+Company,"Fatal Ac-
+cidents",Fatalities,"Serious
+Accidents","Serious
+Injuries",Fatality Rate,,Serious Injury Rate,
+,,,,,"Per
+MT","Per 3 lac
+manshifts","Per
+MT","Per 3 lac
+manshifts"
+ECL,1,2,24,25,0.04,0.04,0.52,0.53
+BCCL,2,2,7,7,0.06,0.06,0.22,0.22
+CCL,5,8,9,16,0.12,0.29,0.24,0.58
+NCL,3,3,8,8,0.03,0.26,0.08,0.69
+WCL,2,5,17,17,0.10,0.09,0.34,0.30
+SECL,12,15,18,19,0.10,0.34,0.12,0.43
+MCL,8,8,4,4,0.06,0.50,0.03,0.25
+NEC,0,0,0,0,0.00,0.00,0.00,0.00
+CIL,33,43,87,96,0.07,0.18,0.16,0.41

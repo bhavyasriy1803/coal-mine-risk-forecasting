@@ -1,0 +1,3 @@
+model,nominal,actual_coverage,n
+Rolling 3-year mean,0.8,0.85,100
+Rolling 3-year mean,0.9,0.91,100

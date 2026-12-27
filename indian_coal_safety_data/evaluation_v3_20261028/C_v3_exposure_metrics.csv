@@ -1,0 +1,9 @@
+model,n_test,mae,rmse,poisson_deviance,bias_mean_predicted_minus_actual
+GLM offset: subsidiary effects,31,1.591,2.043,0.859,0.421
+GLM offset: subsidiary + lag FA rate + lag SA rate,31,1.608,2.105,0.881,0.326
+GLM offset: lag FA rate + lag SA rate + BG share,31,1.722,2.233,0.984,0.28
+GLM offset: pooled rate,31,1.749,2.24,0.972,0.409
+Rolling 3-year mean,31,1.774,2.231,0.954,0.72
+Exposure-scaled 3-year rate,31,1.797,2.275,0.981,0.646
+Rolling 5-year mean,31,1.845,2.311,1.038,1.045
+Persistence (prior year),31,2.0,2.502,1.232,0.194

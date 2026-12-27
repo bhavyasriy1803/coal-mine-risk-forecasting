@@ -1,0 +1,7 @@
+model,n_test,test_years,mae,mae_minus_persistence,ci95_low,ci95_high
+Rolling 5-year mean,99,2010-2022,2.179,-0.387,-0.773,-0.062
+Rolling 3-year mean,99,2010-2022,2.185,-0.38,-0.71,-0.084
+Gradient Boosting,99,2010-2022,2.296,-0.27,-0.66,0.085
+Poisson GLM,99,2010-2022,2.373,-0.193,-0.781,0.192
+Persistence (prior year),99,2010-2022,2.566,0.0,0.0,0.0
+Expanding subsidiary mean,99,2010-2022,3.079,0.513,-0.083,1.084

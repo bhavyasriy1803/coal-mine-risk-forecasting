@@ -1,0 +1,38 @@
+"Sl.
+No",Cause,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022
+1,"Over winding of cages, skip or
+bucket",1,2,0,1,0,0,0,0,0,1
+2,"Spontaneous heating of coal in
+underground",4,2,0,2,3,0,1,1,2,1
+3,"Spontaneous heating of coal on
+surface",3,0,7,0,0,0,0,0,0,0
+4,"Spontaneous heating of coal in
+opencast",2,0,0,0,1,1,0,1,0,0
+5,"Outbreak of fire underground
+from spontaneous heating",1,0,0,0,0,0,0,0,0,0
+6,"Outbreak of fire underground
+from causes other than
+spontaneous heating",0,0,0,0,0,1,0,0,1,0
+7,"Outbreak of fire in quarry from
+causes other than spontaneous
+heating",1,0,1,1,0,0,0,0,0,3
+8,"Outbreak of fire on surface
+from causes other than
+spontaneous heating",2,2,2,2,4,8,2,2,5,2
+9,"Premature collapse of workings
+or failure of pillars",1,0,1,2,0,1,0,0,0,2
+10,Influx of noxious gases,2,0,0,1,1,0,0,0,1,1
+11,Breakage of winding rope,1,0,0,0,0,0,0,0,0,0
+12,"Breakdown of winding engine,
+crank shaft, bearing etc.",1,1,0,0,0,0,2,0,0,0
+13,"Ignition or occurrence of
+inflammable gas",0,1,0,1,1,2,0,1,0,0
+14,"Breakage, fracture or failure of
+essential parts of machinery or
+apparatus whereby safety of
+persons was endangered",0,1,6,0,0,1,2,1,0,4
+15,Irruption of water,1,4,1,0,2,0,0,1,1,2
+16,Subsidences,0,0,0,0,4,0,0,0,0,1
+17,Explosives,0,1,0,0,2,1,0,2,0,2
+18,Others,27,41,13,9,8,9,1,11,5,14
+Total,,47,55,31,19,26,24,8,20,15,33

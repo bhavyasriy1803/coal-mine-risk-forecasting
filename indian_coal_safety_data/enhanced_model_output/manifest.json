@@ -1,0 +1,45 @@
+{
+  "task": "Next-year fatal accident count per CIL subsidiary",
+  "data_source": "Indian only (DGMS + MoC)",
+  "no_msha": true,
+  "features": [
+    "subsidiary",
+    "lag1_fatal_accidents",
+    "lag1_serious_accidents",
+    "lag1_serious_injuries",
+    "year_trend"
+  ],
+  "observations": 192,
+  "train": "2000-2016",
+  "test": "2017-2023",
+  "metrics": [
+    {
+      "model": "Baseline: Persistence (last year)",
+      "n_test": 56,
+      "mae": 1.964,
+      "rmse": 2.784,
+      "poisson_deviance": 6.281
+    },
+    {
+      "model": "Model A: Poisson (subsidiary + lag1_FA only)",
+      "n_test": 56,
+      "mae": 2.586,
+      "rmse": 2.996,
+      "poisson_deviance": 2.542
+    },
+    {
+      "model": "Model B: Enhanced Poisson (+SA +SI +trend)",
+      "n_test": 56,
+      "mae": 2.444,
+      "rmse": 2.805,
+      "poisson_deviance": 2.394
+    },
+    {
+      "model": "Model C: Gradient Boosting (all features)",
+      "n_test": 56,
+      "mae": 1.494,
+      "rmse": 2.046,
+      "poisson_deviance": 1.419
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+year,entity,measure,som,dgms_ar,moc,som_eq_all_dgms,som_eq_moc,status
+2010,BCCL,fatal_accidents,7.0,7,8 9 8,True,False,unresolved_conflict
+2010,BCCL,fatalities,7.0,7,8 9 8,True,False,unresolved_conflict
+2010,BCCL,serious_accidents,25.0,25,25 21 25,True,False,unresolved_conflict
+2010,BCCL,serious_injuries,29.0,29,29 26 29,True,False,unresolved_conflict
+2010,CCL,fatal_accidents,8.0,8,8 8 8,True,True,eligible_verified_complete_year
+2010,CCL,fatalities,10.0,10,10 10 10,True,True,eligible_verified_complete_year
+2010,CCL,serious_accidents,8.0,8,8 8 8,True,True,eligible_verified_complete_year
+2010,CCL,serious_injuries,9.0,9,9 9 9,True,True,eligible_verified_complete_year
+2010,ECL,fatal_accidents,13.0,13,12 12 12,True,False,unresolved_conflict
+2010,ECL,fatalities,13.0,13,12 12 12,True,False,unresolved_conflict
+2010,ECL,serious_accidents,57.0,57,57 53 57,True,False,unresolved_conflict
+2010,ECL,serious_injuries,57.0,57,57 53 57,True,False,unresolved_conflict
+2010,MCL,fatal_accidents,2.0,2,2 2 2,True,True,eligible_verified_complete_year
+2010,MCL,fatalities,2.0,2,2 2 2,True,True,eligible_verified_complete_year
+2010,MCL,serious_accidents,6.0,6,5 3 5,True,False,unresolved_conflict
+2010,MCL,serious_injuries,6.0,6,5 3 5,True,False,unresolved_conflict
+2010,NCL,fatal_accidents,12.0,12,12 12 12,True,True,eligible_verified_complete_year
+2010,NCL,fatalities,12.0,12,12 12 12,True,True,eligible_verified_complete_year
+2010,NCL,serious_accidents,10.0,10,10 7 10,True,False,unresolved_conflict
+2010,NCL,serious_injuries,10.0,10,10 7 10,True,False,unresolved_conflict
+2010,NEC,fatal_accidents,1.0,1,1 1 1,True,True,eligible_verified_complete_year
+2010,NEC,fatalities,1.0,1,1 1 1,True,True,eligible_verified_complete_year
+2010,NEC,serious_accidents,0.0,0,0 0 0,True,True,eligible_verified_complete_year
+2010,NEC,serious_injuries,0.0,0,0 0 0,True,True,eligible_verified_complete_year
+2010,SECL,fatal_accidents,19.0,19,20 20 20,True,False,unresolved_conflict
+2010,SECL,fatalities,33.0,33,33 33 33,True,True,eligible_verified_complete_year
+2010,SECL,serious_accidents,43.0,43,42 36 42,True,False,unresolved_conflict
+2010,SECL,serious_injuries,53.0,53,52 44 52,True,False,unresolved_conflict
+2010,WCL,fatal_accidents,13.0,13,12 13 12,True,False,unresolved_conflict
+2010,WCL,fatalities,16.0,16,15 16 15,True,False,unresolved_conflict
+2010,WCL,serious_accidents,40.0,40,40 37 40,True,False,unresolved_conflict
+2010,WCL,serious_injuries,44.0,44,44 61 44,True,False,unresolved_conflict
+2011,BCCL,fatal_accidents,6.0,6,7 7,True,False,unresolved_conflict
+2011,BCCL,fatalities,7.0,7,8 8,True,False,unresolved_conflict
+2011,BCCL,serious_accidents,36.0,36,33 33,True,False,unresolved_conflict
+2011,BCCL,serious_injuries,42.0,42,38 38,True,False,unresolved_conflict
+2011,CCL,fatal_accidents,6.0,6,6 6,True,True,eligible_verified_complete_year
+2011,CCL,fatalities,6.0,6,6 6,True,True,eligible_verified_complete_year
+2011,CCL,serious_accidents,16.0,16,14 14,True,False,unresolved_conflict
+2011,CCL,serious_injuries,16.0,16,14 14,True,False,unresolved_conflict
+2011,ECL,fatal_accidents,8.0,8,7 7,True,False,unresolved_conflict
+2011,ECL,fatalities,8.0,8,7 7,True,False,unresolved_conflict
+2011,ECL,serious_accidents,84.0,84,35 35,True,False,unresolved_conflict
+2011,ECL,serious_injuries,88.0,88,38 38,True,False,unresolved_conflict
+2011,MCL,fatal_accidents,4.0,4,5 5,True,False,unresolved_conflict
+2011,MCL,fatalities,4.0,4,5 5,True,False,unresolved_conflict
+2011,MCL,serious_accidents,10.0,10,8 8,True,False,unresolved_conflict
+2011,MCL,serious_injuries,10.0,10,8 8,True,False,unresolved_conflict
+2011,NCL,fatal_accidents,5.0,5,4 4,True,False,unresolved_conflict
+2011,NCL,fatalities,5.0,5,4 4,True,False,unresolved_conflict
+2011,NCL,serious_accidents,5.0,5,5 5,True,True,eligible_verified_complete_year
+2011,NCL,serious_injuries,6.0,6,6 6,True,True,eligible_verified_complete_year
+2011,NEC,fatal_accidents,2.0,2,2 2,True,True,eligible_verified_complete_year
+2011,NEC,fatalities,2.0,2,2 2,True,True,eligible_verified_complete_year
+2011,NEC,serious_accidents,0.0,0,0 0,True,True,eligible_verified_complete_year
+2011,NEC,serious_injuries,0.0,0,0 0,True,True,eligible_verified_complete_year
+2011,SECL,fatal_accidents,11.0,11,14 14,True,False,unresolved_conflict
+2011,SECL,fatalities,11.0,11,14 14,True,False,unresolved_conflict
+2011,SECL,serious_accidents,41.0,41,38 38,True,False,unresolved_conflict
+2011,SECL,serious_injuries,42.0,42,39 39,True,False,unresolved_conflict
+2011,WCL,fatal_accidents,8.0,8,10 10,True,False,unresolved_conflict
+2011,WCL,fatalities,9.0,9,10 10,True,False,unresolved_conflict
+2011,WCL,serious_accidents,42.0,42,40 40,True,False,unresolved_conflict
+2011,WCL,serious_injuries,48.0,48,44 44,True,False,unresolved_conflict
+2012,BCCL,fatal_accidents,12.0,12,,True,False,provisional_or_reconciliation_exclusion
+2012,BCCL,fatalities,12.0,12,,True,False,provisional_or_reconciliation_exclusion
+2012,BCCL,serious_accidents,31.0,24,,False,False,provisional_or_reconciliation_exclusion
+2012,BCCL,serious_injuries,33.0,26,,False,False,provisional_or_reconciliation_exclusion
+2012,CCL,fatal_accidents,5.0,5,,True,False,provisional_or_reconciliation_exclusion
+2012,CCL,fatalities,6.0,6,,True,False,provisional_or_reconciliation_exclusion
+2012,CCL,serious_accidents,9.0,9,,True,False,provisional_or_reconciliation_exclusion
+2012,CCL,serious_injuries,9.0,9,,True,False,provisional_or_reconciliation_exclusion
+2012,ECL,fatal_accidents,11.0,11,,True,False,provisional_or_reconciliation_exclusion
+2012,ECL,fatalities,11.0,11,,True,False,provisional_or_reconciliation_exclusion
+2012,ECL,serious_accidents,87.0,87,,True,False,provisional_or_reconciliation_exclusion
+2012,ECL,serious_injuries,91.0,91,,True,False,provisional_or_reconciliation_exclusion
+2012,MCL,fatal_accidents,2.0,2,,True,False,provisional_or_reconciliation_exclusion
+2012,MCL,fatalities,2.0,2,,True,False,provisional_or_reconciliation_exclusion
+2012,MCL,serious_accidents,9.0,9,,True,False,provisional_or_reconciliation_exclusion
+2012,MCL,serious_injuries,9.0,9,,True,False,provisional_or_reconciliation_exclusion
+2012,NCL,fatal_accidents,7.0,7,,True,False,provisional_or_reconciliation_exclusion
+2012,NCL,fatalities,7.0,7,,True,False,provisional_or_reconciliation_exclusion
+2012,NCL,serious_accidents,7.0,6,,False,False,provisional_or_reconciliation_exclusion
+2012,NCL,serious_injuries,7.0,6,,False,False,provisional_or_reconciliation_exclusion
+2012,NEC,fatal_accidents,1.0,1,,True,False,provisional_or_reconciliation_exclusion
+2012,NEC,fatalities,1.0,1,,True,False,provisional_or_reconciliation_exclusion
+2012,NEC,serious_accidents,0.0,0,,True,False,provisional_or_reconciliation_exclusion
+2012,NEC,serious_injuries,0.0,0,,True,False,provisional_or_reconciliation_exclusion
+2012,SECL,fatal_accidents,10.0,10,,True,False,provisional_or_reconciliation_exclusion
+2012,SECL,fatalities,11.0,11,,True,False,provisional_or_reconciliation_exclusion
+2012,SECL,serious_accidents,33.0,33,,True,False,provisional_or_reconciliation_exclusion
+2012,SECL,serious_injuries,34.0,34,,True,False,provisional_or_reconciliation_exclusion
+2012,WCL,fatal_accidents,9.0,9,,True,False,provisional_or_reconciliation_exclusion
+2012,WCL,fatalities,10.0,10,,True,False,provisional_or_reconciliation_exclusion
+2012,WCL,serious_accidents,31.0,31,,True,False,provisional_or_reconciliation_exclusion
+2012,WCL,serious_injuries,33.0,33,,True,False,provisional_or_reconciliation_exclusion
+2013,BCCL,fatal_accidents,10.0,10 10,9,True,False,unresolved_conflict
+2013,BCCL,fatalities,13.0,13 13,12,True,False,unresolved_conflict
+2013,BCCL,serious_accidents,13.0,13 13,18,True,False,unresolved_conflict
+2013,BCCL,serious_injuries,15.0,15 15,18,True,False,unresolved_conflict
+2013,CCL,fatal_accidents,9.0,9 9,9,True,True,provisional_or_reconciliation_exclusion
+2013,CCL,fatalities,9.0,9 9,9,True,True,provisional_or_reconciliation_exclusion
+2013,CCL,serious_accidents,6.0,6 6,6,True,True,provisional_or_reconciliation_exclusion
+2013,CCL,serious_injuries,6.0,6 6,6,True,True,provisional_or_reconciliation_exclusion
+2013,ECL,fatal_accidents,8.0,8 8,8,True,True,provisional_or_reconciliation_exclusion
+2013,ECL,fatalities,8.0,8 8,8,True,True,provisional_or_reconciliation_exclusion
+2013,ECL,serious_accidents,36.0,36 36,61,True,False,unresolved_conflict
+2013,ECL,serious_injuries,37.0,37 37,62,True,False,unresolved_conflict
+2013,MCL,fatal_accidents,1.0,1 1,1,True,True,provisional_or_reconciliation_exclusion
+2013,MCL,fatalities,1.0,1 1,1,True,True,provisional_or_reconciliation_exclusion
+2013,MCL,serious_accidents,9.0,9 9,10,True,False,unresolved_conflict
+2013,MCL,serious_injuries,10.0,10 10,10,True,True,provisional_or_reconciliation_exclusion
+2013,NCL,fatal_accidents,6.0,6 6,6,True,True,provisional_or_reconciliation_exclusion
+2013,NCL,fatalities,6.0,6 6,6,True,True,provisional_or_reconciliation_exclusion
+2013,NCL,serious_accidents,3.0,3 3,17,True,False,unresolved_conflict
+2013,NCL,serious_injuries,3.0,3 3,17,True,False,unresolved_conflict
+2013,NEC,fatal_accidents,,0,0,False,False,provisional_or_reconciliation_exclusion
+2013,NEC,fatalities,,0,0,False,False,provisional_or_reconciliation_exclusion
+2013,NEC,serious_accidents,,0 0,0,False,False,provisional_or_reconciliation_exclusion
+2013,NEC,serious_injuries,,0 0,0,False,False,provisional_or_reconciliation_exclusion
+2013,SECL,fatal_accidents,13.0,13 13,13,True,True,provisional_or_reconciliation_exclusion
+2013,SECL,fatalities,13.0,13 13,13,True,True,provisional_or_reconciliation_exclusion
+2013,SECL,serious_accidents,30.0,30 30,32,True,False,unresolved_conflict
+2013,SECL,serious_injuries,31.0,31 31,33,True,False,unresolved_conflict
+2013,WCL,fatal_accidents,8.0,8 8,8,True,True,provisional_or_reconciliation_exclusion
+2013,WCL,fatalities,9.0,9 9,9,True,True,provisional_or_reconciliation_exclusion
+2013,WCL,serious_accidents,38.0,38 38,31,True,False,unresolved_conflict
+2013,WCL,serious_injuries,39.0,39 39,32,True,False,unresolved_conflict
+2014,BCCL,fatal_accidents,8.0,8 9,7,False,False,unresolved_conflict
+2014,BCCL,fatalities,8.0,8,7,True,False,unresolved_conflict
+2014,BCCL,serious_accidents,21.0,21 21,17,True,False,unresolved_conflict
+2014,BCCL,serious_injuries,22.0,22,17,True,False,unresolved_conflict
+2014,CCL,fatal_accidents,4.0,4 3,5,False,False,unresolved_conflict
+2014,CCL,fatalities,4.0,4,5,True,False,unresolved_conflict
+2014,CCL,serious_accidents,4.0,4 4,7,True,False,unresolved_conflict
+2014,CCL,serious_injuries,4.0,4,7,True,False,unresolved_conflict
+2014,ECL,fatal_accidents,5.0,5 6,6,False,False,unresolved_conflict
+2014,ECL,fatalities,5.0,5,6,True,False,unresolved_conflict
+2014,ECL,serious_accidents,42.0,42 42,69,True,False,unresolved_conflict
+2014,ECL,serious_injuries,42.0,42,69,True,False,unresolved_conflict
+2014,MCL,fatal_accidents,1.0,1 1,0,True,False,unresolved_conflict
+2014,MCL,fatalities,1.0,1,0,True,False,unresolved_conflict
+2014,MCL,serious_accidents,11.0,11 11,13,True,False,unresolved_conflict
+2014,MCL,serious_injuries,11.0,11,13,True,False,unresolved_conflict
+2014,NCL,fatal_accidents,7.0,7 6,6,False,False,unresolved_conflict
+2014,NCL,fatalities,7.0,7,6,True,False,unresolved_conflict
+2014,NCL,serious_accidents,4.0,4 4,9,True,False,unresolved_conflict
+2014,NCL,serious_injuries,4.0,4,9,True,False,unresolved_conflict
+2014,NEC,fatal_accidents,0.0,0 0,0,True,True,eligible_verified_complete_year
+2014,NEC,fatalities,0.0,0,0,True,True,eligible_verified_complete_year
+2014,NEC,serious_accidents,1.0,1 1,1,True,True,eligible_verified_complete_year
+2014,NEC,serious_injuries,1.0,1,1,True,True,eligible_verified_complete_year
+2014,SECL,fatal_accidents,11.0,11 11,11,True,True,eligible_verified_complete_year
+2014,SECL,fatalities,12.0,12,12,True,True,eligible_verified_complete_year
+2014,SECL,serious_accidents,34.0,34 34,31,True,False,unresolved_conflict
+2014,SECL,serious_injuries,35.0,35,32,True,False,unresolved_conflict
+2014,WCL,fatal_accidents,9.0,9 9,9,True,True,eligible_verified_complete_year
+2014,WCL,fatalities,10.0,10,10,True,True,eligible_verified_complete_year
+2014,WCL,serious_accidents,31.0,31 31,36,True,False,unresolved_conflict
+2014,WCL,serious_injuries,33.0,33,38,True,False,unresolved_conflict
+2015,BCCL,fatal_accidents,7.0,7 9,7,False,True,unresolved_conflict
+2015,BCCL,fatalities,7.0,7,7,True,True,eligible_verified_complete_year
+2015,BCCL,serious_accidents,12.0,12 10,9,False,False,unresolved_conflict
+2015,BCCL,serious_injuries,15.0,15,9,True,False,unresolved_conflict
+2015,CCL,fatal_accidents,3.0,3 4,2,False,False,unresolved_conflict
+2015,CCL,fatalities,3.0,3,2,True,False,unresolved_conflict
+2015,CCL,serious_accidents,9.0,9 8,5,False,False,unresolved_conflict
+2015,CCL,serious_injuries,9.0,9,5,True,False,unresolved_conflict
+2015,ECL,fatal_accidents,8.0,8 10,7,False,False,unresolved_conflict
+2015,ECL,fatalities,8.0,8,7,True,False,unresolved_conflict
+2015,ECL,serious_accidents,21.0,21 22,39,False,False,unresolved_conflict
+2015,ECL,serious_injuries,22.0,22,40,True,False,unresolved_conflict
+2015,MCL,fatal_accidents,3.0,3 2,3,False,True,unresolved_conflict
+2015,MCL,fatalities,3.0,3,3,True,True,eligible_verified_complete_year
+2015,MCL,serious_accidents,4.0,4 3,4,False,True,unresolved_conflict
+2015,MCL,serious_injuries,4.0,4,4,True,True,eligible_verified_complete_year
+2015,NCL,fatal_accidents,1.0,1 0,1,False,True,unresolved_conflict
+2015,NCL,fatalities,1.0,1,1,True,True,eligible_verified_complete_year
+2015,NCL,serious_accidents,12.0,12 11,18,False,False,unresolved_conflict
+2015,NCL,serious_injuries,13.0,13,20,True,False,unresolved_conflict
+2015,NEC,fatal_accidents,,0,0,False,False,eligible_verified_complete_year
+2015,NEC,fatalities,,,0,False,False,eligible_verified_complete_year
+2015,NEC,serious_accidents,,0,0,False,False,eligible_verified_complete_year
+2015,NEC,serious_injuries,,,0,False,False,eligible_verified_complete_year
+2015,SECL,fatal_accidents,10.0,10 14,10,False,True,unresolved_conflict
+2015,SECL,fatalities,10.0,10,10,True,True,eligible_verified_complete_year
+2015,SECL,serious_accidents,33.0,33 13,33,False,True,unresolved_conflict
+2015,SECL,serious_injuries,36.0,36,35,True,False,unresolved_conflict
+2015,WCL,fatal_accidents,7.0,7 11,8,False,False,unresolved_conflict
+2015,WCL,fatalities,7.0,7,8,True,False,unresolved_conflict
+2015,WCL,serious_accidents,17.0,17 16,24,False,False,unresolved_conflict
+2015,WCL,serious_injuries,20.0,20,27,True,False,unresolved_conflict

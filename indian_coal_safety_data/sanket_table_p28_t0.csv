@@ -1,0 +1,25 @@
+Zone Name,Zone Code,Region Name,Region Code
+Central Zone,CZ,Dhanbad Region 1,DR1
+,,Dhanbad Region 2,DR2
+,,Dhanbad Region 3,DR3
+,,Koderma Region,KDR
+Eastern Zone,EZ,Sitarampur Region 1,SR1
+,,Sitarampur Region 2,SR2
+,,Sitarampur Region 3,SR3
+North Western Zone,NWZ,Ahmedabad Region,ABR
+,,Surat Region,SUR
+,,Udaipur Region,UDR
+Northern Zone,NZ,Ajmer Region,AJR
+,,Ghaziabad Region,GZR
+,,Varanasi Region,VNR
+South Central Zone,SCZ,Hyderabad Region 1,HR1
+,,Hyderabad Region 2,HR2
+South Eastern Zone,SEZ,Bhubaneshwar Region,BBR
+,,Chaibasa Region,CHR
+,,Raigarh Region,RGR
+,,Ranchi Region,RNR
+Southern Zone,SZ,Chennai Region,CNR
+Western Zone,WZ,Bilaspur Region,BPR
+,,Jabalpur Region,JBR
+,,Nagpur Region 1,NG1
+,,Nagpur Region 2,NG2

@@ -1,0 +1,670 @@
+[
+  {
+    "id": "H1",
+    "test_short": "Mann-Kendall trend test",
+    "title": "Safety has improved over time",
+    "statement": "Fatal accidents and serious accidents in CIL subsidiaries decreased from 1999 to 2022.",
+    "h0": "There is no trend in yearly fatal or serious accidents.",
+    "h1": "Both fatal and serious accidents show a decreasing trend.",
+    "data": "CIL yearly totals for years with all eight subsidiaries verified: fatal accidents 19 years, serious accidents 18 years.",
+    "n": 37,
+    "test": "Mann-Kendall trend test (Kendall's tau against year); Poisson regression on year for the size of the change",
+    "test_reason": "Short yearly series of counts; Mann-Kendall needs no normality. Both measures must decline, so the larger p-value is used.",
+    "statistic": "tau = -0.814 (fatal), -0.895 (serious)",
+    "p_value": 1.3188139296757644e-06,
+    "effect": "Fatal accidents -3.4% per year (95% CI -4.3 to -2.5); serious accidents -9.9% per year (95% CI -11.3 to -8.4).",
+    "meaning_supported": "Safety has improved; recent years carry the most relevant risk level, which is why the outlook averages the latest years and slightly over-predicts.",
+    "meaning_not_supported": "No reliable downward trend could be shown, so older years remain as relevant as recent ones.",
+    "details": {
+      "by_measure": {
+        "fatal_accidents": {
+          "years": 19,
+          "first_year": 1999,
+          "last_year": 2020,
+          "kendall_tau": -0.814,
+          "p_value": 1.3188139296757644e-06,
+          "pct_change_per_year": {
+            "pct": -3.42,
+            "ci95": [
+              -4.31,
+              -2.52
+            ],
+            "p_wald": 2.008401249436665e-13
+          },
+          "dispersion": 1.01,
+          "first_value": 93,
+          "last_value": 37
+        },
+        "serious_accidents": {
+          "years": 18,
+          "first_year": 1999,
+          "last_year": 2020,
+          "kendall_tau": -0.895,
+          "p_value": 2.9624262612210877e-10,
+          "pct_change_per_year": {
+            "pct": -9.88,
+            "ci95": [
+              -11.35,
+              -8.39
+            ],
+            "p_wald": 2.8484637221484963e-35
+          },
+          "dispersion": 11.43,
+          "first_value": 467,
+          "last_value": 32
+        }
+      },
+      "series": [
+        {
+          "measure": "fatal_accidents",
+          "year": 1999,
+          "value": 93
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2000,
+          "value": 80
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2001,
+          "value": 70
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2002,
+          "value": 62
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2003,
+          "value": 60
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2004,
+          "value": 66
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2007,
+          "value": 59
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2008,
+          "value": 59
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2009,
+          "value": 55
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2010,
+          "value": 75
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2011,
+          "value": 50
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2012,
+          "value": 57
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2013,
+          "value": 55
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2014,
+          "value": 45
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2015,
+          "value": 39
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2016,
+          "value": 51
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2018,
+          "value": 38
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2019,
+          "value": 37
+        },
+        {
+          "measure": "fatal_accidents",
+          "year": 2020,
+          "value": 37
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 1999,
+          "value": 467
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2000,
+          "value": 547
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2001,
+          "value": 529
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2002,
+          "value": 482
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2003,
+          "value": 447
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2004,
+          "value": 491
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2007,
+          "value": 344
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2008,
+          "value": 274
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2009,
+          "value": 249
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2010,
+          "value": 189
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2011,
+          "value": 234
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2012,
+          "value": 207
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2014,
+          "value": 148
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2015,
+          "value": 108
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2016,
+          "value": 85
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2018,
+          "value": 55
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2019,
+          "value": 48
+        },
+        {
+          "measure": "serious_accidents",
+          "year": 2020,
+          "value": 32
+        }
+      ]
+    },
+    "p_holm": 6.594069648378822e-06,
+    "supported": true,
+    "decision": "Supported",
+    "meaning": "Safety has improved; recent years carry the most relevant risk level, which is why the outlook averages the latest years and slightly over-predicts."
+  },
+  {
+    "id": "H2",
+    "test_short": "Likelihood-ratio chi-square test",
+    "title": "Risk differs between subsidiaries",
+    "statement": "After allowing for the amount of work done, fatal-accident rates differ between subsidiaries.",
+    "h0": "All subsidiaries have the same fatal-accident rate per million manshifts.",
+    "h1": "At least one subsidiary's rate differs.",
+    "data": "Fatal accidents in target years 2011-2016 and prior-year manshifts (DGMS Statistics of Mines), 48 subsidiary-years.",
+    "n": 48,
+    "test": "Likelihood-ratio (G) chi-square test of equal rates in a Poisson model with manshift exposure",
+    "test_reason": "Accident counts with different amounts of work; a Poisson rate comparison is the standard test for this.",
+    "statistic": "G = 13.00, df = 7 (Pearson chi-square = 12.44)",
+    "p_value": 0.07216717226855152,
+    "effect": "CIL rate 0.579 per million manshifts; lowest MCL 0.56x, highest NEC 1.5x the CIL rate.",
+    "meaning_supported": "Subsidiaries carry different risk per unit of work, so risk should be assessed per subsidiary.",
+    "meaning_not_supported": "With six years of exposure data the overall difference between subsidiaries is not statistically established; only individual comparisons such as MCL's lower rate stand out.",
+    "details": {
+      "rates": [
+        {
+          "subsidiary": "BCCL",
+          "fatal_accidents": 54,
+          "manshifts_million": 82.6,
+          "rate": 0.654,
+          "rate_ratio": 1.13,
+          "ci95": [
+            0.491,
+            0.853
+          ]
+        },
+        {
+          "subsidiary": "CCL",
+          "fatal_accidents": 33,
+          "manshifts_million": 58.6,
+          "rate": 0.563,
+          "rate_ratio": 0.97,
+          "ci95": [
+            0.388,
+            0.791
+          ]
+        },
+        {
+          "subsidiary": "ECL",
+          "fatal_accidents": 52,
+          "manshifts_million": 110.9,
+          "rate": 0.469,
+          "rate_ratio": 0.81,
+          "ci95": [
+            0.35,
+            0.615
+          ]
+        },
+        {
+          "subsidiary": "MCL",
+          "fatal_accidents": 13,
+          "manshifts_million": 40.5,
+          "rate": 0.321,
+          "rate_ratio": 0.56,
+          "ci95": [
+            0.171,
+            0.549
+          ]
+        },
+        {
+          "subsidiary": "NCL",
+          "fatal_accidents": 30,
+          "manshifts_million": 37.1,
+          "rate": 0.809,
+          "rate_ratio": 1.4,
+          "ci95": [
+            0.546,
+            1.155
+          ]
+        },
+        {
+          "subsidiary": "NEC",
+          "fatal_accidents": 3,
+          "manshifts_million": 3.5,
+          "rate": 0.866,
+          "rate_ratio": 1.5,
+          "ci95": [
+            0.179,
+            2.53
+          ]
+        },
+        {
+          "subsidiary": "SECL",
+          "fatal_accidents": 65,
+          "manshifts_million": 107.9,
+          "rate": 0.602,
+          "rate_ratio": 1.04,
+          "ci95": [
+            0.465,
+            0.768
+          ]
+        },
+        {
+          "subsidiary": "WCL",
+          "fatal_accidents": 47,
+          "manshifts_million": 72.2,
+          "rate": 0.651,
+          "rate_ratio": 1.13,
+          "ci95": [
+            0.479,
+            0.866
+          ]
+        }
+      ],
+      "cil_rate_per_million": 0.579
+    },
+    "p_holm": 0.1448158961918293,
+    "supported": false,
+    "decision": "Not supported",
+    "meaning": "With six years of exposure data the overall difference between subsidiaries is not statistically established; only individual comparisons such as MCL's lower rate stand out."
+  },
+  {
+    "id": "H3",
+    "test_short": "Poisson regression (Wald test)",
+    "title": "Serious accidents are a warning sign",
+    "statement": "More serious accidents in a year go with more fatal accidents in the next year, beyond each subsidiary's usual level.",
+    "h0": "Previous-year serious accidents do not increase next-year fatal accidents once subsidiary and year are accounted for.",
+    "h1": "More previous-year serious accidents go with more next-year fatal accidents.",
+    "data": "168 subsidiary-year pairs, 2000-2022, both years verified.",
+    "n": 168,
+    "test": "Poisson regression of fatal accidents on previous-year serious accidents with subsidiary and year terms (one-sided Wald test)",
+    "test_reason": "Fatal accidents are counts, so a Poisson model is used (Pearson dispersion 1.07, no overdispersion). Subsidiary terms stop large subsidiaries from creating the link; year terms remove the decline shared by all. Serious-accident numbers are very skewed (Shapiro-Wilk p 0.000), so subtracting averages for a rank correlation is unreliable here; rank results are shown only for comparison.",
+    "statistic": "coefficient z = 1.09; for comparison, Spearman rho = 0.79 without adjustment and 0.33 after subtracting subsidiary and year averages",
+    "p_value": 0.13690115189197966,
+    "effect": "10 more serious accidents in a year: +1.4% expected fatal accidents next year (95% CI -1.1 to +3.9), within the same subsidiary and year.",
+    "meaning_supported": "Within a subsidiary, a rise in serious accidents warns of more fatal accidents the next year. This is an association, not proof of cause.",
+    "meaning_not_supported": "Subsidiaries with many serious accidents also have many fatal accidents (rank correlation 0.79), but a rise in serious accidents within a subsidiary does not reliably warn of more fatal accidents the next year. Serious accidents mark which subsidiaries carry more risk rather than when, which is also how the SHAP model uses them.",
+    "details": {
+      "poisson_per_10": {
+        "pct": 1.38,
+        "ci95": [
+          -1.08,
+          3.9
+        ],
+        "p_wald": 0.2738023037839593
+      },
+      "poisson_dispersion": 1.07,
+      "raw_spearman": 0.79,
+      "adjusted_spearman": 0.332,
+      "adjusted_spearman_p": 1.1043022130726999e-05,
+      "shapiro_p": [
+        0.0,
+        0.6123
+      ]
+    },
+    "p_holm": 0.1448158961918293,
+    "supported": false,
+    "decision": "Not supported",
+    "meaning": "Subsidiaries with many serious accidents also have many fatal accidents (rank correlation 0.79), but a rise in serious accidents within a subsidiary does not reliably warn of more fatal accidents the next year. Serious accidents mark which subsidiaries carry more risk rather than when, which is also how the SHAP model uses them."
+  },
+  {
+    "id": "H4",
+    "test_short": "Chi-square test of independence",
+    "title": "Fatal and serious accidents have different causes",
+    "statement": "The causes of fatal accidents differ from the causes of serious accidents.",
+    "h0": "Fatal and serious accidents have the same distribution of causes.",
+    "h1": "The cause distributions differ.",
+    "data": "DGMS SANKET cause-wise statements X.5 and X.6, all CIL subsidiaries, 2016-2022.",
+    "n": 635,
+    "test": "Chi-square test of independence (cause x accident type), Cramer's V for strength",
+    "test_reason": "Two categorical variables; every expected count is at least 5 (smallest 6.4), so the chi-square approximation is valid.",
+    "statistic": "chi-square = 90.2, df = 9, Cramer's V = 0.377",
+    "p_value": 1.5074907174350348e-15,
+    "effect": "More common in fatal accidents: Trucks (16.1% of fatal vs 2.9% of serious), Dumpers (14.1% of fatal vs 6.1% of serious). More common in serious accidents: Fall of Persons (7.1% of fatal vs 30.3% of serious).",
+    "meaning_supported": "Some hazards mainly kill while others mainly injure, so prevention for fatal risk should target the over-represented causes.",
+    "meaning_not_supported": "Fatal and serious accidents come from the same mix of causes.",
+    "details": {
+      "chi2": 90.16654302800536,
+      "p": 1.5074907174350348e-15,
+      "df": 9,
+      "cramers_v": 0.377,
+      "min_expected": 6.4,
+      "rows": [
+        {
+          "label": "Trucks",
+          "fatal": 41,
+          "serious": 11,
+          "fatal_pct": 16.1,
+          "serious_pct": 2.9,
+          "fatal_std_residual": 4.4
+        },
+        {
+          "label": "Dumpers",
+          "fatal": 36,
+          "serious": 23,
+          "fatal_pct": 14.1,
+          "serious_pct": 6.1,
+          "fatal_std_residual": 2.53
+        },
+        {
+          "label": "Fall of Roof",
+          "fatal": 22,
+          "serious": 20,
+          "fatal_pct": 8.6,
+          "serious_pct": 5.3,
+          "fatal_std_residual": 1.25
+        },
+        {
+          "label": "Fall of Sides",
+          "fatal": 21,
+          "serious": 22,
+          "fatal_pct": 8.2,
+          "serious_pct": 5.8,
+          "fatal_std_residual": 0.9
+        },
+        {
+          "label": "Explosives",
+          "fatal": 8,
+          "serious": 8,
+          "fatal_pct": 3.1,
+          "serious_pct": 2.1,
+          "fatal_std_residual": 0.62
+        },
+        {
+          "label": "Rope Haulage",
+          "fatal": 7,
+          "serious": 10,
+          "fatal_pct": 2.7,
+          "serious_pct": 2.6,
+          "fatal_std_residual": 0.07
+        },
+        {
+          "label": "Other causes",
+          "fatal": 43,
+          "serious": 64,
+          "fatal_pct": 16.9,
+          "serious_pct": 16.8,
+          "fatal_std_residual": 0.0
+        },
+        {
+          "label": "Other Machinery",
+          "fatal": 50,
+          "serious": 81,
+          "fatal_pct": 19.6,
+          "serious_pct": 21.3,
+          "fatal_std_residual": -0.36
+        },
+        {
+          "label": "Fall of Objects",
+          "fatal": 9,
+          "serious": 26,
+          "fatal_pct": 3.5,
+          "serious_pct": 6.8,
+          "fatal_std_residual": -1.35
+        },
+        {
+          "label": "Fall of Persons",
+          "fatal": 18,
+          "serious": 115,
+          "fatal_pct": 7.1,
+          "serious_pct": 30.3,
+          "fatal_std_residual": -4.85
+        }
+      ]
+    },
+    "p_holm": 9.044944304610209e-15,
+    "supported": true,
+    "decision": "Supported",
+    "meaning": "Some hazards mainly kill while others mainly injure, so prevention for fatal risk should target the over-represented causes."
+  },
+  {
+    "id": "H5",
+    "test_short": "Paired t-test / Wilcoxon signed-rank",
+    "title": "A 3-year average predicts better than ML",
+    "statement": "The 3-year average predicts next-year fatal accidents more accurately than persistence, Poisson regression and Gradient Boosting.",
+    "h0": "The 3-year average's prediction error is not lower than each other method's.",
+    "h1": "The 3-year average has lower prediction error than every other method.",
+    "data": "100 back-test predictions, 2010-2022, the same subsidiary-years for every method; each model trained only on earlier years.",
+    "n": 100,
+    "test": "Paired test of absolute errors for each comparison (one-sided): paired t-test if the differences pass Shapiro-Wilk, otherwise Wilcoxon signed-rank",
+    "test_reason": "Errors are paired (same cases). Shapiro-Wilk p: Persistence (prior year) 0.0009, Gradient Boosting 0.5778, Poisson GLM 0.3573. All three comparisons must hold, so the largest p-value is used.",
+    "statistic": "vs Persistence (prior year): Wilcoxon signed-rank, p = 0.0483; vs Gradient Boosting: paired t-test, p = 0.0374; vs Poisson GLM: paired t-test, p = 0.0331",
+    "p_value": 0.048271965397276434,
+    "effect": "Mean absolute error lower by 14.4% vs Persistence (prior year), 11.6% vs Gradient Boosting, 11.5% vs Poisson GLM (3-year average MAE 2.173).",
+    "meaning_supported": "The simpler method is statistically more accurate, which justifies using it for the outlook.",
+    "meaning_not_supported": "The 3-year average had the lowest error, but the advantage is not statistically established after correction. The machine-learning models show no evidence of being better, so the simpler, explainable method is kept.",
+    "details": {
+      "comparisons": [
+        {
+          "versus": "Persistence (prior year)",
+          "n": 100,
+          "mae_versus": 2.54,
+          "mae_3yr": 2.173,
+          "pct_lower_error": 14.4,
+          "shapiro_p": 0.0009,
+          "test": "Wilcoxon signed-rank",
+          "p_value": 0.048271965397276434
+        },
+        {
+          "versus": "Gradient Boosting",
+          "n": 100,
+          "mae_versus": 2.459,
+          "mae_3yr": 2.173,
+          "pct_lower_error": 11.6,
+          "shapiro_p": 0.5778,
+          "test": "paired t-test",
+          "p_value": 0.0374056121073749
+        },
+        {
+          "versus": "Poisson GLM",
+          "n": 100,
+          "mae_versus": 2.456,
+          "mae_3yr": 2.173,
+          "pct_lower_error": 11.5,
+          "shapiro_p": 0.3573,
+          "test": "paired t-test",
+          "p_value": 0.03309777534747834
+        }
+      ]
+    },
+    "p_holm": 0.1448158961918293,
+    "supported": false,
+    "decision": "Not supported",
+    "meaning": "The 3-year average had the lowest error, but the advantage is not statistically established after correction. The machine-learning models show no evidence of being better, so the simpler, explainable method is kept."
+  },
+  {
+    "id": "H6",
+    "test_short": "Exact binomial test",
+    "title": "The prediction ranges are reliable",
+    "statement": "The 90% prediction ranges contain the real outcome about 90% of the time.",
+    "h0": "The ranges are calibrated: the share of outcomes inside the 90% range equals 90% (and 80% for the 80% range).",
+    "h1": "The ranges are miscalibrated (coverage differs from the stated level).",
+    "data": "100 back-test predictions (3-year average, one year ahead), 2010-2022.",
+    "n": 100,
+    "test": "Exact two-sided binomial test of coverage, with the exact (Clopper-Pearson) 95% interval",
+    "test_reason": "Each outcome is either inside or outside its range, a yes/no count; the exact binomial test fits that with no approximation.",
+    "statistic": "90% range: 91/100 inside; 80% range: 85/100 inside",
+    "p_value": 0.8681346531755121,
+    "effect": "Coverage 91% for the 90% range (95% CI 84-96%) and 85% for the 80% range (95% CI 76-91%).",
+    "decision_rule": "supported when calibration is not rejected for either range",
+    "meaning_supported": "No evidence that the ranges are miscalibrated one year ahead, so they can be used to plan for a bad year. Longer horizons were not tested here.",
+    "meaning_not_supported": "The ranges do not contain outcomes at the stated rate and should not be relied on.",
+    "details": {
+      "levels": [
+        {
+          "nominal": 0.9,
+          "inside": 91,
+          "n": 100,
+          "coverage": 0.91,
+          "p_value": 0.8681346531755121,
+          "ci95": [
+            0.836,
+            0.958
+          ]
+        },
+        {
+          "nominal": 0.8,
+          "inside": 85,
+          "n": 100,
+          "coverage": 0.85,
+          "p_value": 0.2598587321717858,
+          "ci95": [
+            0.765,
+            0.914
+          ]
+        }
+      ]
+    },
+    "p_holm": null,
+    "supported": true,
+    "decision": "Supported",
+    "meaning": "No evidence that the ranges are miscalibrated one year ahead, so they can be used to plan for a bad year. Longer horizons were not tested here."
+  },
+  {
+    "id": "H7",
+    "test_short": "Chi-square test of independence",
+    "title": "Fatal and serious accidents happen in different places",
+    "statement": "Fatal and serious accidents differ in where they happen: below ground, opencast or above ground.",
+    "h0": "Fatal and serious accidents have the same distribution by place of work.",
+    "h1": "The distributions differ.",
+    "data": "DGMS SANKET statements X.5 and X.6 place rows, all CIL subsidiaries, 2016-2022.",
+    "n": 635,
+    "test": "Chi-square test of independence (place x accident type), Cramer's V for strength",
+    "test_reason": "Two categorical variables; smallest expected count 51.0 (at least 5 needed).",
+    "statistic": "chi-square = 25.4, df = 2, Cramer's V = 0.2",
+    "p_value": 2.988686310143755e-06,
+    "effect": "Opencast: 49.8% of fatal vs 30.0% of serious; Belowground: 33.7% of fatal vs 47.6% of serious; Aboveground: 16.5% of fatal vs 22.4% of serious.",
+    "meaning_supported": "Where people work changes how deadly accidents are, so prevention should differ between opencast, underground and surface work.",
+    "meaning_not_supported": "Fatal and serious accidents happen in the same places in similar proportions.",
+    "details": {
+      "chi2": 25.441353256530014,
+      "p": 2.988686310143755e-06,
+      "df": 2,
+      "cramers_v": 0.2,
+      "min_expected": 51.0,
+      "rows": [
+        {
+          "label": "Opencast",
+          "fatal": 127,
+          "serious": 114,
+          "fatal_pct": 49.8,
+          "serious_pct": 30.0,
+          "fatal_std_residual": 3.07
+        },
+        {
+          "label": "Aboveground",
+          "fatal": 42,
+          "serious": 85,
+          "fatal_pct": 16.5,
+          "serious_pct": 22.4,
+          "fatal_std_residual": -1.26
+        },
+        {
+          "label": "Belowground",
+          "fatal": 86,
+          "serious": 181,
+          "fatal_pct": 33.7,
+          "serious_pct": 47.6,
+          "fatal_std_residual": -2.05
+        }
+      ]
+    },
+    "p_holm": 1.195474524057502e-05,
+    "supported": true,
+    "decision": "Supported",
+    "meaning": "Where people work changes how deadly accidents are, so prevention should differ between opencast, underground and surface work."
+  }
+]

@@ -1,0 +1,14 @@
+state,year,mine_name,fatal_accidents,fatalities,serious_injuries_fatal_accidents,serious_accidents,serious_injuries_serious_accidents,source_pdf_page,data_status
+Chhattishgarh,2020,BAROUD OCM,0,0,0,1,1,4,reported
+Chhattishgarh,2021,CHURCHA,2,2,0,1,1,4,reported
+Chhattishgarh,2024,BHATGAON,0,0,0,2,2,5,provisional_2024
+Gujarat,2020,MATA-NO-MADH,0,0,0,1,1,5,reported
+Gujarat,2022,UMARSAR LIGNITE MINE,0,0,0,1,1,5,reported
+Jharkhand,2020,CHASNALLA,1,1,0,1,1,5,reported
+Jharkhand,2021,MOONIDIH PROJECT,1,2,0,2,2,6,reported
+Madhya Pradesh,2020,DUDHICHUA PROJECT,1,1,0,1,1,7,reported
+Madhya Pradesh,2021,JAYANT,0,0,0,2,2,8,reported
+Maharashtra,2020,PAUNI O.C,0,0,0,1,1,9,reported
+Maharashtra,2021,PENGANGA OC MINE,2,2,0,0,0,9,reported
+Orissa,2020,ANANTA O/C,1,1,0,0,0,10,reported
+Orissa,2021,ANANTA O/C,1,1,0,0,0,10,reported

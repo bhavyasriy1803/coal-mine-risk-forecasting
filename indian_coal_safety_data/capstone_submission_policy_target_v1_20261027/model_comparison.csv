@@ -1,0 +1,4 @@
+model,n_test_observations,mae,rmse,mean_poisson_deviance
+Persistence (prior-year count),23,2.0434782608695654,2.528102914766757,4.495019252929675
+Training-period global mean,23,3.5192307692307687,4.1184837360397175,2.9367300422184317
+Pooled Poisson (subsidiary + prior-year count),23,1.8295785541273286,2.5153351854596018,1.2353832475329825

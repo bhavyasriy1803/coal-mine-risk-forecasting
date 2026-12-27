@@ -1,0 +1,9 @@
+feature,mean_absolute_log_mean_contribution_on_test,coefficient_log_mean
+subsidiary__subsidiary_CCL,0.3318489257673119,0.007445704794859693
+subsidiary__subsidiary_ECL,0.3318489257673119,0.10259504559189796
+subsidiary__subsidiary_MCL,0.3318489257673119,-0.15125631516277407
+subsidiary__subsidiary_NCL,0.3318489257673119,-0.08027037152919256
+subsidiary__subsidiary_NEC,0.3318489257673119,-0.3243342429294677
+subsidiary__subsidiary_SECL,0.3318489257673119,0.13903626074847542
+subsidiary__subsidiary_WCL,0.3318489257673119,0.13106106247332167
+prior_count__lag1_fatal_accidents,0.3318489257673119,0.3193722403448386

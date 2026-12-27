@@ -1,0 +1,99 @@
+{
+  "target": "v2 fatal accidents, CIL subsidiary-year",
+  "exposure": "manshifts worked in t-1 (DGMS SOM)",
+  "predictors_all_lagged": true,
+  "point_in_time_availability_verified": false,
+  "alpha_fixed_a_priori": 1.0,
+  "first_test_year": 2013,
+  "bootstrap": "2000 year-clustered",
+  "seed": 42,
+  "samples_by_year": {
+    "2011": 8,
+    "2012": 8,
+    "2013": 8,
+    "2014": 8,
+    "2015": 8,
+    "2016": 4
+  },
+  "dispersion": {
+    "n": 44,
+    "parameters": 8,
+    "pearson_chi2": 25.3,
+    "df": 36,
+    "dispersion": 0.703
+  },
+  "summary": [
+    {
+      "model": "GLM offset: subsidiary + lag FA rate + lag SA rate",
+      "n_test": 27,
+      "test_years": "2013-2016",
+      "mae": 1.558,
+      "mae_minus_persistence": -0.368,
+      "ci95_low": -0.631,
+      "ci95_high": 0.048
+    },
+    {
+      "model": "GLM offset: subsidiary effects",
+      "n_test": 27,
+      "test_years": "2013-2016",
+      "mae": 1.573,
+      "mae_minus_persistence": -0.353,
+      "ci95_low": -0.517,
+      "ci95_high": -0.116
+    },
+    {
+      "model": "GLM offset: lag FA rate + lag SA rate + BG share",
+      "n_test": 27,
+      "test_years": "2013-2016",
+      "mae": 1.704,
+      "mae_minus_persistence": -0.222,
+      "ci95_low": -0.619,
+      "ci95_high": 0.249
+    },
+    {
+      "model": "Rolling 3-year mean",
+      "n_test": 27,
+      "test_years": "2013-2016",
+      "mae": 1.716,
+      "mae_minus_persistence": -0.21,
+      "ci95_low": -0.424,
+      "ci95_high": 0.0
+    },
+    {
+      "model": "Exposure-scaled 3-year rate",
+      "n_test": 27,
+      "test_years": "2013-2016",
+      "mae": 1.736,
+      "mae_minus_persistence": -0.19,
+      "ci95_low": -0.531,
+      "ci95_high": 0.045
+    },
+    {
+      "model": "GLM offset: pooled rate",
+      "n_test": 27,
+      "test_years": "2013-2016",
+      "mae": 1.811,
+      "mae_minus_persistence": -0.115,
+      "ci95_low": -0.438,
+      "ci95_high": 0.242
+    },
+    {
+      "model": "Rolling 5-year mean",
+      "n_test": 27,
+      "test_years": "2013-2016",
+      "mae": 1.859,
+      "mae_minus_persistence": -0.067,
+      "ci95_low": -0.361,
+      "ci95_high": 0.297
+    },
+    {
+      "model": "Persistence (prior year)",
+      "n_test": 27,
+      "test_years": "2013-2016",
+      "mae": 1.926,
+      "mae_minus_persistence": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  ]
+}

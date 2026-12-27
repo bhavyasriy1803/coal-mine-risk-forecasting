@@ -1,0 +1,10 @@
+feature,coefficient_log_mean
+subsidiary__subsidiary_CCL,0.007445704794859693
+subsidiary__subsidiary_ECL,0.10259504559189796
+subsidiary__subsidiary_MCL,-0.15125631516277407
+subsidiary__subsidiary_NCL,-0.08027037152919256
+subsidiary__subsidiary_NEC,-0.3243342429294677
+subsidiary__subsidiary_SECL,0.13903626074847542
+subsidiary__subsidiary_WCL,0.13106106247332167
+prior_count__lag1_fatal_accidents,0.3193722403448386
+intercept,1.9214564532855636

@@ -1,0 +1,48 @@
+{
+  "model": "GradientBoostingRegressor(n_estimators=100, max_depth=3, learning_rate=0.1, min_samples_leaf=5), raw count inputs",
+  "seed": 42,
+  "features": {
+    "lag1_fatal_accidents": "Previous-year fatal accidents",
+    "lag1_serious_accidents": "Previous-year serious accidents",
+    "lag1_serious_injuries": "Previous-year serious injuries",
+    "subsidiary": "Subsidiary (company identity)"
+  },
+  "explainer": "shap.TreeExplainer, interventional, background = all training rows of that year",
+  "shap_version": "0.52.0",
+  "test_years": [
+    2010,
+    2022
+  ],
+  "n_explained": 99,
+  "n_outlook": 7,
+  "max_additivity_error": 1.1088776874501605e-07,
+  "relation_to_evaluated_model": {
+    "rows_compared": 99,
+    "rows_identical": 95,
+    "rows_differing": [
+      {
+        "year": 2013,
+        "subsidiary_name": "NCL",
+        "difference": 1.4157
+      },
+      {
+        "year": 2017,
+        "subsidiary_name": "CCL",
+        "difference": 0.2042
+      },
+      {
+        "year": 2017,
+        "subsidiary_name": "SECL",
+        "difference": 0.1784
+      },
+      {
+        "year": 2021,
+        "subsidiary_name": "SECL",
+        "difference": 0.1885
+      }
+    ],
+    "mae_evaluated_scaled_inputs": 2.296,
+    "mae_this_model_raw_inputs": 2.302
+  },
+  "caution": "Explains the model's predictions; not causal; model not more accurate than a 3-year average."
+}

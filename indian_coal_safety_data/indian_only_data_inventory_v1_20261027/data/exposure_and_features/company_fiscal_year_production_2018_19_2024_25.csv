@@ -1,0 +1,78 @@
+entity_name,fiscal_year,coal_production_mt,unit,data_type,source_pdf,source_page,source_table,notes
+BCCL,2018-19,31.039,MT (Million Tonnes),Actual,MoC_AR_2021-22_ch9.pdf,5,0,2018-19 Actual from 2021-22 report
+CCL,2018-19,68.721,MT (Million Tonnes),Actual,MoC_AR_2021-22_ch9.pdf,5,0,2018-19 Actual from 2021-22 report
+CIL,2018-19,606.887,MT (Million Tonnes),Actual,MoC_AR_2021-22_ch9.pdf,5,0,2018-19 Actual from 2021-22 report
+ECL,2018-19,50.16,MT (Million Tonnes),Actual,MoC_AR_2021-22_ch9.pdf,5,0,2018-19 Actual from 2021-22 report
+India Total,2018-19,728.718,MT (Million Tonnes),Actual,MoC_AR_2021-22_ch9.pdf,5,0,Total from 2021-22 report
+MCL,2018-19,144.151,MT (Million Tonnes),Actual,MoC_AR_2021-22_ch9.pdf,5,0,2018-19 Actual from 2021-22 report
+NCL,2018-19,101.503,MT (Million Tonnes),Actual,MoC_AR_2021-22_ch9.pdf,5,0,2018-19 Actual from 2021-22 report
+NEC,2018-19,0.784,MT (Million Tonnes),Actual,MoC_AR_2021-22_ch9.pdf,5,0,2018-19 Actual from 2021-22 report
+SCCL,2018-19,64.401,MT (Million Tonnes),Actual,MoC_AR_2021-22_ch9.pdf,5,0,2018-19 Actual from 2021-22 report
+SECL,2018-19,157.349,MT (Million Tonnes),Actual,MoC_AR_2021-22_ch9.pdf,5,0,2018-19 Actual from 2021-22 report
+WCL,2018-19,53.18,MT (Million Tonnes),Actual,MoC_AR_2021-22_ch9.pdf,5,0,2018-19 Actual from 2021-22 report
+BCCL,2019-20,27.729,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2019-20 Actual from 2022-23 report
+CCL,2019-20,66.889,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2019-20 Actual from 2022-23 report
+CIL,2019-20,602.129,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2019-20 Actual from 2022-23 report
+ECL,2019-20,50.401,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2019-20 Actual from 2022-23 report
+India Total,2019-20,730.874,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,
+MCL,2019-20,140.358,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2019-20 Actual from 2022-23 report
+NCL,2019-20,108.053,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2019-20 Actual from 2022-23 report
+NEC,2019-20,0.517,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2019-20 Actual from 2022-23 report
+SCCL,2019-20,64.044,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2019-20 Actual from 2022-23 report
+SECL,2019-20,150.546,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2019-20 Actual from 2022-23 report
+WCL,2019-20,57.636,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2019-20 Actual from 2022-23 report
+BCCL,2020-21,24.656,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2020-21 Actual from 2022-23 report
+CCL,2020-21,62.589,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2020-21 Actual from 2022-23 report
+CIL,2020-21,596.221,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2020-21 Actual from 2022-23 report
+ECL,2020-21,45.004,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2020-21 Actual from 2022-23 report
+India Total,2020-21,716.083,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,
+MCL,2020-21,148.013,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2020-21 Actual from 2022-23 report
+NCL,2020-21,115.042,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2020-21 Actual from 2022-23 report
+NEC,2020-21,0.036,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2020-21 Actual from 2022-23 report
+SCCL,2020-21,50.58,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2020-21 Actual from 2022-23 report
+SECL,2020-21,150.606,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2020-21 Actual from 2022-23 report
+WCL,2020-21,50.275,MT (Million Tonnes),Actual,MoC_AR_2022-23_ch9.pdf,5,t0,2020-21 Actual from 2022-23 report
+BCCL,2021-22,30.51,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2021-22 Actual from 2023-24 report
+CCL,2021-22,68.85,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2021-22 Actual from 2023-24 report
+CIL,2021-22,622.63,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2021-22 Actual from 2023-24 report
+ECL,2021-22,32.43,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2021-22 Actual from 2023-24 report
+India Total,2021-22,778.21,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,
+MCL,2021-22,168.17,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2021-22 Actual from 2023-24 report
+NCL,2021-22,122.43,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2021-22 Actual from 2023-24 report
+NEC,2021-22,0.03,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2021-22 Actual from 2023-24 report
+SCCL,2021-22,65.02,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2021-22 Actual from 2023-24 report
+SECL,2021-22,142.51,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2021-22 Actual from 2023-24 report
+WCL,2021-22,57.71,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2021-22 Actual from 2023-24 report
+BCCL,2022-23,36.18,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2022-23 Actual from 2023-24 report
+CCL,2022-23,76.09,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2022-23 Actual from 2023-24 report
+CIL,2022-23,703.2,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2022-23 Actual from 2023-24 report
+ECL,2022-23,35.02,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2022-23 Actual from 2023-24 report
+India Total,2022-23,893.19,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,
+MCL,2022-23,193.26,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2022-23 Actual from 2023-24 report
+NCL,2022-23,131.17,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2022-23 Actual from 2023-24 report
+NEC,2022-23,0.2,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2022-23 Actual from 2023-24 report
+SCCL,2022-23,67.14,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2022-23 Actual from 2023-24 report
+SECL,2022-23,167.01,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2022-23 Actual from 2023-24 report
+WCL,2022-23,64.28,MT (Million Tonnes),Actual,MoC_AR_2023-24_ch9.pdf,4,t1,2022-23 Actual from 2023-24 report
+BCCL,2023-24,41.1,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,2023-24 Actual (revised) from 2024-25 report
+CCL,2023-24,86.05,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,2023-24 Actual (revised) from 2024-25 report
+CIL,2023-24,773.65,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,2023-24 Actual (revised) from 2024-25 report
+ECL,2023-24,47.56,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,2023-24 Actual (revised) from 2024-25 report
+India Total,2023-24,997.83,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Actual (revised)
+MCL,2023-24,206.1,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,2023-24 Actual (revised) from 2024-25 report
+NCL,2023-24,136.15,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,2023-24 Actual (revised) from 2024-25 report
+NEC,2023-24,0.2,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,2023-24 Actual (revised) from 2024-25 report
+SCCL,2023-24,70.02,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,2023-24 Actual (revised) from 2024-25 report
+SECL,2023-24,187.38,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,2023-24 Actual (revised) from 2024-25 report
+WCL,2023-24,69.11,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,2023-24 Actual (revised) from 2024-25 report
+BCCL,2024-25,29.07,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Apr-Dec 2024 provisional (partial year)
+CCL,2024-25,57.73,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Apr-Dec 2024 provisional (partial year)
+CIL,2024-25,543.36,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Apr-Dec 2024 provisional (partial year)
+ECL,2024-25,33.82,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Apr-Dec 2024 provisional (partial year)
+India Total,2024-25,726.24,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Apr-Dec 2024 provisional
+MCL,2024-25,161.02,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Apr-Dec 2024 provisional (partial year)
+NCL,2024-25,104.9,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Apr-Dec 2024 provisional (partial year)
+NEC,2024-25,0.18,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Apr-Dec 2024 provisional (partial year)
+SCCL,2024-25,46.76,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Apr-Dec 2024 provisional (partial year)
+SECL,2024-25,111.54,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Apr-Dec 2024 provisional (partial year)
+WCL,2024-25,45.1,MT (Million Tonnes),Actual,MoC_AR_2024-25_ch9.pdf,4,t1,Apr-Dec 2024 provisional (partial year)

@@ -1,0 +1,9 @@
+subsidiary,observations,total_across_period,mean,median,minimum,maximum
+BCCL,25,228,9.12,9.0,2,26
+CCL,25,138,5.52,5.0,1,12
+ECL,25,238,9.52,8.0,1,21
+MCL,25,94,3.76,4.0,0,10
+NCL,25,97,3.88,3.0,1,12
+NEC,25,11,0.44,0.0,0,2
+SECL,25,272,10.88,11.0,3,20
+WCL,25,212,8.48,9.0,1,15

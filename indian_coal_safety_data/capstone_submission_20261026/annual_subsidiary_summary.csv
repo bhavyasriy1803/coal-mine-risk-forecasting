@@ -1,0 +1,26 @@
+reporting_year,subsidiary_rows,sum_of_subsidiary_counts,min_subsidiary_count,max_subsidiary_count,interpretation
+1999,8,93,1,26,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2000,8,80,1,15,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2001,8,70,0,18,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2002,8,62,0,15,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2003,8,60,0,13,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2004,8,66,2,16,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2005,8,76,1,16,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2006,8,52,0,14,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2007,8,59,0,14,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2008,8,59,2,11,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2009,8,55,0,14,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2010,8,75,1,20,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2011,8,55,2,14,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2012,8,57,1,12,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2013,8,54,0,13,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2014,8,44,0,11,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2015,8,38,0,10,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2016,8,38,0,9,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2017,8,34,0,9,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2018,8,33,0,12,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2019,8,30,0,7,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2020,8,29,0,10,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2021,8,27,0,7,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2022,8,18,0,8,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation
+2023,8,26,0,6,Arithmetic sum of eight selected subsidiary rows; not a separate CIL aggregate observation

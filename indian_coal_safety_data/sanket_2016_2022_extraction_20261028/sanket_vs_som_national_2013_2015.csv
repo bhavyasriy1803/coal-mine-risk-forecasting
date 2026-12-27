@@ -1,0 +1,4 @@
+reference_year,fatal_accidents_som,killed_total_som,serious_accidents_som,seriously_injured_total_som,pdf_page,source_table,source_file,fatal_accidents_sanket,killed_total_sanket,serious_accidents_sanket,seriously_injured_total_sanket,pdf_pages,fatal_accidents_match,killed_total_match,serious_accidents_match,seriously_injured_total_match
+2013,77,82,456,468,111,"Statement 5.7a, TOTAL : ALL INDIA",indian_coal_safety_data/dgms_statistics_of_mines_vol1_20261028/sources/DGMS_SOM_Vol1_Coal_2013.pdf,77,82,456,468,19-20,True,True,True,True
+2014,59,62,379,394,99,"Statement 5.7a, TOTAL : ALL INDIA",indian_coal_safety_data/dgms_statistics_of_mines_vol1_20261028/sources/DGMS_SOM_Vol1_Coal_2014.pdf,59,62,379,394,19-20,True,True,True,True
+2015,54,55,302,316,78,"Statement 5.7a, TOTAL : ALL INDIA",indian_coal_safety_data/subsidiary_source_verification_2013_2016_20261027/sources/DGMS_Statistics_of_Mines_Coal_2015.pdf,54,55,302,316,19-20,True,True,True,True

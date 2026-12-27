@@ -1,0 +1,43 @@
+year,aggregation_level,entity_name,fatal_accidents,fatalities,serious_accidents,serious_injuries,coal_production_mt,fatality_rate_per_mt,mine_category,workforce,source_document,source_page,reporting_period,data_status,notes
+2013,National,All Mines India (Coal+Non-Coal),77,82,456,468,,,All,,DGMS SANKET 2024 (sanket0404_2024.pdf),Page 19-20,CY 2013,verified_from_pdf,ALL mines including non-coal; coal-only subset not separately available in this table
+2014,National,All Mines India (Coal+Non-Coal),59,62,379,394,,,All,,DGMS SANKET 2024 (sanket0404_2024.pdf),Page 19-20,CY 2014,verified_from_pdf,ALL mines including non-coal; coal-only subset not separately available in this table
+2015,National,All Mines India (Coal+Non-Coal),54,55,302,316,,,All,,DGMS SANKET 2024 (sanket0404_2024.pdf),Page 19-20,CY 2015,verified_from_pdf,ALL mines including non-coal; coal-only subset not separately available in this table
+2016,National,All Mines India (Coal+Non-Coal),67,94,269,279,,,All,,DGMS SANKET 2024 (sanket0404_2024.pdf),Page 19-20,CY 2016,verified_from_pdf,ALL mines including non-coal; coal-only subset not separately available in this table
+2017,National,All Mines India (Coal+Non-Coal),56,61,266,272,,,All,,DGMS SANKET 2024 (sanket0404_2024.pdf),Page 19-20,CY 2017,verified_from_pdf,ALL mines including non-coal; coal-only subset not separately available in this table
+2018,National,All Mines India (Coal+Non-Coal),49,62,265,279,,,All,,DGMS SANKET 2024 (sanket0404_2024.pdf),Page 19-20,CY 2018,verified_from_pdf,ALL mines including non-coal; coal-only subset not separately available in this table
+2019,National,All Mines India (Coal+Non-Coal),51,56,193,204,,,All,,DGMS SANKET 2024 (sanket0404_2024.pdf),Page 19-20,CY 2019,verified_from_pdf,ALL mines including non-coal; coal-only subset not separately available in this table
+2020,National,All Mines India (Coal+Non-Coal),48,53,117,138,,,All,,DGMS SANKET 2024 (sanket0404_2024.pdf),Page 19-20,CY 2020,verified_from_pdf,ALL mines including non-coal; coal-only subset not separately available in this table
+2021,National,All Mines India (Coal+Non-Coal),43,51,186,193,,,All,,DGMS SANKET 2024 (sanket0404_2024.pdf),Page 19-20,CY 2021,verified_from_pdf,ALL mines including non-coal; coal-only subset not separately available in this table
+2022,National,All Mines India (Coal+Non-Coal),24,28,181,190,,,All,,DGMS SANKET 2024 (sanket0404_2024.pdf),Page 19-20,CY 2022,verified_from_pdf,ALL mines including non-coal; coal-only subset not separately available in this table
+2023,Company,Coal India Limited (CIL),26,29,34,45,,,Mixed (UG+OC),,MoC AR 2024-25 Ch8,Page 6,CY 2023,verified,CIL coal mines only
+2024,Company,Coal India Limited (CIL),22,24,28,34,,,Mixed (UG+OC),,MoC AR 2024-25 Ch8 (up to Nov 2024),Page 6,CY 2024,partial_year_up_to_nov,CIL coal mines only
+2023,Company,ECL (CIL subsidiary),,,,,,,Mixed,51074,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2023,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2024,Company,ECL (CIL subsidiary),,,,,,,Mixed,48711,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2024,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2025,Company,ECL (CIL subsidiary),,,,,,,Mixed,47678,MoC AR 2024-25 Ch8,Page 4,As on 01.01.2025,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2023,Company,BCCL (CIL subsidiary),,,,,,,Mixed,37037,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2023,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2024,Company,BCCL (CIL subsidiary),,,,,,,Mixed,33920,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2024,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2025,Company,BCCL (CIL subsidiary),,,,,,,Mixed,32599,MoC AR 2024-25 Ch8,Page 4,As on 01.01.2025,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2023,Company,CCL (CIL subsidiary),,,,,,,Mixed,34975,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2023,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2024,Company,CCL (CIL subsidiary),,,,,,,Mixed,33990,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2024,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2025,Company,CCL (CIL subsidiary),,,,,,,Mixed,33420,MoC AR 2024-25 Ch8,Page 4,As on 01.01.2025,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2023,Company,WCL (CIL subsidiary),,,,,,,Mixed,34390,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2023,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2024,Company,WCL (CIL subsidiary),,,,,,,Mixed,33352,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2024,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2025,Company,WCL (CIL subsidiary),,,,,,,Mixed,32442,MoC AR 2024-25 Ch8,Page 4,As on 01.01.2025,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2023,Company,SECL (CIL subsidiary),,,,,,,Mixed,41832,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2023,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2024,Company,SECL (CIL subsidiary),,,,,,,Mixed,39528,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2024,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2025,Company,SECL (CIL subsidiary),,,,,,,Mixed,37959,MoC AR 2024-25 Ch8,Page 4,As on 01.01.2025,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2023,Company,MCL (CIL subsidiary),,,,,,,Mixed,21827,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2023,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2024,Company,MCL (CIL subsidiary),,,,,,,Mixed,21493,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2024,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2025,Company,MCL (CIL subsidiary),,,,,,,Mixed,21184,MoC AR 2024-25 Ch8,Page 4,As on 01.01.2025,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2023,Company,NCL (CIL subsidiary),,,,,,,Mixed,13753,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2023,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2024,Company,NCL (CIL subsidiary),,,,,,,Mixed,13770,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2024,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2025,Company,NCL (CIL subsidiary),,,,,,,Mixed,13466,MoC AR 2024-25 Ch8,Page 4,As on 01.01.2025,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2023,Company,NEC (CIL subsidiary),,,,,,,Mixed,667,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2023,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2024,Company,NEC (CIL subsidiary),,,,,,,Mixed,585,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2024,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2025,Company,NEC (CIL subsidiary),,,,,,,Mixed,558,MoC AR 2024-25 Ch8,Page 4,As on 01.01.2025,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2023,Company,CMPDI (CIL subsidiary),,,,,,,Mixed,2855,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2023,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2024,Company,CMPDI (CIL subsidiary),,,,,,,Mixed,2751,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2024,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2025,Company,CMPDI (CIL subsidiary),,,,,,,Mixed,2738,MoC AR 2024-25 Ch8,Page 4,As on 01.01.2025,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2023,Company,CIL(HQ) (CIL subsidiary),,,,,,,Mixed,667,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2023,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2024,Company,CIL(HQ) (CIL subsidiary),,,,,,,Mixed,648,MoC AR 2024-25 Ch8,Page 4,As on 01.04.2024,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level
+2025,Company,CIL(HQ) (CIL subsidiary),,,,,,,Mixed,648,MoC AR 2024-25 Ch8,Page 4,As on 01.01.2025,verified_from_pdf,Manpower/workforce data only; no accident data at subsidiary level

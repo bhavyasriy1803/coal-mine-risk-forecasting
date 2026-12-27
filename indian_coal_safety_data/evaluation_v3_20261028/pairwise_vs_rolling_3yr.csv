@@ -1,0 +1,11 @@
+experiment,model,versus,n,mae_difference,ci95_low,ci95_high
+A_v3_lagFA_2010_2022,Gradient Boosting,Rolling 3-year mean,100,0.285,0.024,0.527
+A_v3_lagFA_2010_2022,Poisson GLM,Rolling 3-year mean,100,0.283,-0.016,0.556
+A_v3_lagFA_2005_2022,Gradient Boosting,Rolling 3-year mean,135,0.335,0.104,0.569
+A_v3_lagFA_2005_2022,Poisson GLM,Rolling 3-year mean,135,0.308,0.057,0.546
+A_v2_lagFA_2010_on,Gradient Boosting,Rolling 3-year mean,55,0.372,0.204,0.634
+A_v2_lagFA_2010_on,Poisson GLM,Rolling 3-year mean,55,0.521,0.261,0.86
+B_v3_lagFA_SA_SI_2010_2022,Gradient Boosting,Rolling 3-year mean,99,0.11,-0.188,0.43
+B_v3_lagFA_SA_SI_2010_2022,Poisson GLM,Rolling 3-year mean,99,0.188,-0.215,0.582
+C_v3_exposure_2013_2016,GLM offset: subsidiary effects,Rolling 3-year mean,32,-0.198,-0.475,0.128
+C_v3_exposure_2013_2016,GLM offset: subsidiary + lag FA rate + lag SA rate,Rolling 3-year mean,31,-0.167,-0.586,0.381

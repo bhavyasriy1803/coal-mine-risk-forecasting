@@ -1,0 +1,29 @@
+{
+  "created": "2026-11-02",
+  "alpha": 0.05,
+  "multiple_testing": "Holm across H1-H5 and H7; H6 judged by non-rejection",
+  "scipy_version": "1.18.1",
+  "inputs": [
+    {
+      "path": "indian_coal_safety_data/fatal_accident_target_table_v3_20261028/fatal_accident_target_table.csv",
+      "sha256": "86750c40d2c3bb599462f140fc2049f2f08ee31fa0b1d4c77fc4bc3557033e39"
+    },
+    {
+      "path": "indian_coal_safety_data/fatal_accident_target_table_v3_20261028/other_outcome_views_v3.csv",
+      "sha256": "67a8afec9b23e060b0046c6e98c024272b77485587c654305b434f2e01461ec4"
+    },
+    {
+      "path": "indian_coal_safety_data/sanket_2016_2022_extraction_20261028/sanket_cause_tables_2016_2022.csv",
+      "sha256": "514ab917f74beeaf139cfb5e03a12d844be0e846ce797d5919a55d9b3142a716"
+    },
+    {
+      "path": "indian_coal_safety_data/evaluation_v3_20261028/C_v3_modelling_samples.csv",
+      "sha256": "8f1949c1588f5e00344a526ca08988038e511324120c7c6bdf590afb9c801521"
+    },
+    {
+      "path": "indian_coal_safety_data/evaluation_v3_20261028/A_v3_lagFA_2010_2022_predictions.csv",
+      "sha256": "93451f3fc51402c8ef6b5ba3e4fc6444dcabe788eed24f878a97758b4c06f180"
+    }
+  ],
+  "note": "Confirmatory tests on existing data, written after the data and models were known; associations are not causal."
+}

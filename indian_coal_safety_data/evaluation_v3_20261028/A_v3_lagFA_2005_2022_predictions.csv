@@ -1,0 +1,811 @@
+year,subsidiary,n_train,model,actual,predicted
+2005,CCL,40,Persistence (prior year),7,10.0
+2005,ECL,40,Persistence (prior year),16,16.0
+2005,MCL,40,Persistence (prior year),10,4.0
+2005,NCL,40,Persistence (prior year),3,3.0
+2005,NEC,40,Persistence (prior year),1,2.0
+2005,SECL,40,Persistence (prior year),14,7.0
+2005,CCL,40,Rolling 3-year mean,7,9.0
+2005,ECL,40,Rolling 3-year mean,16,12.666666666666666
+2005,MCL,40,Rolling 3-year mean,10,4.666666666666667
+2005,NCL,40,Rolling 3-year mean,3,2.0
+2005,NEC,40,Rolling 3-year mean,1,0.6666666666666666
+2005,SECL,40,Rolling 3-year mean,14,10.333333333333334
+2005,CCL,40,Rolling 5-year mean,7,8.8
+2005,ECL,40,Rolling 5-year mean,16,14.2
+2005,MCL,40,Rolling 5-year mean,10,4.0
+2005,NCL,40,Rolling 5-year mean,3,3.2
+2005,NEC,40,Rolling 5-year mean,1,0.6
+2005,SECL,40,Rolling 5-year mean,14,12.0
+2005,CCL,40,Expanding subsidiary mean,7,8.333333333333334
+2005,ECL,40,Expanding subsidiary mean,16,15.333333333333334
+2005,MCL,40,Expanding subsidiary mean,10,4.5
+2005,NCL,40,Expanding subsidiary mean,3,3.1666666666666665
+2005,NEC,40,Expanding subsidiary mean,1,0.6666666666666666
+2005,SECL,40,Expanding subsidiary mean,14,13.0
+2005,CCL,40,Poisson GLM,7,8.848512820268297
+2005,ECL,40,Poisson GLM,16,13.098461585736663
+2005,MCL,40,Poisson GLM,10,5.037447726921662
+2005,NCL,40,Poisson GLM,3,4.624210299842622
+2005,NEC,40,Poisson GLM,1,3.7169042175979428
+2005,SECL,40,Poisson GLM,14,7.60285798873419
+2005,CCL,40,Gradient Boosting,7,9.562517838241245
+2005,ECL,40,Gradient Boosting,16,14.359720364268748
+2005,MCL,40,Gradient Boosting,10,3.570356684715625
+2005,NCL,40,Gradient Boosting,3,4.890073994851984
+2005,NEC,40,Gradient Boosting,1,2.3758952835907583
+2005,SECL,40,Gradient Boosting,14,5.882797530700073
+2006,CCL,46,Persistence (prior year),5,7.0
+2006,ECL,46,Persistence (prior year),8,16.0
+2006,MCL,46,Persistence (prior year),2,10.0
+2006,NCL,46,Persistence (prior year),4,3.0
+2006,NEC,46,Persistence (prior year),0,1.0
+2006,SECL,46,Persistence (prior year),7,14.0
+2006,CCL,46,Rolling 3-year mean,5,7.666666666666667
+2006,ECL,46,Rolling 3-year mean,8,15.0
+2006,MCL,46,Rolling 3-year mean,2,7.0
+2006,NCL,46,Rolling 3-year mean,4,2.6666666666666665
+2006,NEC,46,Rolling 3-year mean,0,1.0
+2006,SECL,46,Rolling 3-year mean,7,10.666666666666666
+2006,CCL,46,Rolling 5-year mean,5,7.8
+2006,ECL,46,Rolling 5-year mean,8,14.4
+2006,MCL,46,Rolling 5-year mean,2,5.6
+2006,NCL,46,Rolling 5-year mean,4,2.6
+2006,NEC,46,Rolling 5-year mean,0,0.6
+2006,SECL,46,Rolling 5-year mean,7,11.8
+2006,CCL,46,Expanding subsidiary mean,5,8.142857142857142
+2006,ECL,46,Expanding subsidiary mean,8,15.428571428571429
+2006,MCL,46,Expanding subsidiary mean,2,5.285714285714286
+2006,NCL,46,Expanding subsidiary mean,4,3.142857142857143
+2006,NEC,46,Expanding subsidiary mean,0,0.7142857142857143
+2006,SECL,46,Expanding subsidiary mean,7,13.142857142857142
+2006,CCL,46,Poisson GLM,5,7.458266851350565
+2006,ECL,46,Poisson GLM,8,13.340582320914704
+2006,MCL,46,Poisson GLM,2,7.503850002460285
+2006,NCL,46,Poisson GLM,4,4.680026857538377
+2006,NEC,46,Poisson GLM,0,3.574969957360909
+2006,SECL,46,Poisson GLM,7,11.64025511704468
+2006,CCL,46,Gradient Boosting,5,7.150220177197907
+2006,ECL,46,Gradient Boosting,8,14.865373589073249
+2006,MCL,46,Gradient Boosting,2,7.849837183879687
+2006,NCL,46,Gradient Boosting,4,3.6291510341733226
+2006,NEC,46,Gradient Boosting,0,0.733578454626317
+2006,SECL,46,Gradient Boosting,7,12.030470979097968
+2007,BCCL,52,Persistence (prior year),9,12.0
+2007,CCL,52,Persistence (prior year),7,5.0
+2007,ECL,52,Persistence (prior year),7,8.0
+2007,MCL,52,Persistence (prior year),4,2.0
+2007,NCL,52,Persistence (prior year),6,4.0
+2007,NEC,52,Persistence (prior year),0,0.0
+2007,SECL,52,Persistence (prior year),14,7.0
+2007,BCCL,52,Rolling 3-year mean,9,11.5
+2007,CCL,52,Rolling 3-year mean,7,7.333333333333333
+2007,ECL,52,Rolling 3-year mean,7,13.333333333333334
+2007,MCL,52,Rolling 3-year mean,4,5.333333333333333
+2007,NCL,52,Rolling 3-year mean,6,3.3333333333333335
+2007,NEC,52,Rolling 3-year mean,0,1.0
+2007,SECL,52,Rolling 3-year mean,14,9.333333333333334
+2007,BCCL,52,Rolling 5-year mean,9,11.25
+2007,CCL,52,Rolling 5-year mean,7,7.8
+2007,ECL,52,Rolling 5-year mean,7,12.4
+2007,MCL,52,Rolling 5-year mean,4,5.2
+2007,NCL,52,Rolling 5-year mean,6,2.6
+2007,NEC,52,Rolling 5-year mean,0,0.6
+2007,SECL,52,Rolling 5-year mean,14,10.4
+2007,BCCL,52,Expanding subsidiary mean,9,14.285714285714286
+2007,CCL,52,Expanding subsidiary mean,7,7.75
+2007,ECL,52,Expanding subsidiary mean,7,14.5
+2007,MCL,52,Expanding subsidiary mean,4,4.875
+2007,NCL,52,Expanding subsidiary mean,6,3.25
+2007,NEC,52,Expanding subsidiary mean,0,0.625
+2007,SECL,52,Expanding subsidiary mean,14,12.375
+2007,BCCL,52,Poisson GLM,9,8.698643134289215
+2007,CCL,52,Poisson GLM,7,6.35895544157775
+2007,ECL,52,Poisson GLM,7,8.237935935573258
+2007,MCL,52,Poisson GLM,4,4.5478675351613616
+2007,NCL,52,Poisson GLM,6,4.784221424665791
+2007,NEC,52,Poisson GLM,0,3.1892516846831143
+2007,SECL,52,Poisson GLM,14,7.5795644459329585
+2007,BCCL,52,Gradient Boosting,9,10.371062926707454
+2007,CCL,52,Gradient Boosting,7,11.01805793422519
+2007,ECL,52,Gradient Boosting,7,11.79748616710597
+2007,MCL,52,Gradient Boosting,4,3.982693661691351
+2007,NCL,52,Gradient Boosting,6,2.7414554370789532
+2007,NEC,52,Gradient Boosting,0,0.5128283688899433
+2007,SECL,52,Gradient Boosting,14,10.654345696332332
+2008,BCCL,59,Persistence (prior year),11,9.0
+2008,CCL,59,Persistence (prior year),4,7.0
+2008,ECL,59,Persistence (prior year),11,7.0
+2008,MCL,59,Persistence (prior year),4,4.0
+2008,NCL,59,Persistence (prior year),5,6.0
+2008,NEC,59,Persistence (prior year),2,0.0
+2008,SECL,59,Persistence (prior year),11,14.0
+2008,WCL,59,Persistence (prior year),11,12.0
+2008,BCCL,59,Rolling 3-year mean,11,10.5
+2008,CCL,59,Rolling 3-year mean,4,6.333333333333333
+2008,ECL,59,Rolling 3-year mean,11,10.333333333333334
+2008,MCL,59,Rolling 3-year mean,4,5.333333333333333
+2008,NCL,59,Rolling 3-year mean,5,4.333333333333333
+2008,NEC,59,Rolling 3-year mean,2,0.3333333333333333
+2008,SECL,59,Rolling 3-year mean,11,11.666666666666666
+2008,WCL,59,Rolling 3-year mean,11,12.0
+2008,BCCL,59,Rolling 5-year mean,11,11.0
+2008,CCL,59,Rolling 5-year mean,4,7.0
+2008,ECL,59,Rolling 5-year mean,11,12.0
+2008,MCL,59,Rolling 5-year mean,4,5.4
+2008,NCL,59,Rolling 5-year mean,5,3.6
+2008,NEC,59,Rolling 5-year mean,2,0.6
+2008,SECL,59,Rolling 5-year mean,11,10.6
+2008,WCL,59,Rolling 5-year mean,11,11.333333333333334
+2008,BCCL,59,Expanding subsidiary mean,11,13.625
+2008,CCL,59,Expanding subsidiary mean,4,7.666666666666667
+2008,ECL,59,Expanding subsidiary mean,11,13.666666666666666
+2008,MCL,59,Expanding subsidiary mean,4,4.777777777777778
+2008,NCL,59,Expanding subsidiary mean,5,3.5555555555555554
+2008,NEC,59,Expanding subsidiary mean,2,0.5555555555555556
+2008,SECL,59,Expanding subsidiary mean,11,12.555555555555555
+2008,WCL,59,Expanding subsidiary mean,11,12.142857142857142
+2008,BCCL,59,Poisson GLM,11,7.459403694150212
+2008,CCL,59,Poisson GLM,4,7.096931110457929
+2008,ECL,59,Poisson GLM,11,7.698775052909828
+2008,MCL,59,Poisson GLM,4,5.0793288419764275
+2008,NCL,59,Poisson GLM,5,5.469085283387861
+2008,NEC,59,Poisson GLM,2,3.1722382847535915
+2008,SECL,59,Poisson GLM,11,11.436919015590462
+2008,WCL,59,Poisson GLM,11,10.347468254565525
+2008,BCCL,59,Gradient Boosting,11,11.013306517902894
+2008,CCL,59,Gradient Boosting,4,6.963590908415312
+2008,ECL,59,Gradient Boosting,11,10.150641339087922
+2008,MCL,59,Gradient Boosting,4,6.023051926378136
+2008,NCL,59,Gradient Boosting,5,7.412991660956219
+2008,NEC,59,Gradient Boosting,2,0.5596230887709692
+2008,SECL,59,Gradient Boosting,11,10.835483508875877
+2008,WCL,59,Gradient Boosting,11,11.793805423870468
+2009,BCCL,67,Persistence (prior year),14,11.0
+2009,CCL,67,Persistence (prior year),6,4.0
+2009,ECL,67,Persistence (prior year),8,11.0
+2009,MCL,67,Persistence (prior year),3,4.0
+2009,NCL,67,Persistence (prior year),4,5.0
+2009,NEC,67,Persistence (prior year),0,2.0
+2009,SECL,67,Persistence (prior year),9,11.0
+2009,WCL,67,Persistence (prior year),11,11.0
+2009,BCCL,67,Rolling 3-year mean,14,10.666666666666666
+2009,CCL,67,Rolling 3-year mean,6,5.333333333333333
+2009,ECL,67,Rolling 3-year mean,8,8.666666666666666
+2009,MCL,67,Rolling 3-year mean,3,3.3333333333333335
+2009,NCL,67,Rolling 3-year mean,4,5.0
+2009,NEC,67,Rolling 3-year mean,0,0.6666666666666666
+2009,SECL,67,Rolling 3-year mean,9,10.666666666666666
+2009,WCL,67,Rolling 3-year mean,11,11.5
+2009,BCCL,67,Rolling 5-year mean,14,10.75
+2009,CCL,67,Rolling 5-year mean,6,6.6
+2009,ECL,67,Rolling 5-year mean,8,11.6
+2009,MCL,67,Rolling 5-year mean,3,4.8
+2009,NCL,67,Rolling 5-year mean,4,4.2
+2009,NEC,67,Rolling 5-year mean,0,1.0
+2009,SECL,67,Rolling 5-year mean,9,10.6
+2009,WCL,67,Rolling 5-year mean,11,12.0
+2009,BCCL,67,Expanding subsidiary mean,14,13.333333333333334
+2009,CCL,67,Expanding subsidiary mean,6,7.3
+2009,ECL,67,Expanding subsidiary mean,8,13.4
+2009,MCL,67,Expanding subsidiary mean,3,4.7
+2009,NCL,67,Expanding subsidiary mean,4,3.7
+2009,NEC,67,Expanding subsidiary mean,0,0.7
+2009,SECL,67,Expanding subsidiary mean,9,12.4
+2009,WCL,67,Expanding subsidiary mean,11,12.0
+2009,BCCL,67,Poisson GLM,14,8.359135646009795
+2009,CCL,67,Poisson GLM,6,5.901433770520287
+2009,ECL,67,Poisson GLM,8,9.664748623474969
+2009,MCL,67,Poisson GLM,3,5.086451157823399
+2009,NCL,67,Poisson GLM,4,5.238354280076256
+2009,NEC,67,Poisson GLM,0,3.6056985518416673
+2009,SECL,67,Poisson GLM,9,9.67527743573327
+2009,WCL,67,Poisson GLM,11,9.796258507806849
+2009,BCCL,67,Gradient Boosting,14,10.544149451836294
+2009,CCL,67,Gradient Boosting,6,7.997855307359843
+2009,ECL,67,Gradient Boosting,8,11.797119935489585
+2009,MCL,67,Gradient Boosting,3,5.304684272528428
+2009,NCL,67,Gradient Boosting,4,6.756383558922802
+2009,NEC,67,Gradient Boosting,0,1.1897023885344176
+2009,SECL,67,Gradient Boosting,9,11.072889214464157
+2009,WCL,67,Gradient Boosting,11,12.001662446101207
+2010,BCCL,75,Persistence (prior year),7,14.0
+2010,CCL,75,Persistence (prior year),8,6.0
+2010,ECL,75,Persistence (prior year),13,8.0
+2010,MCL,75,Persistence (prior year),2,3.0
+2010,NCL,75,Persistence (prior year),12,4.0
+2010,NEC,75,Persistence (prior year),1,0.0
+2010,SECL,75,Persistence (prior year),19,9.0
+2010,WCL,75,Persistence (prior year),13,11.0
+2010,BCCL,75,Rolling 3-year mean,7,11.333333333333334
+2010,CCL,75,Rolling 3-year mean,8,5.666666666666667
+2010,ECL,75,Rolling 3-year mean,13,8.666666666666666
+2010,MCL,75,Rolling 3-year mean,2,3.6666666666666665
+2010,NCL,75,Rolling 3-year mean,12,5.0
+2010,NEC,75,Rolling 3-year mean,1,0.6666666666666666
+2010,SECL,75,Rolling 3-year mean,19,11.333333333333334
+2010,WCL,75,Rolling 3-year mean,13,11.333333333333334
+2010,BCCL,75,Rolling 5-year mean,7,11.5
+2010,CCL,75,Rolling 5-year mean,8,5.8
+2010,ECL,75,Rolling 5-year mean,13,10.0
+2010,MCL,75,Rolling 5-year mean,2,4.6
+2010,NCL,75,Rolling 5-year mean,12,4.4
+2010,NEC,75,Rolling 5-year mean,1,0.6
+2010,SECL,75,Rolling 5-year mean,19,11.0
+2010,WCL,75,Rolling 5-year mean,13,11.333333333333334
+2010,BCCL,75,Expanding subsidiary mean,7,13.4
+2010,CCL,75,Expanding subsidiary mean,8,7.181818181818182
+2010,ECL,75,Expanding subsidiary mean,13,12.909090909090908
+2010,MCL,75,Expanding subsidiary mean,2,4.545454545454546
+2010,NCL,75,Expanding subsidiary mean,12,3.727272727272727
+2010,NEC,75,Expanding subsidiary mean,1,0.6363636363636364
+2010,SECL,75,Expanding subsidiary mean,19,12.090909090909092
+2010,WCL,75,Expanding subsidiary mean,13,11.88888888888889
+2010,BCCL,75,Poisson GLM,7,9.949017156701279
+2010,CCL,75,Poisson GLM,8,6.515503983823973
+2010,ECL,75,Poisson GLM,13,8.005918602196731
+2010,MCL,75,Poisson GLM,2,4.717427333195292
+2010,NCL,75,Poisson GLM,12,4.917689189502513
+2010,NEC,75,Poisson GLM,1,3.1564475556235085
+2010,SECL,75,Poisson GLM,19,8.54382956557908
+2010,WCL,75,Poisson GLM,13,9.801818743142459
+2010,BCCL,75,Gradient Boosting,7,11.065086651255603
+2010,CCL,75,Gradient Boosting,8,9.36659908920594
+2010,ECL,75,Gradient Boosting,13,9.254888204365095
+2010,MCL,75,Gradient Boosting,2,4.81415515935848
+2010,NCL,75,Gradient Boosting,12,2.5063506311594375
+2010,NEC,75,Gradient Boosting,1,0.7300907801069517
+2010,SECL,75,Gradient Boosting,19,11.637818209695281
+2010,WCL,75,Gradient Boosting,13,12.2687484870408
+2011,BCCL,83,Persistence (prior year),6,7.0
+2011,CCL,83,Persistence (prior year),6,8.0
+2011,ECL,83,Persistence (prior year),8,13.0
+2011,MCL,83,Persistence (prior year),4,2.0
+2011,NCL,83,Persistence (prior year),5,12.0
+2011,NEC,83,Persistence (prior year),2,1.0
+2011,SECL,83,Persistence (prior year),11,19.0
+2011,WCL,83,Persistence (prior year),8,13.0
+2011,BCCL,83,Rolling 3-year mean,6,10.666666666666666
+2011,CCL,83,Rolling 3-year mean,6,6.0
+2011,ECL,83,Rolling 3-year mean,8,10.666666666666666
+2011,MCL,83,Rolling 3-year mean,4,3.0
+2011,NCL,83,Rolling 3-year mean,5,7.0
+2011,NEC,83,Rolling 3-year mean,2,1.0
+2011,SECL,83,Rolling 3-year mean,11,13.0
+2011,WCL,83,Rolling 3-year mean,8,11.666666666666666
+2011,BCCL,83,Rolling 5-year mean,6,10.6
+2011,CCL,83,Rolling 5-year mean,6,6.0
+2011,ECL,83,Rolling 5-year mean,8,9.4
+2011,MCL,83,Rolling 5-year mean,4,3.0
+2011,NCL,83,Rolling 5-year mean,5,6.2
+2011,NEC,83,Rolling 5-year mean,2,0.6
+2011,SECL,83,Rolling 5-year mean,11,12.0
+2011,WCL,83,Rolling 5-year mean,8,11.75
+2011,BCCL,83,Expanding subsidiary mean,6,12.818181818181818
+2011,CCL,83,Expanding subsidiary mean,6,7.25
+2011,ECL,83,Expanding subsidiary mean,8,12.916666666666666
+2011,MCL,83,Expanding subsidiary mean,4,4.333333333333333
+2011,NCL,83,Expanding subsidiary mean,5,4.416666666666667
+2011,NEC,83,Expanding subsidiary mean,2,0.6666666666666666
+2011,SECL,83,Expanding subsidiary mean,11,12.666666666666666
+2011,WCL,83,Expanding subsidiary mean,8,12.0
+2011,BCCL,83,Poisson GLM,6,6.90414697731075
+2011,CCL,83,Poisson GLM,6,7.4476397028499735
+2011,ECL,83,Poisson GLM,8,10.898230052553995
+2011,MCL,83,Poisson GLM,4,4.536318078636198
+2011,NCL,83,Poisson GLM,5,8.188822262979501
+2011,NEC,83,Poisson GLM,2,3.469673741538356
+2011,SECL,83,Poisson GLM,11,15.541421987243547
+2011,WCL,83,Poisson GLM,8,11.153055626487223
+2011,BCCL,83,Gradient Boosting,6,7.983894410147137
+2011,CCL,83,Gradient Boosting,6,7.464696600596113
+2011,ECL,83,Gradient Boosting,8,12.39962492329267
+2011,MCL,83,Gradient Boosting,4,3.3423754985348695
+2011,NCL,83,Gradient Boosting,5,8.29311937202697
+2011,NEC,83,Gradient Boosting,2,0.33598948168430454
+2011,SECL,83,Gradient Boosting,11,13.33758067806559
+2011,WCL,83,Gradient Boosting,8,11.89133442618661
+2012,BCCL,91,Persistence (prior year),12,6.0
+2012,CCL,91,Persistence (prior year),5,6.0
+2012,ECL,91,Persistence (prior year),11,8.0
+2012,MCL,91,Persistence (prior year),2,4.0
+2012,NCL,91,Persistence (prior year),7,5.0
+2012,NEC,91,Persistence (prior year),1,2.0
+2012,SECL,91,Persistence (prior year),10,11.0
+2012,WCL,91,Persistence (prior year),9,8.0
+2012,BCCL,91,Rolling 3-year mean,12,9.0
+2012,CCL,91,Rolling 3-year mean,5,6.666666666666667
+2012,ECL,91,Rolling 3-year mean,11,9.666666666666666
+2012,MCL,91,Rolling 3-year mean,2,3.0
+2012,NCL,91,Rolling 3-year mean,7,7.0
+2012,NEC,91,Rolling 3-year mean,1,1.0
+2012,SECL,91,Rolling 3-year mean,10,13.0
+2012,WCL,91,Rolling 3-year mean,9,10.666666666666666
+2012,BCCL,91,Rolling 5-year mean,12,9.4
+2012,CCL,91,Rolling 5-year mean,5,6.2
+2012,ECL,91,Rolling 5-year mean,11,9.4
+2012,MCL,91,Rolling 5-year mean,2,3.4
+2012,NCL,91,Rolling 5-year mean,7,6.4
+2012,NEC,91,Rolling 5-year mean,1,1.0
+2012,SECL,91,Rolling 5-year mean,10,12.8
+2012,WCL,91,Rolling 5-year mean,9,11.0
+2012,BCCL,91,Expanding subsidiary mean,12,12.25
+2012,CCL,91,Expanding subsidiary mean,5,7.153846153846154
+2012,ECL,91,Expanding subsidiary mean,11,12.538461538461538
+2012,MCL,91,Expanding subsidiary mean,2,4.3076923076923075
+2012,NCL,91,Expanding subsidiary mean,7,4.461538461538462
+2012,NEC,91,Expanding subsidiary mean,1,0.7692307692307693
+2012,SECL,91,Expanding subsidiary mean,10,12.538461538461538
+2012,WCL,91,Expanding subsidiary mean,9,11.636363636363637
+2012,BCCL,91,Poisson GLM,12,6.438322196192622
+2012,CCL,91,Poisson GLM,5,6.581981365888589
+2012,ECL,91,Poisson GLM,11,8.168037570790341
+2012,MCL,91,Poisson GLM,2,5.032435590574251
+2012,NCL,91,Poisson GLM,7,5.495916503806844
+2012,NEC,91,Poisson GLM,1,3.671793646520625
+2012,SECL,91,Poisson GLM,10,9.792609621535226
+2012,WCL,91,Poisson GLM,9,8.277965791020769
+2012,BCCL,91,Gradient Boosting,12,8.691884726937287
+2012,CCL,91,Gradient Boosting,5,8.825398523738846
+2012,ECL,91,Gradient Boosting,11,10.765790330766448
+2012,MCL,91,Gradient Boosting,2,4.3759100013704195
+2012,NCL,91,Gradient Boosting,7,5.602491363767859
+2012,NEC,91,Gradient Boosting,1,0.8493370832149535
+2012,SECL,91,Gradient Boosting,10,11.163593489529097
+2012,WCL,91,Gradient Boosting,9,10.330327740774992
+2013,BCCL,99,Persistence (prior year),10,12.0
+2013,CCL,99,Persistence (prior year),9,5.0
+2013,ECL,99,Persistence (prior year),8,11.0
+2013,MCL,99,Persistence (prior year),1,2.0
+2013,NCL,99,Persistence (prior year),6,7.0
+2013,NEC,99,Persistence (prior year),0,1.0
+2013,SECL,99,Persistence (prior year),13,10.0
+2013,WCL,99,Persistence (prior year),8,9.0
+2013,BCCL,99,Rolling 3-year mean,10,8.333333333333334
+2013,CCL,99,Rolling 3-year mean,9,6.333333333333333
+2013,ECL,99,Rolling 3-year mean,8,10.666666666666666
+2013,MCL,99,Rolling 3-year mean,1,2.6666666666666665
+2013,NCL,99,Rolling 3-year mean,6,8.0
+2013,NEC,99,Rolling 3-year mean,0,1.3333333333333333
+2013,SECL,99,Rolling 3-year mean,13,13.333333333333334
+2013,WCL,99,Rolling 3-year mean,8,10.0
+2013,BCCL,99,Rolling 5-year mean,10,10.0
+2013,CCL,99,Rolling 5-year mean,9,5.8
+2013,ECL,99,Rolling 5-year mean,8,10.2
+2013,MCL,99,Rolling 5-year mean,1,3.0
+2013,NCL,99,Rolling 5-year mean,6,6.6
+2013,NEC,99,Rolling 5-year mean,0,1.2
+2013,SECL,99,Rolling 5-year mean,13,12.0
+2013,WCL,99,Rolling 5-year mean,8,10.4
+2013,BCCL,99,Expanding subsidiary mean,10,12.23076923076923
+2013,CCL,99,Expanding subsidiary mean,9,7.0
+2013,ECL,99,Expanding subsidiary mean,8,12.428571428571429
+2013,MCL,99,Expanding subsidiary mean,1,4.142857142857143
+2013,NCL,99,Expanding subsidiary mean,6,4.642857142857143
+2013,NEC,99,Expanding subsidiary mean,0,0.7857142857142857
+2013,SECL,99,Expanding subsidiary mean,13,12.357142857142858
+2013,WCL,99,Expanding subsidiary mean,8,11.416666666666666
+2013,BCCL,99,Poisson GLM,10,8.885081562351264
+2013,CCL,99,Poisson GLM,9,6.217237643356949
+2013,ECL,99,Poisson GLM,8,9.657054709078604
+2013,MCL,99,Poisson GLM,1,4.504386218857492
+2013,NCL,99,Poisson GLM,6,6.2173739444669325
+2013,NEC,99,Poisson GLM,0,3.5086884120776487
+2013,SECL,99,Poisson GLM,13,9.287325785507885
+2013,WCL,99,Poisson GLM,8,8.738832574068137
+2013,BCCL,99,Gradient Boosting,10,9.393096915510545
+2013,CCL,99,Gradient Boosting,9,8.807156721751827
+2013,ECL,99,Gradient Boosting,8,11.141042878657865
+2013,MCL,99,Gradient Boosting,1,4.000644155658241
+2013,NCL,99,Gradient Boosting,6,3.7198116816652576
+2013,NEC,99,Gradient Boosting,0,0.6997795348894075
+2013,SECL,99,Gradient Boosting,13,11.083142131335881
+2013,WCL,99,Gradient Boosting,8,12.307760356565725
+2014,BCCL,107,Persistence (prior year),8,10.0
+2014,CCL,107,Persistence (prior year),4,9.0
+2014,ECL,107,Persistence (prior year),5,8.0
+2014,MCL,107,Persistence (prior year),1,1.0
+2014,NCL,107,Persistence (prior year),7,6.0
+2014,NEC,107,Persistence (prior year),0,0.0
+2014,SECL,107,Persistence (prior year),11,13.0
+2014,WCL,107,Persistence (prior year),9,8.0
+2014,BCCL,107,Rolling 3-year mean,8,9.333333333333334
+2014,CCL,107,Rolling 3-year mean,4,6.666666666666667
+2014,ECL,107,Rolling 3-year mean,5,9.0
+2014,MCL,107,Rolling 3-year mean,1,2.3333333333333335
+2014,NCL,107,Rolling 3-year mean,7,6.0
+2014,NEC,107,Rolling 3-year mean,0,1.0
+2014,SECL,107,Rolling 3-year mean,11,11.333333333333334
+2014,WCL,107,Rolling 3-year mean,9,8.333333333333334
+2014,BCCL,107,Rolling 5-year mean,8,9.8
+2014,CCL,107,Rolling 5-year mean,4,6.8
+2014,ECL,107,Rolling 5-year mean,5,9.6
+2014,MCL,107,Rolling 5-year mean,1,2.4
+2014,NCL,107,Rolling 5-year mean,7,6.8
+2014,NEC,107,Rolling 5-year mean,0,0.8
+2014,SECL,107,Rolling 5-year mean,11,12.4
+2014,WCL,107,Rolling 5-year mean,9,9.8
+2014,BCCL,107,Expanding subsidiary mean,8,12.071428571428571
+2014,CCL,107,Expanding subsidiary mean,4,7.133333333333334
+2014,ECL,107,Expanding subsidiary mean,5,12.133333333333333
+2014,MCL,107,Expanding subsidiary mean,1,3.933333333333333
+2014,NCL,107,Expanding subsidiary mean,7,4.733333333333333
+2014,NEC,107,Expanding subsidiary mean,0,0.7333333333333333
+2014,SECL,107,Expanding subsidiary mean,11,12.4
+2014,WCL,107,Expanding subsidiary mean,9,11.153846153846153
+2014,BCCL,107,Poisson GLM,8,7.979331140366028
+2014,CCL,107,Poisson GLM,4,7.755725160880654
+2014,ECL,107,Poisson GLM,5,8.098461390838255
+2014,MCL,107,Poisson GLM,1,4.161068980033961
+2014,NCL,107,Poisson GLM,7,5.8872884359236455
+2014,NEC,107,Poisson GLM,0,3.2654428905911024
+2014,SECL,107,Poisson GLM,11,10.980822914513727
+2014,WCL,107,Poisson GLM,9,8.16876839138934
+2014,BCCL,107,Gradient Boosting,8,9.5851100587448
+2014,CCL,107,Gradient Boosting,4,8.381792962962761
+2014,ECL,107,Gradient Boosting,5,10.266114697846868
+2014,MCL,107,Gradient Boosting,1,3.3898486985937515
+2014,NCL,107,Gradient Boosting,7,5.699659204439259
+2014,NEC,107,Gradient Boosting,0,0.8802568222809035
+2014,SECL,107,Gradient Boosting,11,10.114987628934706
+2014,WCL,107,Gradient Boosting,9,9.334145622884582
+2015,BCCL,115,Persistence (prior year),7,8.0
+2015,CCL,115,Persistence (prior year),3,4.0
+2015,ECL,115,Persistence (prior year),8,5.0
+2015,MCL,115,Persistence (prior year),3,1.0
+2015,NCL,115,Persistence (prior year),1,7.0
+2015,NEC,115,Persistence (prior year),0,0.0
+2015,SECL,115,Persistence (prior year),10,11.0
+2015,WCL,115,Persistence (prior year),7,9.0
+2015,BCCL,115,Rolling 3-year mean,7,10.0
+2015,CCL,115,Rolling 3-year mean,3,6.0
+2015,ECL,115,Rolling 3-year mean,8,8.0
+2015,MCL,115,Rolling 3-year mean,3,1.3333333333333333
+2015,NCL,115,Rolling 3-year mean,1,6.666666666666667
+2015,NEC,115,Rolling 3-year mean,0,0.3333333333333333
+2015,SECL,115,Rolling 3-year mean,10,11.333333333333334
+2015,WCL,115,Rolling 3-year mean,7,8.666666666666666
+2015,BCCL,115,Rolling 5-year mean,7,8.6
+2015,CCL,115,Rolling 5-year mean,3,6.4
+2015,ECL,115,Rolling 5-year mean,8,9.0
+2015,MCL,115,Rolling 5-year mean,3,2.0
+2015,NCL,115,Rolling 5-year mean,1,7.4
+2015,NEC,115,Rolling 5-year mean,0,0.8
+2015,SECL,115,Rolling 5-year mean,10,12.8
+2015,WCL,115,Rolling 5-year mean,7,9.4
+2015,BCCL,115,Expanding subsidiary mean,7,11.8
+2015,CCL,115,Expanding subsidiary mean,3,6.9375
+2015,ECL,115,Expanding subsidiary mean,8,11.6875
+2015,MCL,115,Expanding subsidiary mean,3,3.75
+2015,NCL,115,Expanding subsidiary mean,1,4.875
+2015,NEC,115,Expanding subsidiary mean,0,0.6875
+2015,SECL,115,Expanding subsidiary mean,10,12.3125
+2015,WCL,115,Expanding subsidiary mean,7,11.0
+2015,BCCL,115,Poisson GLM,7,7.037582538211742
+2015,CCL,115,Poisson GLM,3,5.704774584902016
+2015,ECL,115,Poisson GLM,8,6.630035082693812
+2015,MCL,115,Poisson GLM,3,4.018921706822615
+2015,NCL,115,Poisson GLM,1,6.21182826035854
+2015,NEC,115,Poisson GLM,0,3.169820610577757
+2015,SECL,115,Poisson GLM,10,9.741770675532207
+2015,WCL,115,Poisson GLM,7,8.525690191252068
+2015,BCCL,115,Gradient Boosting,7,8.754929678682114
+2015,CCL,115,Gradient Boosting,3,6.505227753767678
+2015,ECL,115,Gradient Boosting,8,10.364838062973904
+2015,MCL,115,Gradient Boosting,3,2.6103227563157216
+2015,NCL,115,Gradient Boosting,1,4.377101960468255
+2015,NEC,115,Gradient Boosting,0,0.7214873544955439
+2015,SECL,115,Gradient Boosting,10,10.943710015715245
+2015,WCL,115,Gradient Boosting,7,11.26630270631676
+2016,BCCL,123,Persistence (prior year),11,7.0
+2016,CCL,123,Persistence (prior year),6,3.0
+2016,ECL,123,Persistence (prior year),12,8.0
+2016,MCL,123,Persistence (prior year),2,3.0
+2016,NCL,123,Persistence (prior year),4,1.0
+2016,NEC,123,Persistence (prior year),0,0.0
+2016,SECL,123,Persistence (prior year),10,10.0
+2016,WCL,123,Persistence (prior year),6,7.0
+2016,BCCL,123,Rolling 3-year mean,11,8.333333333333334
+2016,CCL,123,Rolling 3-year mean,6,5.333333333333333
+2016,ECL,123,Rolling 3-year mean,12,7.0
+2016,MCL,123,Rolling 3-year mean,2,1.6666666666666667
+2016,NCL,123,Rolling 3-year mean,4,4.666666666666667
+2016,NEC,123,Rolling 3-year mean,0,0.0
+2016,SECL,123,Rolling 3-year mean,10,11.333333333333334
+2016,WCL,123,Rolling 3-year mean,6,8.0
+2016,BCCL,123,Rolling 5-year mean,11,8.6
+2016,CCL,123,Rolling 5-year mean,6,5.4
+2016,ECL,123,Rolling 5-year mean,12,8.0
+2016,MCL,123,Rolling 5-year mean,2,2.2
+2016,NCL,123,Rolling 5-year mean,4,5.2
+2016,NEC,123,Rolling 5-year mean,0,0.6
+2016,SECL,123,Rolling 5-year mean,10,11.0
+2016,WCL,123,Rolling 5-year mean,6,8.2
+2016,BCCL,123,Expanding subsidiary mean,11,11.5
+2016,CCL,123,Expanding subsidiary mean,6,6.705882352941177
+2016,ECL,123,Expanding subsidiary mean,12,11.470588235294118
+2016,MCL,123,Expanding subsidiary mean,2,3.7058823529411766
+2016,NCL,123,Expanding subsidiary mean,4,4.647058823529412
+2016,NEC,123,Expanding subsidiary mean,0,0.6470588235294118
+2016,SECL,123,Expanding subsidiary mean,10,12.176470588235293
+2016,WCL,123,Expanding subsidiary mean,6,10.733333333333333
+2016,BCCL,123,Poisson GLM,11,6.523466117501968
+2016,CCL,123,Poisson GLM,6,5.22832434712661
+2016,ECL,123,Poisson GLM,12,7.77104714077046
+2016,MCL,123,Poisson GLM,2,4.429183155042588
+2016,NCL,123,Poisson GLM,4,4.233119544703654
+2016,NEC,123,Poisson GLM,0,3.0890538299342394
+2016,SECL,123,Poisson GLM,10,9.09273530403473
+2016,WCL,123,Poisson GLM,6,7.430691034530249
+2016,BCCL,123,Gradient Boosting,11,7.97251363486329
+2016,CCL,123,Gradient Boosting,6,3.9663801161435304
+2016,ECL,123,Gradient Boosting,12,9.147113565930425
+2016,MCL,123,Gradient Boosting,2,4.43587765015345
+2016,NCL,123,Gradient Boosting,4,2.433897780320129
+2016,NEC,123,Gradient Boosting,0,0.5712022215602859
+2016,SECL,123,Gradient Boosting,10,12.079749717018998
+2016,WCL,123,Gradient Boosting,6,8.08381864415705
+2017,BCCL,131,Persistence (prior year),2,11.0
+2017,CCL,131,Persistence (prior year),7,6.0
+2017,ECL,131,Persistence (prior year),10,12.0
+2017,MCL,131,Persistence (prior year),5,2.0
+2017,NCL,131,Persistence (prior year),4,4.0
+2017,SECL,131,Persistence (prior year),8,10.0
+2017,WCL,131,Persistence (prior year),5,6.0
+2017,BCCL,131,Rolling 3-year mean,2,8.666666666666666
+2017,CCL,131,Rolling 3-year mean,7,4.333333333333333
+2017,ECL,131,Rolling 3-year mean,10,8.333333333333334
+2017,MCL,131,Rolling 3-year mean,5,2.0
+2017,NCL,131,Rolling 3-year mean,4,4.0
+2017,SECL,131,Rolling 3-year mean,8,10.333333333333334
+2017,WCL,131,Rolling 3-year mean,5,7.333333333333333
+2017,BCCL,131,Rolling 5-year mean,2,9.6
+2017,CCL,131,Rolling 5-year mean,7,5.4
+2017,ECL,131,Rolling 5-year mean,10,8.8
+2017,MCL,131,Rolling 5-year mean,5,1.8
+2017,NCL,131,Rolling 5-year mean,4,5.0
+2017,SECL,131,Rolling 5-year mean,8,10.8
+2017,WCL,131,Rolling 5-year mean,5,7.8
+2017,BCCL,131,Expanding subsidiary mean,2,11.470588235294118
+2017,CCL,131,Expanding subsidiary mean,7,6.666666666666667
+2017,ECL,131,Expanding subsidiary mean,10,11.5
+2017,MCL,131,Expanding subsidiary mean,5,3.611111111111111
+2017,NCL,131,Expanding subsidiary mean,4,4.611111111111111
+2017,SECL,131,Expanding subsidiary mean,8,12.055555555555555
+2017,WCL,131,Expanding subsidiary mean,5,10.4375
+2017,BCCL,131,Poisson GLM,2,8.29526400548901
+2017,CCL,131,Poisson GLM,7,6.259504174174313
+2017,ECL,131,Poisson GLM,10,9.958037301915137
+2017,MCL,131,Poisson GLM,5,4.15439203559444
+2017,NCL,131,Poisson GLM,4,5.061306528821699
+2017,SECL,131,Poisson GLM,8,9.095471392665036
+2017,WCL,131,Poisson GLM,5,6.944024663504334
+2017,BCCL,131,Gradient Boosting,2,10.748805877061248
+2017,CCL,131,Gradient Boosting,7,8.599340110593184
+2017,ECL,131,Gradient Boosting,10,10.402309595311387
+2017,MCL,131,Gradient Boosting,5,3.00633303343909
+2017,NCL,131,Gradient Boosting,4,6.049626055286887
+2017,SECL,131,Gradient Boosting,8,12.818796471391968
+2017,WCL,131,Gradient Boosting,5,9.574397054751168
+2018,BCCL,138,Persistence (prior year),4,2.0
+2018,CCL,138,Persistence (prior year),5,7.0
+2018,ECL,138,Persistence (prior year),1,10.0
+2018,MCL,138,Persistence (prior year),8,5.0
+2018,NCL,138,Persistence (prior year),4,4.0
+2018,SECL,138,Persistence (prior year),13,8.0
+2018,WCL,138,Persistence (prior year),3,5.0
+2018,BCCL,138,Rolling 3-year mean,4,6.666666666666667
+2018,CCL,138,Rolling 3-year mean,5,5.333333333333333
+2018,ECL,138,Rolling 3-year mean,1,10.0
+2018,MCL,138,Rolling 3-year mean,8,3.3333333333333335
+2018,NCL,138,Rolling 3-year mean,4,3.0
+2018,SECL,138,Rolling 3-year mean,13,9.333333333333334
+2018,WCL,138,Rolling 3-year mean,3,6.0
+2018,BCCL,138,Rolling 5-year mean,4,7.6
+2018,CCL,138,Rolling 5-year mean,5,5.8
+2018,ECL,138,Rolling 5-year mean,1,8.6
+2018,MCL,138,Rolling 5-year mean,8,2.4
+2018,NCL,138,Rolling 5-year mean,4,4.4
+2018,SECL,138,Rolling 5-year mean,13,10.4
+2018,WCL,138,Rolling 5-year mean,3,7.0
+2018,BCCL,138,Expanding subsidiary mean,4,10.944444444444445
+2018,CCL,138,Expanding subsidiary mean,5,6.684210526315789
+2018,ECL,138,Expanding subsidiary mean,1,11.421052631578947
+2018,MCL,138,Expanding subsidiary mean,8,3.6842105263157894
+2018,NCL,138,Expanding subsidiary mean,4,4.578947368421052
+2018,SECL,138,Expanding subsidiary mean,13,11.842105263157896
+2018,WCL,138,Expanding subsidiary mean,3,10.117647058823529
+2018,BCCL,138,Poisson GLM,4,4.803852429952479
+2018,CCL,138,Poisson GLM,5,6.610695625189555
+2018,ECL,138,Poisson GLM,1,8.774324770437788
+2018,MCL,138,Poisson GLM,8,4.963302744271233
+2018,NCL,138,Poisson GLM,4,5.009103629158518
+2018,SECL,138,Poisson GLM,13,7.979414230409083
+2018,WCL,138,Poisson GLM,3,6.430919562445158
+2018,BCCL,138,Gradient Boosting,4,3.196335782397533
+2018,CCL,138,Gradient Boosting,5,6.0278476953234374
+2018,ECL,138,Gradient Boosting,1,9.205797361320245
+2018,MCL,138,Gradient Boosting,8,5.816991973885972
+2018,NCL,138,Gradient Boosting,4,5.587002965847564
+2018,SECL,138,Gradient Boosting,13,13.573471694795606
+2018,WCL,138,Gradient Boosting,3,8.194228093885759
+2019,BCCL,145,Persistence (prior year),7,4.0
+2019,CCL,145,Persistence (prior year),2,5.0
+2019,ECL,145,Persistence (prior year),8,1.0
+2019,MCL,145,Persistence (prior year),7,8.0
+2019,NCL,145,Persistence (prior year),3,4.0
+2019,NEC,145,Persistence (prior year),0,0.0
+2019,SECL,145,Persistence (prior year),7,13.0
+2019,WCL,145,Persistence (prior year),3,3.0
+2019,BCCL,145,Rolling 3-year mean,7,5.666666666666667
+2019,CCL,145,Rolling 3-year mean,2,6.0
+2019,ECL,145,Rolling 3-year mean,8,7.666666666666667
+2019,MCL,145,Rolling 3-year mean,7,5.0
+2019,NCL,145,Rolling 3-year mean,3,4.0
+2019,NEC,145,Rolling 3-year mean,0,0.0
+2019,SECL,145,Rolling 3-year mean,7,10.333333333333334
+2019,WCL,145,Rolling 3-year mean,3,4.666666666666667
+2019,BCCL,145,Rolling 5-year mean,7,6.4
+2019,CCL,145,Rolling 5-year mean,2,5.0
+2019,ECL,145,Rolling 5-year mean,8,7.2
+2019,MCL,145,Rolling 5-year mean,7,3.8
+2019,NCL,145,Rolling 5-year mean,3,4.0
+2019,NEC,145,Rolling 5-year mean,0,0.0
+2019,SECL,145,Rolling 5-year mean,7,10.4
+2019,WCL,145,Rolling 5-year mean,3,6.0
+2019,BCCL,145,Expanding subsidiary mean,7,10.578947368421053
+2019,CCL,145,Expanding subsidiary mean,2,6.6
+2019,ECL,145,Expanding subsidiary mean,8,10.9
+2019,MCL,145,Expanding subsidiary mean,7,3.9
+2019,NCL,145,Expanding subsidiary mean,3,4.55
+2019,NEC,145,Expanding subsidiary mean,0,0.5789473684210527
+2019,SECL,145,Expanding subsidiary mean,7,11.9
+2019,WCL,145,Expanding subsidiary mean,3,9.722222222222221
+2019,BCCL,145,Poisson GLM,7,5.3574343543861636
+2019,CCL,145,Poisson GLM,2,5.800134800443527
+2019,ECL,145,Poisson GLM,8,4.956381865812113
+2019,MCL,145,Poisson GLM,7,6.018536136876171
+2019,NCL,145,Poisson GLM,3,4.969312380178445
+2019,NEC,145,Poisson GLM,0,3.0933120175615447
+2019,SECL,145,Poisson GLM,7,10.854671953513138
+2019,WCL,145,Poisson GLM,3,5.579762566044741
+2019,BCCL,145,Gradient Boosting,7,5.488416898596583
+2019,CCL,145,Gradient Boosting,2,8.07522497389569
+2019,ECL,145,Gradient Boosting,8,3.3004303932734973
+2019,MCL,145,Gradient Boosting,7,7.204427862351114
+2019,NCL,145,Gradient Boosting,3,5.335540130793096
+2019,NEC,145,Gradient Boosting,0,0.6148464221837647
+2019,SECL,145,Gradient Boosting,7,10.453713192273058
+2019,WCL,145,Gradient Boosting,3,2.9580099309952543
+2020,BCCL,153,Persistence (prior year),4,7.0
+2020,CCL,153,Persistence (prior year),2,2.0
+2020,ECL,153,Persistence (prior year),7,8.0
+2020,MCL,153,Persistence (prior year),5,7.0
+2020,NCL,153,Persistence (prior year),2,3.0
+2020,NEC,153,Persistence (prior year),0,0.0
+2020,SECL,153,Persistence (prior year),12,7.0
+2020,WCL,153,Persistence (prior year),5,3.0
+2020,BCCL,153,Rolling 3-year mean,4,4.333333333333333
+2020,CCL,153,Rolling 3-year mean,2,4.666666666666667
+2020,ECL,153,Rolling 3-year mean,7,6.333333333333333
+2020,MCL,153,Rolling 3-year mean,5,6.666666666666667
+2020,NCL,153,Rolling 3-year mean,2,3.6666666666666665
+2020,NEC,153,Rolling 3-year mean,0,0.0
+2020,SECL,153,Rolling 3-year mean,12,9.333333333333334
+2020,WCL,153,Rolling 3-year mean,5,3.6666666666666665
+2020,BCCL,153,Rolling 5-year mean,4,6.2
+2020,CCL,153,Rolling 5-year mean,2,4.6
+2020,ECL,153,Rolling 5-year mean,7,7.8
+2020,MCL,153,Rolling 5-year mean,5,5.0
+2020,NCL,153,Rolling 5-year mean,2,3.2
+2020,NEC,153,Rolling 5-year mean,0,0.0
+2020,SECL,153,Rolling 5-year mean,12,9.6
+2020,WCL,153,Rolling 5-year mean,5,4.8
+2020,BCCL,153,Expanding subsidiary mean,4,10.4
+2020,CCL,153,Expanding subsidiary mean,2,6.380952380952381
+2020,ECL,153,Expanding subsidiary mean,7,10.761904761904763
+2020,MCL,153,Expanding subsidiary mean,5,4.0476190476190474
+2020,NCL,153,Expanding subsidiary mean,2,4.476190476190476
+2020,NEC,153,Expanding subsidiary mean,0,0.55
+2020,SECL,153,Expanding subsidiary mean,12,11.666666666666666
+2020,WCL,153,Expanding subsidiary mean,5,9.368421052631579
+2020,BCCL,153,Poisson GLM,4,6.364476817750389
+2020,CCL,153,Poisson GLM,2,4.740772983941295
+2020,ECL,153,Poisson GLM,7,7.56706072318033
+2020,MCL,153,Poisson GLM,5,5.686162483073561
+2020,NCL,153,Poisson GLM,2,4.623703397235101
+2020,NEC,153,Poisson GLM,0,3.0574046210432253
+2020,SECL,153,Poisson GLM,12,7.417977745178764
+2020,WCL,153,Poisson GLM,5,5.477061626033537
+2020,BCCL,153,Gradient Boosting,4,7.922179483629689
+2020,CCL,153,Gradient Boosting,2,4.221939475605648
+2020,ECL,153,Gradient Boosting,7,10.161553055214823
+2020,MCL,153,Gradient Boosting,5,4.522457890509283
+2020,NCL,153,Gradient Boosting,2,4.131354238376595
+2020,NEC,153,Gradient Boosting,0,0.6605296962742875
+2020,SECL,153,Gradient Boosting,12,12.156929187534624
+2020,WCL,153,Gradient Boosting,5,3.187137677485959
+2021,BCCL,161,Persistence (prior year),3,4.0
+2021,CCL,161,Persistence (prior year),2,2.0
+2021,ECL,161,Persistence (prior year),9,7.0
+2021,MCL,161,Persistence (prior year),2,5.0
+2021,NCL,161,Persistence (prior year),3,2.0
+2021,SECL,161,Persistence (prior year),7,12.0
+2021,WCL,161,Persistence (prior year),6,5.0
+2021,BCCL,161,Rolling 3-year mean,3,5.0
+2021,CCL,161,Rolling 3-year mean,2,3.0
+2021,ECL,161,Rolling 3-year mean,9,5.333333333333333
+2021,MCL,161,Rolling 3-year mean,2,6.666666666666667
+2021,NCL,161,Rolling 3-year mean,3,3.0
+2021,SECL,161,Rolling 3-year mean,7,10.666666666666666
+2021,WCL,161,Rolling 3-year mean,6,3.6666666666666665
+2021,BCCL,161,Rolling 5-year mean,3,5.6
+2021,CCL,161,Rolling 5-year mean,2,4.4
+2021,ECL,161,Rolling 5-year mean,9,7.6
+2021,MCL,161,Rolling 5-year mean,2,5.4
+2021,NCL,161,Rolling 5-year mean,3,3.4
+2021,SECL,161,Rolling 5-year mean,7,10.0
+2021,WCL,161,Rolling 5-year mean,6,4.4
+2021,BCCL,161,Expanding subsidiary mean,3,10.095238095238095
+2021,CCL,161,Expanding subsidiary mean,2,6.181818181818182
+2021,ECL,161,Expanding subsidiary mean,9,10.590909090909092
+2021,MCL,161,Expanding subsidiary mean,2,4.090909090909091
+2021,NCL,161,Expanding subsidiary mean,3,4.363636363636363
+2021,SECL,161,Expanding subsidiary mean,7,11.681818181818182
+2021,WCL,161,Expanding subsidiary mean,6,9.15
+2021,BCCL,161,Poisson GLM,3,5.2124403715429235
+2021,CCL,161,Poisson GLM,2,4.6264390388478445
+2021,ECL,161,Poisson GLM,9,7.020460595234366
+2021,MCL,161,Poisson GLM,2,4.992516617074886
+2021,NCL,161,Poisson GLM,3,4.257887217550625
+2021,SECL,161,Poisson GLM,7,10.112824018201106
+2021,WCL,161,Poisson GLM,6,6.085931887540617
+2021,BCCL,161,Gradient Boosting,3,5.48594143463459
+2021,CCL,161,Gradient Boosting,2,3.766412917717792
+2021,ECL,161,Gradient Boosting,9,8.330889088517548
+2021,MCL,161,Gradient Boosting,2,5.762440734764207
+2021,NCL,161,Gradient Boosting,3,3.221014776266914
+2021,SECL,161,Gradient Boosting,7,9.263521096321998
+2021,WCL,161,Gradient Boosting,6,5.659988933791462
+2022,BCCL,168,Persistence (prior year),4,3.0
+2022,CCL,168,Persistence (prior year),3,2.0
+2022,ECL,168,Persistence (prior year),2,9.0
+2022,MCL,168,Persistence (prior year),0,2.0
+2022,NCL,168,Persistence (prior year),1,3.0
+2022,SECL,168,Persistence (prior year),8,7.0
+2022,WCL,168,Persistence (prior year),1,6.0
+2022,BCCL,168,Rolling 3-year mean,4,4.666666666666667
+2022,CCL,168,Rolling 3-year mean,3,2.0
+2022,ECL,168,Rolling 3-year mean,2,8.0
+2022,MCL,168,Rolling 3-year mean,0,4.666666666666667
+2022,NCL,168,Rolling 3-year mean,1,2.6666666666666665
+2022,SECL,168,Rolling 3-year mean,8,8.666666666666666
+2022,WCL,168,Rolling 3-year mean,1,4.666666666666667
+2022,BCCL,168,Rolling 5-year mean,4,4.0
+2022,CCL,168,Rolling 5-year mean,3,3.6
+2022,ECL,168,Rolling 5-year mean,2,7.0
+2022,MCL,168,Rolling 5-year mean,0,5.4
+2022,NCL,168,Rolling 5-year mean,1,3.2
+2022,SECL,168,Rolling 5-year mean,8,9.4
+2022,WCL,168,Rolling 5-year mean,1,4.4
+2022,BCCL,168,Expanding subsidiary mean,4,9.772727272727273
+2022,CCL,168,Expanding subsidiary mean,3,6.0
+2022,ECL,168,Expanding subsidiary mean,2,10.521739130434783
+2022,MCL,168,Expanding subsidiary mean,0,4.0
+2022,NCL,168,Expanding subsidiary mean,1,4.304347826086956
+2022,SECL,168,Expanding subsidiary mean,8,11.478260869565217
+2022,WCL,168,Expanding subsidiary mean,1,9.0
+2022,BCCL,168,Poisson GLM,4,4.818476066148692
+2022,CCL,168,Poisson GLM,3,4.5306238675575266
+2022,ECL,168,Poisson GLM,2,7.9280220219885456
+2022,MCL,168,Poisson GLM,0,4.059586292999533
+2022,NCL,168,Poisson GLM,1,4.471645305780103
+2022,SECL,168,Poisson GLM,8,7.2652001839555345
+2022,WCL,168,Poisson GLM,1,6.405282507585777
+2022,BCCL,168,Gradient Boosting,4,4.4748595434819185
+2022,CCL,168,Gradient Boosting,3,3.409860313015965
+2022,ECL,168,Gradient Boosting,2,10.730687394619954
+2022,MCL,168,Gradient Boosting,0,3.256918652675476
+2022,NCL,168,Gradient Boosting,1,3.8628325937474908
+2022,SECL,168,Gradient Boosting,8,13.195610521065086
+2022,WCL,168,Gradient Boosting,1,6.710387463919965

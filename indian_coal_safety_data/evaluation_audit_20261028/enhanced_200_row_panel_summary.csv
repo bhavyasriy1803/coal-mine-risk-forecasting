@@ -1,0 +1,7 @@
+model,n_test,test_years,mae,mae_minus_persistence,ci95_low,ci95_high
+Gradient Boosting,112,2010-2023,1.885,-0.357,-0.619,-0.1
+Rolling 3-year mean,112,2010-2023,2.009,-0.232,-0.628,0.155
+Rolling 5-year mean,112,2010-2023,2.048,-0.193,-0.604,0.223
+Poisson GLM,112,2010-2023,2.236,-0.005,-0.389,0.303
+Persistence (prior year),112,2010-2023,2.241,0.0,0.0,0.0
+Expanding subsidiary mean,112,2010-2023,3.313,1.072,0.387,1.701

@@ -1,0 +1,5 @@
+feature,label,mean_abs_shap
+lag1_serious_accidents,Previous-year serious accidents,1.7089
+lag1_serious_injuries,Previous-year serious injuries,1.4287
+lag1_fatal_accidents,Previous-year fatal accidents,0.7944
+subsidiary,Subsidiary (company identity),0.5888

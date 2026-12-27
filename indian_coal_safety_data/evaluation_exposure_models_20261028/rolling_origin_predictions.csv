@@ -1,0 +1,225 @@
+year,subsidiary,n_train,model,actual,predicted
+2013,BCCL,16,Persistence (prior year),10,12.0
+2013,CCL,16,Persistence (prior year),9,5.0
+2013,ECL,16,Persistence (prior year),8,11.0
+2013,MCL,16,Persistence (prior year),1,2.0
+2013,NCL,16,Persistence (prior year),6,7.0
+2013,NEC,16,Persistence (prior year),0,1.0
+2013,SECL,16,Persistence (prior year),13,10.0
+2013,WCL,16,Persistence (prior year),8,9.0
+2013,BCCL,16,Rolling 3-year mean,10,8.333333333333334
+2013,CCL,16,Rolling 3-year mean,9,6.333333333333333
+2013,ECL,16,Rolling 3-year mean,8,10.666666666666666
+2013,MCL,16,Rolling 3-year mean,1,2.6666666666666665
+2013,NCL,16,Rolling 3-year mean,6,8.0
+2013,NEC,16,Rolling 3-year mean,0,1.3333333333333333
+2013,SECL,16,Rolling 3-year mean,13,13.333333333333334
+2013,WCL,16,Rolling 3-year mean,8,10.0
+2013,BCCL,16,Rolling 5-year mean,10,10.0
+2013,CCL,16,Rolling 5-year mean,9,5.8
+2013,ECL,16,Rolling 5-year mean,8,10.2
+2013,MCL,16,Rolling 5-year mean,1,3.0
+2013,NCL,16,Rolling 5-year mean,6,6.6
+2013,NEC,16,Rolling 5-year mean,0,1.2
+2013,SECL,16,Rolling 5-year mean,13,12.0
+2013,WCL,16,Rolling 5-year mean,8,10.4
+2013,BCCL,16,Exposure-scaled 3-year rate,10,7.933431967231051
+2013,CCL,16,Exposure-scaled 3-year rate,9,6.120809252756657
+2013,ECL,16,Exposure-scaled 3-year rate,8,10.033905289156822
+2013,MCL,16,Exposure-scaled 3-year rate,1,2.771666952460009
+2013,NCL,16,Exposure-scaled 3-year rate,6,8.735945494472864
+2013,NEC,16,Exposure-scaled 3-year rate,0,1.2674237958359635
+2013,SECL,16,Exposure-scaled 3-year rate,13,13.926571179456456
+2013,WCL,16,Exposure-scaled 3-year rate,8,9.800759805633383
+2013,BCCL,16,GLM offset: pooled rate,10,8.253506630634098
+2013,CCL,16,GLM offset: pooled rate,9,5.851850659918317
+2013,ECL,16,GLM offset: pooled rate,8,11.127056649599774
+2013,MCL,16,GLM offset: pooled rate,1,4.128990701307958
+2013,NCL,16,GLM offset: pooled rate,6,4.06452525331032
+2013,NEC,16,GLM offset: pooled rate,0,0.37129481649907
+2013,SECL,16,GLM offset: pooled rate,13,11.401887119277667
+2013,WCL,16,GLM offset: pooled rate,8,7.537485650624183
+2013,BCCL,16,GLM offset: subsidiary effects,10,8.45370568156882
+2013,CCL,16,GLM offset: subsidiary effects,9,5.698980843590436
+2013,ECL,16,GLM offset: subsidiary effects,8,9.838111499767642
+2013,MCL,16,GLM offset: subsidiary effects,1,3.9207109216656986
+2013,NCL,16,GLM offset: subsidiary effects,6,5.105217363274321
+2013,NEC,16,GLM offset: subsidiary effects,0,0.43750202881878947
+2013,SECL,16,GLM offset: subsidiary effects,13,11.469700001886752
+2013,WCL,16,GLM offset: subsidiary effects,8,8.031054857833498
+2013,BCCL,16,GLM offset: subsidiary + lag FA rate + lag SA rate,10,8.821342219989036
+2013,CCL,16,GLM offset: subsidiary + lag FA rate + lag SA rate,9,5.672474927191315
+2013,ECL,16,GLM offset: subsidiary + lag FA rate + lag SA rate,8,9.140261753166907
+2013,MCL,16,GLM offset: subsidiary + lag FA rate + lag SA rate,1,3.761962909117072
+2013,NCL,16,GLM offset: subsidiary + lag FA rate + lag SA rate,6,5.280762939619598
+2013,NEC,16,GLM offset: subsidiary + lag FA rate + lag SA rate,0,0.5379797080472483
+2013,SECL,16,GLM offset: subsidiary + lag FA rate + lag SA rate,13,11.16527435842188
+2013,WCL,16,GLM offset: subsidiary + lag FA rate + lag SA rate,8,8.001223810609774
+2013,BCCL,16,GLM offset: lag FA rate + lag SA rate + BG share,10,8.29286614865876
+2013,CCL,16,GLM offset: lag FA rate + lag SA rate + BG share,9,6.245819051517954
+2013,ECL,16,GLM offset: lag FA rate + lag SA rate + BG share,8,10.128280845231462
+2013,MCL,16,GLM offset: lag FA rate + lag SA rate + BG share,1,4.247807033398039
+2013,NCL,16,GLM offset: lag FA rate + lag SA rate + BG share,6,5.349891631733079
+2013,NEC,16,GLM offset: lag FA rate + lag SA rate + BG share,0,0.48266980198726156
+2013,SECL,16,GLM offset: lag FA rate + lag SA rate + BG share,13,10.025021366650316
+2013,WCL,16,GLM offset: lag FA rate + lag SA rate + BG share,8,7.384934433961724
+2014,BCCL,24,Persistence (prior year),8,10.0
+2014,CCL,24,Persistence (prior year),4,9.0
+2014,ECL,24,Persistence (prior year),5,8.0
+2014,MCL,24,Persistence (prior year),1,1.0
+2014,NCL,24,Persistence (prior year),7,6.0
+2014,NEC,24,Persistence (prior year),0,0.0
+2014,SECL,24,Persistence (prior year),11,13.0
+2014,WCL,24,Persistence (prior year),9,8.0
+2014,BCCL,24,Rolling 3-year mean,8,9.333333333333334
+2014,CCL,24,Rolling 3-year mean,4,6.666666666666667
+2014,ECL,24,Rolling 3-year mean,5,9.0
+2014,MCL,24,Rolling 3-year mean,1,2.3333333333333335
+2014,NCL,24,Rolling 3-year mean,7,6.0
+2014,NEC,24,Rolling 3-year mean,0,1.0
+2014,SECL,24,Rolling 3-year mean,11,11.333333333333334
+2014,WCL,24,Rolling 3-year mean,9,8.333333333333334
+2014,BCCL,24,Rolling 5-year mean,8,9.8
+2014,CCL,24,Rolling 5-year mean,4,6.8
+2014,ECL,24,Rolling 5-year mean,5,9.6
+2014,MCL,24,Rolling 5-year mean,1,2.4
+2014,NCL,24,Rolling 5-year mean,7,6.8
+2014,NEC,24,Rolling 5-year mean,0,0.8
+2014,SECL,24,Rolling 5-year mean,11,12.4
+2014,WCL,24,Rolling 5-year mean,9,9.8
+2014,BCCL,24,Exposure-scaled 3-year rate,8,9.123010552260414
+2014,CCL,24,Exposure-scaled 3-year rate,4,6.4579171621011815
+2014,ECL,24,Exposure-scaled 3-year rate,5,8.817380386027631
+2014,MCL,24,Exposure-scaled 3-year rate,1,2.4143080729918074
+2014,NCL,24,Exposure-scaled 3-year rate,7,5.852568642883407
+2014,NEC,24,Exposure-scaled 3-year rate,0,0.8748369201974582
+2014,SECL,24,Exposure-scaled 3-year rate,11,11.0287322429988
+2014,WCL,24,Exposure-scaled 3-year rate,9,8.193957433366409
+2014,BCCL,24,GLM offset: pooled rate,8,8.362275578313698
+2014,CCL,24,GLM offset: pooled rate,4,5.881440452588851
+2014,ECL,24,GLM offset: pooled rate,5,11.28957129226504
+2014,MCL,24,GLM offset: pooled rate,1,4.328591985484996
+2014,NCL,24,GLM offset: pooled rate,7,3.7877286219805346
+2014,NEC,24,GLM offset: pooled rate,0,0.32107917056927027
+2014,SECL,24,GLM offset: pooled rate,11,10.880060273906487
+2014,WCL,24,GLM offset: pooled rate,9,7.564781366964375
+2014,BCCL,24,GLM offset: subsidiary effects,8,8.71835249286869
+2014,CCL,24,GLM offset: subsidiary effects,4,6.1735838876216285
+2014,ECL,24,GLM offset: subsidiary effects,5,9.739140948667384
+2014,MCL,24,GLM offset: subsidiary effects,1,3.801811801912443
+2014,NCL,24,GLM offset: subsidiary effects,7,4.610372774681924
+2014,NEC,24,GLM offset: subsidiary effects,0,0.3518938847563207
+2014,SECL,24,GLM offset: subsidiary effects,11,11.126374348526175
+2014,WCL,24,GLM offset: subsidiary effects,9,7.903972584429614
+2014,BCCL,24,GLM offset: subsidiary + lag FA rate + lag SA rate,8,9.483204371754917
+2014,CCL,24,GLM offset: subsidiary + lag FA rate + lag SA rate,4,6.8573596373475825
+2014,ECL,24,GLM offset: subsidiary + lag FA rate + lag SA rate,5,10.084016138009828
+2014,MCL,24,GLM offset: subsidiary + lag FA rate + lag SA rate,1,3.6271062476165294
+2014,NCL,24,GLM offset: subsidiary + lag FA rate + lag SA rate,7,4.998481234619402
+2014,NEC,24,GLM offset: subsidiary + lag FA rate + lag SA rate,0,
+2014,SECL,24,GLM offset: subsidiary + lag FA rate + lag SA rate,11,11.432128108718475
+2014,WCL,24,GLM offset: subsidiary + lag FA rate + lag SA rate,9,7.525788456840388
+2014,BCCL,24,GLM offset: lag FA rate + lag SA rate + BG share,8,8.926471921235706
+2014,CCL,24,GLM offset: lag FA rate + lag SA rate + BG share,4,7.119907435363626
+2014,ECL,24,GLM offset: lag FA rate + lag SA rate + BG share,5,10.42896134998162
+2014,MCL,24,GLM offset: lag FA rate + lag SA rate + BG share,1,4.321555718976667
+2014,NCL,24,GLM offset: lag FA rate + lag SA rate + BG share,7,4.914138557320568
+2014,NEC,24,GLM offset: lag FA rate + lag SA rate + BG share,0,
+2014,SECL,24,GLM offset: lag FA rate + lag SA rate + BG share,11,10.849986194404426
+2014,WCL,24,GLM offset: lag FA rate + lag SA rate + BG share,9,7.145295089645702
+2015,BCCL,32,Persistence (prior year),7,8.0
+2015,CCL,32,Persistence (prior year),3,4.0
+2015,ECL,32,Persistence (prior year),8,5.0
+2015,MCL,32,Persistence (prior year),3,1.0
+2015,NCL,32,Persistence (prior year),1,7.0
+2015,NEC,32,Persistence (prior year),0,0.0
+2015,SECL,32,Persistence (prior year),10,11.0
+2015,WCL,32,Persistence (prior year),7,9.0
+2015,BCCL,32,Rolling 3-year mean,7,10.0
+2015,CCL,32,Rolling 3-year mean,3,6.0
+2015,ECL,32,Rolling 3-year mean,8,8.0
+2015,MCL,32,Rolling 3-year mean,3,1.3333333333333333
+2015,NCL,32,Rolling 3-year mean,1,6.666666666666667
+2015,NEC,32,Rolling 3-year mean,0,0.3333333333333333
+2015,SECL,32,Rolling 3-year mean,10,11.333333333333334
+2015,WCL,32,Rolling 3-year mean,7,8.666666666666666
+2015,BCCL,32,Rolling 5-year mean,7,8.6
+2015,CCL,32,Rolling 5-year mean,3,6.4
+2015,ECL,32,Rolling 5-year mean,8,9.0
+2015,MCL,32,Rolling 5-year mean,3,2.0
+2015,NCL,32,Rolling 5-year mean,1,7.4
+2015,NEC,32,Rolling 5-year mean,0,0.8
+2015,SECL,32,Rolling 5-year mean,10,12.8
+2015,WCL,32,Rolling 5-year mean,7,9.4
+2015,BCCL,32,Exposure-scaled 3-year rate,7,10.126334773232138
+2015,CCL,32,Exposure-scaled 3-year rate,3,6.01110615342293
+2015,ECL,32,Exposure-scaled 3-year rate,8,7.684994949065646
+2015,MCL,32,Exposure-scaled 3-year rate,3,1.3758196981446642
+2015,NCL,32,Exposure-scaled 3-year rate,1,7.044548990912662
+2015,NEC,32,Exposure-scaled 3-year rate,0,0.32243205341191616
+2015,SECL,32,Exposure-scaled 3-year rate,10,11.646865439040338
+2015,WCL,32,Exposure-scaled 3-year rate,7,8.145846406755876
+2015,BCCL,32,GLM offset: pooled rate,7,8.231050219570168
+2015,CCL,32,GLM offset: pooled rate,3,5.719625232370572
+2015,ECL,32,GLM offset: pooled rate,8,10.265607541846943
+2015,MCL,32,GLM offset: pooled rate,3,4.310445352883477
+2015,NCL,32,GLM offset: pooled rate,1,4.152243609946599
+2015,NEC,32,GLM offset: pooled rate,0,0.3204998119985737
+2015,SECL,32,GLM offset: pooled rate,10,11.28951968960739
+2015,WCL,32,GLM offset: pooled rate,7,6.699057766459783
+2015,BCCL,32,GLM offset: subsidiary effects,7,8.608702414729756
+2015,CCL,32,GLM offset: subsidiary effects,3,5.828401049943918
+2015,ECL,32,GLM offset: subsidiary effects,8,8.592650490425685
+2015,MCL,32,GLM offset: subsidiary effects,3,3.683484232233598
+2015,NCL,32,GLM offset: subsidiary effects,1,5.204255156537172
+2015,NEC,32,GLM offset: subsidiary effects,0,0.3407848648866804
+2015,SECL,32,GLM offset: subsidiary effects,10,11.739293414748953
+2015,WCL,32,GLM offset: subsidiary effects,7,7.208542692573619
+2015,BCCL,32,GLM offset: subsidiary + lag FA rate + lag SA rate,7,8.499315536517559
+2015,CCL,32,GLM offset: subsidiary + lag FA rate + lag SA rate,3,5.551086010818856
+2015,ECL,32,GLM offset: subsidiary + lag FA rate + lag SA rate,8,8.011457391468848
+2015,MCL,32,GLM offset: subsidiary + lag FA rate + lag SA rate,3,3.3134370531967337
+2015,NCL,32,GLM offset: subsidiary + lag FA rate + lag SA rate,1,5.426538890399992
+2015,NEC,32,GLM offset: subsidiary + lag FA rate + lag SA rate,0,0.288683798299888
+2015,SECL,32,GLM offset: subsidiary + lag FA rate + lag SA rate,10,11.386248265741232
+2015,WCL,32,GLM offset: subsidiary + lag FA rate + lag SA rate,7,7.291536180674629
+2015,BCCL,32,GLM offset: lag FA rate + lag SA rate + BG share,7,7.8693916769908405
+2015,CCL,32,GLM offset: lag FA rate + lag SA rate + BG share,3,5.831651794295499
+2015,ECL,32,GLM offset: lag FA rate + lag SA rate + BG share,8,8.469895782153042
+2015,MCL,32,GLM offset: lag FA rate + lag SA rate + BG share,3,4.078973832843993
+2015,NCL,32,GLM offset: lag FA rate + lag SA rate + BG share,1,5.390962684437934
+2015,NEC,32,GLM offset: lag FA rate + lag SA rate + BG share,0,0.2919844503589652
+2015,SECL,32,GLM offset: lag FA rate + lag SA rate + BG share,10,10.35405156578796
+2015,WCL,32,GLM offset: lag FA rate + lag SA rate + BG share,7,6.803952290223457
+2016,MCL,40,Persistence (prior year),2,3.0
+2016,NCL,40,Persistence (prior year),4,1.0
+2016,NEC,40,Persistence (prior year),0,0.0
+2016,WCL,40,Persistence (prior year),5,7.0
+2016,MCL,40,Rolling 3-year mean,2,1.6666666666666667
+2016,NCL,40,Rolling 3-year mean,4,4.666666666666667
+2016,NEC,40,Rolling 3-year mean,0,0.0
+2016,WCL,40,Rolling 3-year mean,5,8.0
+2016,MCL,40,Rolling 5-year mean,2,2.2
+2016,NCL,40,Rolling 5-year mean,4,5.2
+2016,NEC,40,Rolling 5-year mean,0,0.6
+2016,WCL,40,Rolling 5-year mean,5,8.2
+2016,MCL,40,Exposure-scaled 3-year rate,2,1.6176924652991007
+2016,NCL,40,Exposure-scaled 3-year rate,4,4.289597558214437
+2016,NEC,40,Exposure-scaled 3-year rate,0,0.0
+2016,WCL,40,Exposure-scaled 3-year rate,5,7.688697646253727
+2016,MCL,40,GLM offset: pooled rate,2,3.871613451626551
+2016,NCL,40,GLM offset: pooled rate,4,3.2893404596953544
+2016,NEC,40,GLM offset: pooled rate,0,0.28228526162905243
+2016,WCL,40,GLM offset: pooled rate,5,6.293559199276091
+2016,MCL,40,GLM offset: subsidiary effects,2,3.3777943920337274
+2016,NCL,40,GLM offset: subsidiary effects,4,3.7931221217268964
+2016,NEC,40,GLM offset: subsidiary effects,0,0.2934238612658847
+2016,WCL,40,GLM offset: subsidiary effects,5,6.845013132327218
+2016,MCL,40,GLM offset: subsidiary + lag FA rate + lag SA rate,2,3.1962055102805844
+2016,NCL,40,GLM offset: subsidiary + lag FA rate + lag SA rate,4,3.185708146132251
+2016,NEC,40,GLM offset: subsidiary + lag FA rate + lag SA rate,0,0.2372768773185102
+2016,WCL,40,GLM offset: subsidiary + lag FA rate + lag SA rate,5,6.592081519539285
+2016,MCL,40,GLM offset: lag FA rate + lag SA rate + BG share,2,3.6952514302804427
+2016,NCL,40,GLM offset: lag FA rate + lag SA rate + BG share,4,2.9993063346222737
+2016,NEC,40,GLM offset: lag FA rate + lag SA rate + BG share,0,0.23280409306869282
+2016,WCL,40,GLM offset: lag FA rate + lag SA rate + BG share,5,6.1598091125161245
